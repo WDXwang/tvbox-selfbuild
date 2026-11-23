@@ -630,8 +630,8 @@ def main() -> int:
 
     tok2 = BN % "PAN-M"
     apply(frag,
-          '    protected void init() {',
-          JAVA_PAN_DIALOG + '    protected void init() {',
+          '    @Override\n    protected void init() {',
+          JAVA_PAN_DIALOG + '    @Override\n    protected void init() {',
           "设置页：新增网盘 Cookie 对话框", tok2, report)
 
     tok3 = BN % "PAN-K"
