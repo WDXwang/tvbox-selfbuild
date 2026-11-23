@@ -1,0 +1,737 @@
+{
+  "generated": "2026-11-23 14:17:48",
+  "total": 73,
+  "alive": 17,
+  "items": [
+    {
+      "name": "v",
+      "url": "https://qist.wyfc.qzz.io/jsm.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 4465,
+      "sites": 162,
+      "detail": "单仓 162 个站点"
+    },
+    {
+      "name": "电视",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 1198,
+      "sites": 162,
+      "detail": "单仓 162 个站点"
+    },
+    {
+      "name": "凯速地址",
+      "url": "https://6800.kstore.vip/fish.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 359,
+      "sites": 111,
+      "detail": "单仓 111 个站点"
+    },
+    {
+      "name": "牛二",
+      "url": "https://9280.kstore.space/newwex.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 875,
+      "sites": 99,
+      "detail": "单仓 99 个站点"
+    },
+    {
+      "name": "王二小",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 2232,
+      "sites": 99,
+      "detail": "单仓 99 个站点"
+    },
+    {
+      "name": "王二小放牛娃",
+      "url": "https://9280.kstore.vip/wex.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 321,
+      "sites": 99,
+      "detail": "单仓 99 个站点"
+    },
+    {
+      "name": "软件",
+      "url": "http://47.96.82.41:5188/api.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 203,
+      "sites": 90,
+      "detail": "单仓 90 个站点"
+    },
+    {
+      "name": "18",
+      "url": "https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e366896ea6a64e32f/xzqzy/18.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 1101,
+      "sites": 64,
+      "detail": "单仓 64 个站点"
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 318,
+      "sites": 62,
+      "detail": "单仓 62 个站点"
+    },
+    {
+      "name": "饭太硬",
+      "url": "https://qist.wyfc.qzz.io/fty.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 1913,
+      "sites": 50,
+      "detail": "单仓 50 个站点"
+    },
+    {
+      "name": "L佬",
+      "url": "https://android.lushunming.qzz.io/json/index.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 4193,
+      "sites": 45,
+      "detail": "单仓 45 个站点"
+    },
+    {
+      "name": "1",
+      "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 722,
+      "sites": 33,
+      "detail": "单仓 33 个站点"
+    },
+    {
+      "name": "二月红接口",
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 1779,
+      "sites": 33,
+      "detail": "单仓 33 个站点"
+    },
+    {
+      "name": "茄子",
+      "url": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 449,
+      "sites": 33,
+      "detail": "单仓 33 个站点"
+    },
+    {
+      "name": "动漫",
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 246,
+      "sites": 27,
+      "detail": "单仓 27 个站点"
+    },
+    {
+      "name": "俊哥接口",
+      "url": "http://home.jundie.top:81/top98.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 717,
+      "sites": 24,
+      "detail": "单仓 24 个站点"
+    },
+    {
+      "name": "my interface",
+      "url": "http://124.223.214.31:8/api.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 154,
+      "sites": 2,
+      "detail": "单仓 2 个站点"
+    },
+    {
+      "name": "\"分享",
+      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 0,
+      "sites": 0,
+      "detail": "连接失败 UnicodeEncodeError"
+    },
+    {
+      "name": "12.苍蓝",
+      "url": "http://xn--6orr3pi6g9uu.top",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 1347,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "catbox",
+      "url": "https://catbox.n13.club/jk/t4.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 4,
+      "sites": 0,
+      "detail": "连接失败 URLError"
+    },
+    {
+      "name": "cs",
+      "url": "http://tv.nxog.top/m/",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 154,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "fmys",
+      "url": "http://fmys.top/fmys.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 404,
+      "ms": 1038,
+      "sites": 0,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "ok",
+      "url": "https://raw.liucn.cc/box/m.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 8036,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "uuccc",
+      "url": "http://xn--5mqx81b535a.com/",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 2318,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "vox",
+      "url": "https://code.onedev.io/vox/~raw/master/demo.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 403,
+      "ms": 3963,
+      "sites": 0,
+      "detail": "HTTP 403"
+    },
+    {
+      "name": "传说",
+      "url": "https://chuanshuo.77blog.cn/tv.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 518,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "喵影",
+      "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 404,
+      "ms": 1294,
+      "sites": 0,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "宝盒",
+      "url": "https://宝盒接口.top",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 1751,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "宝盒接口",
+      "url": "http://宝盒接口.top",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 1870,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "小盒子4K",
+      "url": "http://xhztv.top/4k.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 1966,
+      "sites": 0,
+      "detail": "JSON 解析失败 Invalid control character at: line 657 column 142 (char 18913)"
+    },
+    {
+      "name": "小米",
+      "url": "http://miqk.cc/小米/DEMO.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 0,
+      "sites": 0,
+      "detail": "连接失败 UnicodeEncodeError"
+    },
+    {
+      "name": "少儿频道",
+      "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 866,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "影视仓",
+      "url": "http://影视仓.com/",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 4820,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "心魔",
+      "url": "https://fastgit.cc/https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 403,
+      "ms": 1227,
+      "sites": 0,
+      "detail": "HTTP 403"
+    },
+    {
+      "name": "我的",
+      "url": "https://codeberg.org/wei88976862/tvbox001/raw/branch/main/fty.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 403,
+      "ms": 781,
+      "sites": 0,
+      "detail": "HTTP 403"
+    },
+    {
+      "name": "摸鱼",
+      "url": "http://www.小不点.com",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 290,
+      "sites": 0,
+      "detail": "连接失败 URLError"
+    },
+    {
+      "name": "摸鱼",
+      "url": "http://我不是.摸鱼儿.top",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 8063,
+      "sites": 0,
+      "detail": "连接失败 TimeoutError"
+    },
+    {
+      "name": "新接口",
+      "url": "https://www.iyouhun.com/tv/wex",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 1577,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "日后",
+      "url": "http://rihou.cc:555/nzk/nzk0722.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 4,
+      "sites": 0,
+      "detail": "连接失败 URLError"
+    },
+    {
+      "name": "最新大佬们的接口，主接口：",
+      "url": "http://枫斗.top/tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 438,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "朱雀",
+      "url": "https://gitee.com/yiwu369/6758/raw/master/朱雀/api.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 0,
+      "sites": 0,
+      "detail": "连接失败 UnicodeEncodeError"
+    },
+    {
+      "name": "欧歌",
+      "url": "https://xn--i8sz35d1yr.u.nxog.top/apib.php?id=3",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 343,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "欧歌",
+      "url": "https://xn--z7x900a.e.nxog.top/apib.php?id=4",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 383,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "欧歌",
+      "url": "https://xn--54qz74d.u.xn--dkw.xn--6qq986b3xl/apib.php?id=2",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 602,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "欧歌免费",
+      "url": "https://tv.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 562,
+      "sites": 0,
+      "detail": "连接失败 UnicodeEncodeError"
+    },
+    {
+      "name": "欧歌接口",
+      "url": "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id=3",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 2460,
+      "sites": 0,
+      "detail": "连接失败 RemoteDisconnected"
+    },
+    {
+      "name": "毒盒",
+      "url": "https://xn--8owq8u.com/tv/",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 43,
+      "sites": 0,
+      "detail": "连接失败 URLError"
+    },
+    {
+      "name": "潇洒",
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 4637,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "王二小接口",
+      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 3902,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "王二小放牛娃",
+      "url": "http://tv.999888987.xyz",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 3935,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "王二小放牛娃",
+      "url": "http://tvbox.王二小放牛娃.top",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 2215,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "王二小放牛娃",
+      "url": "http://tv.999888123.xyz/",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 9001,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "真心",
+      "url": "https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 403,
+      "ms": 459,
+      "sites": 0,
+      "detail": "HTTP 403"
+    },
+    {
+      "name": "肥猫",
+      "url": "https://9877.kstore.space/ONE/one.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 404,
+      "ms": 865,
+      "sites": 0,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "肥猫",
+      "url": "http://肥猫.net/tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 3142,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "肥猫",
+      "url": "http://肥猫.net/",
+      "ok": false,
+      "kind": "unknown",
+      "http": 302,
+      "ms": 6214,
+      "sites": 0,
+      "detail": "HTTP 302"
+    },
+    {
+      "name": "肥猫",
+      "url": "http://hello.肥猫.net",
+      "ok": false,
+      "kind": "unknown",
+      "http": 522,
+      "ms": 7556,
+      "sites": 0,
+      "detail": "HTTP 522"
+    },
+    {
+      "name": "肥猫线路",
+      "url": "http://肥猫.com/",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 8511,
+      "sites": 0,
+      "detail": "连接失败 TimeoutError"
+    },
+    {
+      "name": "脑斧",
+      "url": "https://6492.kstore.space/xnf/xnf.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 401,
+      "ms": 844,
+      "sites": 0,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "苍蓝",
+      "url": "https://13537.kstore.vip/tvbox/test.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 401,
+      "ms": 1217,
+      "sites": 0,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "荐片",
+      "url": "https://tv.203511.xyz/0821.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 4377,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://tv.菜妮丝.top",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 1231,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "蓝天",
+      "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 423,
+      "ms": 247,
+      "sites": 0,
+      "detail": "HTTP 423"
+    },
+    {
+      "name": "蜗牛",
+      "url": "https://tv.xn--11x555b.top/svip",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 8245,
+      "sites": 0,
+      "detail": "连接失败 TimeoutError"
+    },
+    {
+      "name": "道长",
+      "url": "https://gitlab.com/duomv/dzhipy/-/raw/main/index.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 404,
+      "ms": 1828,
+      "sites": 0,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "雷蒙",
+      "url": "https://fastgit.cc/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 4089,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://fty.xxooo.cf/tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 490,
+      "sites": 0,
+      "detail": "连接失败 URLError"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://fty.888484.xyz/tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 1552,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.net/tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 604,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.art/tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 654,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://fty.333232.xyz/tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 200,
+      "ms": 1094,
+      "sites": 0,
+      "detail": "返回的不是 JSON（多为网页/空响应）"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.cc/tv",
+      "ok": false,
+      "kind": "unknown",
+      "http": 503,
+      "ms": 2364,
+      "sites": 0,
+      "detail": "HTTP 503"
+    },
+    {
+      "name": "麒麟影仓",
+      "url": "https://gitee.com/qlysgzs/qlys/raw/master/qlycZHCK.json",
+      "ok": false,
+      "kind": "unknown",
+      "http": 403,
+      "ms": 1420,
+      "sites": 0,
+      "detail": "HTTP 403"
+    }
+  ]
+}

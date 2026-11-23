@@ -135,6 +135,19 @@ def main() -> int:
     if repo:
         presets.append(f"云端每日校验仓|https://raw.githubusercontent.com/{repo}/main/dist/tvbox.json")
 
+    # 自用接口（整份配置地址）预置：只放实测可用的，点一下即可切换
+    iface_p = os.path.join(dist, "interfaces.json")
+    if os.path.isfile(iface_p):
+        try:
+            iface = json.loads(open(iface_p, encoding="utf-8").read())
+        except Exception:  # noqa: BLE001
+            iface = {}
+        ok_items = [i for i in (iface.get("items") or []) if i.get("ok")]
+        ok_items.sort(key=lambda i: -int(i.get("sites") or 0))
+        for i in ok_items[:20]:
+            label = (i.get("name") or "接口")[:14]
+            presets.append(f"接口 {label}（{i.get('sites')} 站）|{i['url']}")
+
     with open(os.path.join(dist, "presets.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(presets) + "\n")
     os.makedirs(dist, exist_ok=True)

@@ -52,12 +52,17 @@ jobs:
       - name: 校验线路
         run: python3 custom/scripts/validate_sources.py --timeout 8 --concurrency 16
 
+      - name: 巡检自用接口
+        run: python3 custom/scripts/validate_interfaces.py --timeout 8 --concurrency 16
+
       - name: 写入任务摘要
         run: |
           {
             echo "## 本次校验结果"
             echo ""
             cat dist/report.md
+            echo ""
+            [ -f dist/interfaces.md ] && cat dist/interfaces.md
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: 提交校验结果

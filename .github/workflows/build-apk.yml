@@ -64,6 +64,9 @@ jobs:
         if: github.event_name == 'push' || inputs.refresh_sources
         run: python3 custom/scripts/validate_sources.py --timeout 8 --concurrency 16
 
+      - name: 巡检自用接口
+        run: python3 custom/scripts/validate_interfaces.py --timeout 8 --concurrency 16
+
       - name: 生成内置配置
         run: python3 custom/scripts/merge_assets.py --root .
 
