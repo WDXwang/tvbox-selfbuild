@@ -131,7 +131,7 @@ def main() -> int:
             label = (c.get("name") or c["url"].split("/")[-1])[:20]
             presets.append(f"完整仓 {label}（内置 {len(clean_sites)} 站）|assets://builtin/{name}.json")
 
-    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    repo = os.environ.get("TVB_DATA_REPO") or os.environ.get("GITHUB_REPOSITORY", "")
     if repo:
         presets.append(f"云端每日校验仓|https://raw.githubusercontent.com/{repo}/main/dist/tvbox.json")
 
