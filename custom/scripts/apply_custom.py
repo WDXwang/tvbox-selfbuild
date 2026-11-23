@@ -79,6 +79,11 @@ JAVA_MULTIREPO = """    // [TVB-CUSTOM:MULTIREPO-M] 多仓(urls)支持：依次�
                 .headers("Accept", requestAccept)
                 .execute(new AbsCallback<String>() {
                     @Override
+                    public String convertResponse(okhttp3.Response response) throws Throwable {
+                        return response.body() == null ? "" : response.body().string();
+                    }
+
+                    @Override
                     public void onSuccess(Response<String> response) {
                         try {
                             parseJson(childUrl, response.body());
