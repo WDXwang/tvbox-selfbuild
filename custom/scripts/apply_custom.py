@@ -26,6 +26,73 @@ from typing import List, Tuple
 
 BN = "[TVB-CUSTOM:%s]"
 
+JAVA_PAN_DIALOG = '''    // [TVB-CUSTOM:PAN-M] 网盘 Cookie 输入（夸克 / UC / 百度），仅存本机
+    private void showPanCookieDialog() {
+        android.widget.LinearLayout box = new android.widget.LinearLayout(mActivity);
+        box.setOrientation(android.widget.LinearLayout.VERTICAL);
+        final android.widget.EditText etQuark = new android.widget.EditText(mActivity);
+        etQuark.setHint("夸克 Cookie（含 __pus / __puus）");
+        etQuark.setText(String.valueOf(Hawk.get(HawkConfig.QUARK_COOKIE, "")));
+        final android.widget.EditText etUc = new android.widget.EditText(mActivity);
+        etUc.setHint("UC Cookie（含 __puus）");
+        etUc.setText(String.valueOf(Hawk.get(HawkConfig.UC_COOKIE, "")));
+        final android.widget.EditText etBaidu = new android.widget.EditText(mActivity);
+        etBaidu.setHint("百度网盘 Cookie（含 BDUSS / STOKEN）");
+        etBaidu.setText(String.valueOf(Hawk.get(HawkConfig.BAIDU_COOKIE, "")));
+        box.addView(etQuark);
+        box.addView(etUc);
+        box.addView(etBaidu);
+        box.setPadding(48, 24, 48, 0);
+        new android.app.AlertDialog.Builder(mActivity)
+                .setTitle("网盘 Cookie（只存本机，不会上传）")
+                .setView(box)
+                .setPositiveButton("保存", new android.content.DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(android.content.DialogInterface d, int w) {
+                        Hawk.put(HawkConfig.QUARK_COOKIE, etQuark.getText().toString().trim());
+                        Hawk.put(HawkConfig.UC_COOKIE, etUc.getText().toString().trim());
+                        Hawk.put(HawkConfig.BAIDU_COOKIE, etBaidu.getText().toString().trim());
+                        android.widget.Toast.makeText(mActivity, "已保存，重进该线路生效",
+                                android.widget.Toast.LENGTH_SHORT).show();
+                    }
+                })
+                .setNegativeButton("取消", null)
+                .show();
+    }
+
+'''
+
+JAVA_PAN_INJ = '''    // [TVB-CUSTOM:PAN-INJ] 把本机网盘 Cookie 并入命中站点的 ext
+    private void applyPanCookie(com.github.tvbox.osc.bean.SourceBean sb) {
+        try {
+            String tag = ((sb.getName() == null ? "" : sb.getName()) + " "
+                    + (sb.getKey() == null ? "" : sb.getKey())).toLowerCase();
+            String cookie = null;
+            if (tag.contains("quark") || tag.contains("夸克")) {
+                cookie = String.valueOf(Hawk.get(HawkConfig.QUARK_COOKIE, ""));
+            } else if (tag.contains("uc网盘") || tag.contains("uc盘")) {
+                cookie = String.valueOf(Hawk.get(HawkConfig.UC_COOKIE, ""));
+            } else if (tag.contains("baidu") || tag.contains("百度网盘")) {
+                cookie = String.valueOf(Hawk.get(HawkConfig.BAIDU_COOKIE, ""));
+            }
+            if (cookie == null || cookie.isEmpty() || "null".equals(cookie)) return;
+            com.google.gson.JsonObject ext;
+            String old = sb.getExt() == null ? "" : sb.getExt().trim();
+            if (old.startsWith("{")) {
+                ext = com.google.gson.JsonParser.parseString(old).getAsJsonObject();
+            } else {
+                ext = new com.google.gson.JsonObject();
+            }
+            ext.addProperty("cookie", cookie);
+            sb.setExt(ext.toString());
+        } catch (Throwable th) {
+            th.printStackTrace();
+        }
+    }
+
+'''
+
+
 JAVA_RETRY = """    // [TVB-CUSTOM:RETRY-M] 4xx/5xx 时自动换 UA / 换加速前缀重试，避免只报网络错误
     private void retryLoadConfig(final String apiUrl, final String configUrl, final String configKey,
                                  final File cache, final int attempt, final LoadConfigCallback callback) {
@@ -538,6 +605,61 @@ def main() -> int:
           '        }\n'
           '        final int type = sourceBean.getType();',
           "SourceViewModel：首页分类空源保护", tok2, report)
+
+    # 14) 网盘 Cookie：设置入口 + 站点 ext 注入
+    tok = BN % "PAN"
+    frag = os.path.join(app, "src/main/java/com/github/tvbox/osc/ui/fragment/ModelSettingFragment.java")
+    apply(frag,
+          '        findViewById(R.id.llApi).setVisibility(View.GONE);  // [TVB-CUSTOM:LOCK-UI]',
+          '        findViewById(R.id.llApi).setVisibility(View.GONE);  // [TVB-CUSTOM:LOCK-UI]\n'
+          '        // ' + tok + ' 该行改为网盘 Cookie 入口，配置地址仍锁定\n'
+          '        tvApi.postDelayed(new Runnable() {\n'
+          '            @Override\n'
+          '            public void run() {\n'
+          '                findViewById(R.id.llApi).setVisibility(View.VISIBLE);\n'
+          '                tvApi.setText("网盘 Cookie");\n'
+          '                findViewById(R.id.llApi).setOnClickListener(new View.OnClickListener() {\n'
+          '                    @Override\n'
+          '                    public void onClick(View v) {\n'
+          '                        showPanCookieDialog();\n'
+          '                    }\n'
+          '                });\n'
+          '            }\n'
+          '        }, 300);',
+          "设置页：配置行改为网盘 Cookie 入口", tok, report)
+
+    tok2 = BN % "PAN-M"
+    apply(frag,
+          '    protected void init() {',
+          JAVA_PAN_DIALOG + '    protected void init() {',
+          "设置页：新增网盘 Cookie 对话框", tok2, report)
+
+    tok3 = BN % "PAN-K"
+    apply(os.path.join(app, "src/main/java/com/github/tvbox/osc/util/HawkConfig.java"),
+          '    public static final String API_HISTORY = "api_history";',
+          '    public static final String API_HISTORY = "api_history";\n'
+          '    // ' + tok3 + ' 网盘 Cookie（仅本机）\n'
+          '    public static final String QUARK_COOKIE = "quark_cookie";\n'
+          '    public static final String UC_COOKIE = "uc_cookie";\n'
+          '    public static final String BAIDU_COOKIE = "baidu_cookie";',
+          "HawkConfig：新增三个网盘 Cookie 键", tok3, report)
+
+    tok4 = BN % "PAN-INJ"
+    apply(api_java,
+          '    private void applyPanCookie0000',
+          '    private void applyPanCookie0000',
+          "占位", tok4, report) if False else None
+    apply(api_java,
+          '            sb.setExt(DefaultConfig.safeJsonString(obj, "ext", ""));',
+          '            sb.setExt(DefaultConfig.safeJsonString(obj, "ext", ""));\n'
+          '            applyPanCookie(sb);  // ' + tok4,
+          "ApiConfig：站点读取时注入网盘 Cookie", tok4, report)
+
+    tok5 = BN % "PAN-INJ-M"
+    apply(api_java,
+          '    private void parseJson(String apiUrl, String jsonStr) {',
+          JAVA_PAN_INJ + '    private void parseJson(String apiUrl, String jsonStr) {',
+          "ApiConfig：网盘 Cookie 注入方法", tok5, report)
 
     print("== 自用化补丁 ==")
     for line in report:
