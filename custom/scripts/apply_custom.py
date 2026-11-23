@@ -39,6 +39,15 @@ JAVA_PAN_DIALOG = '''    // [TVB-CUSTOM:PAN-M] 网盘 Cookie 输入（夸克 / U
         final android.widget.EditText etBaidu = new android.widget.EditText(mActivity);
         etBaidu.setHint("百度网盘 Cookie（含 BDUSS / STOKEN）");
         etBaidu.setText(String.valueOf(Hawk.get(HawkConfig.BAIDU_COOKIE, "")));
+        android.widget.Button btnQr = new android.widget.Button(mActivity);
+        btnQr.setText("手机扫码录入（推荐，免遥控器打字）");
+        btnQr.setOnClickListener(new android.view.View.OnClickListener() {
+            @Override
+            public void onClick(android.view.View v) {
+                showPanCookieQr();
+            }
+        });
+        box.addView(btnQr);
         box.addView(etQuark);
         box.addView(etUc);
         box.addView(etBaidu);
@@ -57,6 +66,71 @@ JAVA_PAN_DIALOG = '''    // [TVB-CUSTOM:PAN-M] 网盘 Cookie 输入（夸克 / U
                     }
                 })
                 .setNegativeButton("取消", null)
+                .show();
+    }
+
+    // [TVB-CUSTOM:PAN-QR] 手机扫码录入：电视端起局域网服务，手机扫码在网页里粘贴 Cookie 回传
+    private void showPanCookieQr() {
+        final com.github.tvbox.osc.util.PanCookieSyncServer srv = new com.github.tvbox.osc.util.PanCookieSyncServer(
+                String.valueOf(Hawk.get(HawkConfig.QUARK_COOKIE, "")),
+                String.valueOf(Hawk.get(HawkConfig.UC_COOKIE, "")),
+                String.valueOf(Hawk.get(HawkConfig.BAIDU_COOKIE, "")),
+                new com.github.tvbox.osc.util.PanCookieSyncServer.Callback() {
+                    @Override
+                    public void onSave(final String q, final String u, final String b) {
+                        mActivity.runOnUiThread(new Runnable() {
+                            @Override
+                            public void run() {
+                                Hawk.put(HawkConfig.QUARK_COOKIE, q);
+                                Hawk.put(HawkConfig.UC_COOKIE, u);
+                                Hawk.put(HawkConfig.BAIDU_COOKIE, b);
+                                android.widget.Toast.makeText(mActivity, "已从手机接收网盘 Cookie，重进该线路生效",
+                                        android.widget.Toast.LENGTH_LONG).show();
+                            }
+                        });
+                    }
+                });
+        final String url = srv.start();
+        if (url == null) {
+            android.widget.Toast.makeText(mActivity, "局域网服务没起来，请检查电视是否连着 WiFi 后重试",
+                    android.widget.Toast.LENGTH_LONG).show();
+            return;
+        }
+        android.widget.LinearLayout lay = new android.widget.LinearLayout(mActivity);
+        lay.setOrientation(android.widget.LinearLayout.VERTICAL);
+        lay.setPadding(40, 20, 40, 10);
+        android.widget.ImageView iv = new android.widget.ImageView(mActivity);
+        iv.setImageBitmap(com.github.tvbox.osc.ui.tv.QRCodeGen.generateBitmap(url, 440, 440, 1));
+        android.widget.LinearLayout.LayoutParams lp = new android.widget.LinearLayout.LayoutParams(
+                android.widget.LinearLayout.LayoutParams.WRAP_CONTENT,
+                android.widget.LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.gravity = android.view.Gravity.CENTER_HORIZONTAL;
+        lay.addView(iv, lp);
+        android.widget.TextView tv1 = new android.widget.TextView(mActivity);
+        tv1.setText("手机扫码后粘贴 Cookie，点保存自动传回电视");
+        tv1.setTextSize(15);
+        tv1.setGravity(android.view.Gravity.CENTER_HORIZONTAL);
+        lay.addView(tv1);
+        android.widget.TextView tv2 = new android.widget.TextView(mActivity);
+        tv2.setText("要求手机和电视连同一个 WiFi。扫码打不开时，在手机浏览器手动输入：" + url);
+        tv2.setTextSize(12);
+        tv2.setTextColor(0xFF888888);
+        lay.addView(tv2);
+        new android.app.AlertDialog.Builder(mActivity)
+                .setTitle("手机扫码录入网盘 Cookie")
+                .setView(lay)
+                .setNegativeButton("关闭", new android.content.DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(android.content.DialogInterface d, int w) {
+                        srv.stop();
+                    }
+                })
+                .setOnCancelListener(new android.content.DialogInterface.OnCancelListener() {
+                    @Override
+                    public void onCancel(android.content.DialogInterface d) {
+                        srv.stop();
+                    }
+                })
                 .show();
     }
 
@@ -660,6 +734,18 @@ def main() -> int:
           '    private void parseJson(String apiUrl, String jsonStr) {',
           JAVA_PAN_INJ + '    private void parseJson(String apiUrl, String jsonStr) {',
           "ApiConfig：网盘 Cookie 注入方法", tok5, report)
+
+    tok6 = BN % "PAN-SYNC"
+    sync_dst = os.path.join(app, "src/main/java/com/github/tvbox/osc/util/PanCookieSyncServer.java")
+    sync_src = os.path.normpath(os.path.join(
+        os.path.dirname(os.path.abspath(__file__)), "..", "patches", "PanCookieSyncServer.java"))
+    if os.path.isfile(sync_dst) and tok6 in read(sync_dst):
+        report.append("  = 已应用：局域网扫码录入服务类")
+    elif not os.path.isfile(sync_src):
+        report.append(f"  ✗ 补丁模板缺失：{sync_src}")
+    else:
+        write(sync_dst, read(sync_src))
+        report.append("  ✓ 局域网扫码录入服务类（PanCookieSyncServer.java）")
 
     print("== 自用化补丁 ==")
     for line in report:
