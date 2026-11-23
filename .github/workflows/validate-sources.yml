@@ -68,7 +68,8 @@ jobs:
             exit 0
           fi
           rm -rf /tmp/data && mkdir -p /tmp/data
-          cp dist/tvbox.json dist/interfaces.json dist/report.md /tmp/data/ 2>/dev/null || true
+          cp app/src/main/assets/builtin/tvbox.json /tmp/data/tvbox.json 2>/dev/null || cp dist/tvbox.json /tmp/data/
+          cp dist/interfaces.json dist/report.md /tmp/data/ 2>/dev/null || true
           cp dist/interfaces.md /tmp/data/ 2>/dev/null || true
           cp README-DATA.md /tmp/data/README.md 2>/dev/null || true
           cd /tmp/data
@@ -78,6 +79,11 @@ jobs:
           git add -A
           git commit -q -m "data: 自动更新 $(date -u +%Y-%m-%dT%H:%M:%SZ)" || echo "无变化"
           git push -f "https://x-access-token:${TVB_DATA_TOKEN}@github.com/${TVB_DATA_REPO}.git" main:main
+
+      - name: 并入指定接口站点
+        run: python3 custom/scripts/merge_extra_sources.py
+      - name: 生成 App 就绪版配置
+        run: python3 custom/scripts/merge_assets.py --root .
 
       - name: 写入任务摘要
         run: |
