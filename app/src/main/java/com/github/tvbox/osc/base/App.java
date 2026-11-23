@@ -153,6 +153,12 @@ public class App extends MultiDexApplication {
         putDefault(HawkConfig.SEARCH_VIEW, 1);               //搜索展示: 0=文字列表, 1=缩略图
         putDefault(HawkConfig.PARSE_WEBVIEW, true);          //嗅探Webview: true=系统自带, false=XWalkView
         putDefault(HawkConfig.DOH_URL, 0);                   //安全DNS: 0=关闭, 1=腾讯, 2=阿里, 3=360, 4=Google, 5=AdGuard, 6=Quad9
+        // [TVB-CUSTOM:PRESET] 预置配置地址：App 内“配置地址→历史”可直接点选
+        putDefault(HawkConfig.API_HISTORY, new java.util.ArrayList<String>(java.util.Arrays.asList(
+                "assets://builtin/tvbox.json",
+                "https://raw.githubusercontent.com/OWNER/REPO/main/dist/tvbox.json",
+                "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
+        )));
 
     }
 

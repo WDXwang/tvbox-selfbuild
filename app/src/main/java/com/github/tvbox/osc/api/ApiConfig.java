@@ -140,6 +140,24 @@ public class ApiConfig {
     public void loadConfig(boolean useCache, LoadConfigCallback callback, Activity activity) {
         // Embedded Source : Update in Strings.xml if required
         String apiUrl = Hawk.get(HawkConfig.API_URL, HomeActivity.getRes().getString(R.string.app_source));
+        // [TVB-CUSTOM:ASSET] 支持 assets:// 内置配置（无需网络也能出内容）
+        if (apiUrl.startsWith("assets://")) {
+            try {
+                java.io.InputStream in = App.getInstance().getAssets().open(apiUrl.substring(9));
+                java.io.ByteArrayOutputStream bos = new java.io.ByteArrayOutputStream();
+                byte[] buf = new byte[8192];
+                int n;
+                while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
+                in.close();
+                parseJson(apiUrl, new String(bos.toByteArray(), "UTF-8"));
+                callback.success();
+                return;
+            } catch (Throwable th) {
+                th.printStackTrace();
+                callback.error("内置配置读取失败: " + th.getMessage());
+                return;
+            }
+        }
         if (apiUrl.isEmpty()) {
             callback.error("源地址为空");
             return;

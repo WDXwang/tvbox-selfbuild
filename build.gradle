@@ -2,6 +2,9 @@
 buildscript {
     ext.kotlin_version = "1.9.25"
     repositories {
+        // [TVB-CUSTOM:REPO] 官方仓库前置，阿里云镜像仅作后备
+        google()
+        mavenCentral()
         maven { url "https://maven.aliyun.com/repository/public" }
         maven { url "https://maven.aliyun.com/repository/central" }
         maven { url "https://maven.aliyun.com/repository/google" }
@@ -21,12 +24,16 @@ buildscript {
         // in the individual module build.gradle files
         classpath("com.android.tools:r8:8.5.35")
         classpath 'com.yanzhenjie.andserver:plugin:2.1.12'
-        classpath "com.chaquo.python:gradle:12.0.1"
+        // [TVB-CUSTOM:PYRAMID]
+        // classpath "com.chaquo.python:gradle:12.0.1"
     }
 }
 
 allprojects {
     repositories {
+        // [TVB-CUSTOM:REPO] 官方仓库前置，阿里云镜像仅作后备
+        google()
+        mavenCentral()
         maven { url "https://maven.aliyun.com/repository/public" }
         maven { url "https://maven.aliyun.com/repository/central" }
         maven { url "https://maven.aliyun.com/repository/google" }

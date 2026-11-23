@@ -236,6 +236,29 @@ def main() -> int:
           '${project.findProperty(\'tvbTag\') ?: \'generic\'}.apk"  // ' + tok,
           "build.gradle：APK 文件名带设备标识", tok, report)
 
+    # 8) Maven 仓库前置：官方仓库优先，阿里云镜像仅作后备
+    #    阿里云 repository/central 对部分 androidx 构件返回 502，Gradle 遇 5xx 不回退，
+    #    直接构建失败；把 google()/mavenCentral() 放到最前面即可规避。
+    tok = BN % "REPO"
+    root_gradle = os.path.join(root, "build.gradle")
+    if not os.path.isfile(root_gradle):
+        report.append(f"  ✗ 文件缺失：{root_gradle}")
+    else:
+        text = read(root_gradle)
+        if tok in text:
+            report.append("  = 已应用：根 build.gradle：官方仓库前置")
+        else:
+            anchor = '        maven { url "https://maven.aliyun.com/repository/public" }'
+            count = text.count(anchor)
+            if count == 0:
+                report.append("  ✗ 锚点缺失（上游代码可能变了）：根 build.gradle：官方仓库前置")
+            else:
+                insert = ('        // ' + tok + ' 官方仓库前置，阿里云镜像仅作后备\n'
+                          '        google()\n'
+                          '        mavenCentral()\n')
+                write(root_gradle, text.replace(anchor, insert + anchor))
+                report.append(f"  ✓ 根 build.gradle：google/mavenCentral 前置仓库（{count} 处）")
+
     print("== 自用化补丁 ==")
     for line in report:
         print(line)

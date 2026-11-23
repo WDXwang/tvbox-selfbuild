@@ -1,4 +1,4 @@
 rootProject.name = "TVBox"
 include ':app'
 include ':quickjs'
-include ':pyramid'
+// include ':pyramid'  // [TVB-CUSTOM:PYRAMID] 不使用 Python 源
