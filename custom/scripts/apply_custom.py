@@ -78,7 +78,7 @@ JAVA_RETRY = """    // [TVB-CUSTOM:RETRY-M] 4xx/5xx 时自动换 UA / 换加速�
                     public void onError(Response<String> response) {
                         super.onError(response);
                         if (attempt >= 3) {
-                            callback.error("拉取配置失败，请检查网络或换个配置地址重试");
+                            loadBuiltinFallback(callback);
                         } else {
                             retryLoadConfig(apiUrl, configUrl, configKey, cache, attempt + 1, callback);
                         }
@@ -86,7 +86,24 @@ JAVA_RETRY = """    // [TVB-CUSTOM:RETRY-M] 4xx/5xx 时自动换 UA / 换加速�
                 });
     }
 
-    // 原始地址 <-> ghfast.top 加速地址互换；非 GitHub 地址返回 null
+    // [TVB-CUSTOM:LOCK-FB] 云端全挂时回退到随 APK 打包的内置配置
+    private void loadBuiltinFallback(final LoadConfigCallback callback) {
+        try {
+            java.io.InputStream in = App.getInstance().getAssets().open("builtin/tvbox.json");
+            java.io.ByteArrayOutputStream bos = new java.io.ByteArrayOutputStream();
+            byte[] buf = new byte[8192];
+            int n;
+            while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
+            in.close();
+            parseJson("assets://builtin/tvbox.json", new String(bos.toByteArray(), "UTF-8"));
+            callback.success();
+        } catch (Throwable th) {
+            th.printStackTrace();
+            callback.error("拉取配置失败：云端地址与内置配置都不可用");
+        }
+    }
+
+    // 原始地址 <-> ghfast.top 加速地址互换 加速地址互换；非 GitHub 地址返回 null
     private String alternateUrl(String url) {
         final String accel = "https://ghfast.top/";
         if (url.startsWith(accel)) {
@@ -460,6 +477,41 @@ def main() -> int:
           '    public void loadJar(boolean useCache, String spider, LoadConfigCallback callback) {',
           JAVA_RETRY + '    public void loadJar(boolean useCache, String spider, LoadConfigCallback callback) {',
           "ApiConfig：新增重试与地址互换方法", tok3, report)
+
+    # 12) 锁定配置地址：固定用云端校验仓，禁止用户修改
+    lock_on = bool(app_info.get("lockConfig"))
+    lock_url = str(app_info.get("lockedConfigUrl") or "").replace("{REPO}", repo)
+    tok = BN % "LOCK"
+    if lock_on and lock_url:
+        for rel in ("app/src/main/res/values/strings.xml",
+                    "app/src/main/res/values-zh/strings.xml"):
+            lp = os.path.join(root, rel)
+            if not os.path.isfile(lp):
+                continue
+            text = read(lp)
+            new = re.sub(r'<string name="app_source">.*?</string>',
+                         '<string name="app_source">' + lock_url + '</string>', text)
+            if new != text:
+                write(lp, new)
+                report.append(f"  ✓ {rel}：app_source→锁定地址")
+            else:
+                report.append(f"  = {rel}：锁定地址已在位")
+
+        # 忽略用户保存的 API_URL，只用 app_source
+        tok_a = BN % "LOCK-A"
+        apply(api_java,
+              '        String apiUrl = Hawk.get(HawkConfig.API_URL, HomeActivity.getRes().getString(R.string.app_source));',
+              '        // ' + tok_a + ' 配置地址已锁定：忽略用户保存值，只用 app_source\n'
+              '        String apiUrl = HomeActivity.getRes().getString(R.string.app_source);',
+              "ApiConfig：忽略用户保存的配置地址", tok_a, report)
+
+        # 设置页隐藏“配置地址”入口
+        tok_u = BN % "LOCK-UI"
+        apply(os.path.join(app, "src/main/java/com/github/tvbox/osc/ui/fragment/ModelSettingFragment.java"),
+              '        tvApi.setText(Hawk.get(HawkConfig.API_URL, ""));',
+              '        tvApi.setText("已锁定");\n'
+              '        findViewById(R.id.llApi).setVisibility(View.GONE);  // ' + tok_u,
+              "设置页：隐藏配置地址入口", tok_u, report)
 
     print("== 自用化补丁 ==")
     for line in report:
