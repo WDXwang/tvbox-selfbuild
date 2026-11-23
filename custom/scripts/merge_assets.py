@@ -148,6 +148,43 @@ def main() -> int:
             label = (i.get("name") or "接口")[:14]
             presets.append(f"接口 {label}（{i.get('sites')} 站）|{i['url']}")
 
+    # [TVB-CUSTOM:ACCEL] GitHub 加速前缀：只改写 GitHub 直链，本地 assets 与其他地址不动
+    try:
+        info = json.loads(open(os.path.join(root, "custom/config/app_info.json"),
+                               encoding="utf-8").read())
+        gacc = (info.get("ghAccelPrefix") or "").strip()
+    except Exception:  # noqa: BLE001
+        gacc = ""
+
+    def accel(line: str) -> str:
+        if "|" not in line:
+            return line
+        name, url = line.split("|", 1)
+        for host in ("https://raw.githubusercontent.com/", "https://github.com/",
+                     "https://gist.githubusercontent.com/"):
+            if url.startswith(host):
+                return name + "|" + gacc + url
+        return line
+
+    if gacc:
+        presets = [accel(x) for x in presets]
+        for fname in sorted(os.listdir(assets)):
+            if not (fname.startswith("full-") and fname.endswith(".json")):
+                continue
+            fp = os.path.join(assets, fname)
+            try:
+                cfg = json.loads(open(fp, encoding="utf-8").read())
+            except Exception:  # noqa: BLE001
+                continue
+            sp = str(cfg.get("spider") or "")
+            for host in ("https://raw.githubusercontent.com/", "https://github.com/"):
+                if sp.startswith(host):
+                    cfg["spider"] = gacc + sp
+                    with open(fp, "w", encoding="utf-8") as f:
+                        json.dump(cfg, f, ensure_ascii=False, indent=1)
+                    break
+        print(f"加速前缀 {gacc} 已应用于预置与完整仓 spider")
+
     with open(os.path.join(dist, "presets.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(presets) + "\n")
     os.makedirs(dist, exist_ok=True)

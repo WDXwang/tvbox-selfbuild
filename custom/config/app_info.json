@@ -19,5 +19,7 @@
       "name": "高天流云 0821（完整仓，含爬虫）",
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
     }
-  ]
+  ],
+  "ghAccelPrefix": "https://ghfast.top/",
+  "_加速说明": "GitHub 链接前缀加速；置空字符串即关闭。只作用于 raw.githubusercontent.com / github.com 开头的地址。"
 }

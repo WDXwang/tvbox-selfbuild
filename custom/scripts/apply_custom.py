@@ -26,6 +26,80 @@ from typing import List, Tuple
 
 BN = "[TVB-CUSTOM:%s]"
 
+JAVA_MULTIREPO = """    // [TVB-CUSTOM:MULTIREPO-M] 多仓(urls)支持：依次尝试各子仓，首个可用即加载；子仓地址写入配置历史
+    private boolean loadMultiRepo(final String apiUrl, final String json, final LoadConfigCallback callback) {
+        com.google.gson.JsonObject root;
+        try {
+            root = com.google.gson.JsonParser.parseString(json).getAsJsonObject();
+        } catch (Throwable th) {
+            return false;
+        }
+        if (root == null || root.has("sites")) return false;
+        com.google.gson.JsonArray urls = null;
+        if (root.has("urls")) {
+            urls = root.getAsJsonArray("urls");
+        } else if (root.has("video") && root.getAsJsonObject("video").has("urls")) {
+            urls = root.getAsJsonObject("video").getAsJsonArray("urls");
+        }
+        if (urls == null || urls.size() == 0) return false;
+        final java.util.List<String> list = new java.util.ArrayList<String>();
+        for (int i = 0; i < urls.size(); i++) {
+            com.google.gson.JsonElement el = urls.get(i);
+            if (el == null) continue;
+            if (el.isJsonPrimitive()) {
+                String u = el.getAsString().trim();
+                if (!u.isEmpty()) list.add(u);
+            } else if (el.isJsonObject()) {
+                String u = DefaultConfig.safeJsonString(el.getAsJsonObject(), "url", "").trim();
+                if (!u.isEmpty()) list.add(u);
+            }
+        }
+        if (list.isEmpty()) return false;
+        try {
+            java.util.ArrayList<String> his = Hawk.get(HawkConfig.API_HISTORY, new java.util.ArrayList<String>());
+            for (int i = 0; i < list.size(); i++) {
+                if (!his.contains(list.get(i))) his.add(list.get(i));
+            }
+            while (his.size() > 30) his.remove(0);
+            Hawk.put(HawkConfig.API_HISTORY, his);
+        } catch (Throwable ignore) {
+        }
+        tryLoadMultiChild(list, 0, callback);
+        return true;
+    }
+
+    private void tryLoadMultiChild(final java.util.List<String> list, final int idx, final LoadConfigCallback callback) {
+        if (idx >= list.size()) {
+            callback.error("多仓里的仓库都无法打开");
+            return;
+        }
+        final String childUrl = list.get(idx);
+        OkGo.<String>get(childUrl)
+                .headers("User-Agent", userAgent)
+                .headers("Accept", requestAccept)
+                .execute(new AbsCallback<String>() {
+                    @Override
+                    public void onSuccess(Response<String> response) {
+                        try {
+                            parseJson(childUrl, response.body());
+                            callback.success();
+                        } catch (Throwable th) {
+                            th.printStackTrace();
+                            tryLoadMultiChild(list, idx + 1, callback);
+                        }
+                    }
+
+                    @Override
+                    public void onError(Response<String> response) {
+                        super.onError(response);
+                        tryLoadMultiChild(list, idx + 1, callback);
+                    }
+                });
+    }
+
+"""
+
+
 
 def read(path: str) -> str:
     with open(path, "r", encoding="utf-8") as f:
@@ -258,6 +332,24 @@ def main() -> int:
                           '        mavenCentral()\n')
                 write(root_gradle, text.replace(anchor, insert + anchor))
                 report.append(f"  ✓ 根 build.gradle：google/mavenCentral 前置仓库（{count} 处）")
+
+    # 9) 原生多仓(urls)支持：ApiConfig 识别 urls 并异步挑可用子仓加载
+    tok = BN % "MULTIREPO"
+    api_java = os.path.join(app, "src/main/java/com/github/tvbox/osc/api/ApiConfig.java")
+    apply(api_java,
+          '                            String json = response.body();\n'
+          '                            parseJson(apiUrl, json);',
+          '                            String json = response.body();\n'
+          '                            // ' + tok + ' 多仓(urls)：先识别并异步加载可用子仓\n'
+          '                            if (loadMultiRepo(apiUrl, json, callback)) return;\n'
+          '                            parseJson(apiUrl, json);',
+          "ApiConfig：加载时识别多仓(urls)", tok, report)
+
+    tok2 = BN % "MULTIREPO-M"
+    apply(api_java,
+          '    private void parseJson(String apiUrl, String jsonStr) {',
+          JAVA_MULTIREPO + '    private void parseJson(String apiUrl, String jsonStr) {',
+          "ApiConfig：新增多仓子仓加载方法", tok2, report)
 
     print("== 自用化补丁 ==")
     for line in report:
