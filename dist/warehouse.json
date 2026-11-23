@@ -1,0 +1,29 @@
+{
+ "name": "校验后的共享仓 2026-11-23",
+ "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "name": "高天流云 JS"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json",
+   "name": "高天流云 0825"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
+   "name": "高天流云 0821"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0826.json",
+   "name": "高天流云 0826"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+   "name": "高天流云 XYQ"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
+   "name": "高天流云 0827"
+  }
+ ]
+}

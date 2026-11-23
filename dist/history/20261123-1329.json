@@ -1,0 +1,16 @@
+{
+ "time": "2026-11-23T13:29:06+08:00",
+ "configs_total": 6,
+ "configs_ok": 6,
+ "collected": 449,
+ "probed": 449,
+ "direct_ok": 1,
+ "file_ok": 233,
+ "merged_sites": 8,
+ "dropped": 0,
+ "user_sites": 0,
+ "direct_ok_list": [
+  "百度┃采集"
+ ],
+ "dead_list": []
+}

@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""把“自用化”改动幂等地打进 takagen99/Box 源码。
+
+每处改动带独立标记 [TVB-CUSTOM:<项>]，重复执行不会重复插入；CI 在 assemble 前调用。
+
+改动清单：
+1. strings.xml     app_source 默认 = assets://builtin/tvbox.json；交出 app_name 由构建注入
+2. ApiConfig.java  支持 assets:// 内置配置（离线首启可用）
+3. App.java        预置“配置地址”历史（内置仓 / 云端每日校验仓 / 备用完整仓）
+4. Manifest        启动入口占位符，按参数区分 TV(LEANBACK) 与手机(LAUNCHER)
+5. build.gradle    versionCode/versionName 参数化；app_name、包名后缀参数化；
+                   release 签名从环境变量读取（密钥只在 CI Secret）
+
+用法：
+    python3 apply_custom.py --root <Box 仓库根目录> [--check]
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+from typing import List, Tuple
+
+BN = "[TVB-CUSTOM:%s]"
+
+
+def read(path: str) -> str:
+    with open(path, "r", encoding="utf-8") as f:
+        return f.read()
+
+
+def write(path: str, text: str) -> None:
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def apply(path: str, old: str, new: str, desc: str, token: str, report: List[str]) -> bool:
+    if not os.path.isfile(path):
+        report.append(f"  ✗ 文件缺失：{path}")
+        return False
+    text = read(path)
+    if token in text:
+        report.append(f"  = 已应用：{desc}")
+        return False
+    if old not in text:
+        report.append(f"  ✗ 锚点缺失（上游代码可能变了）：{desc}")
+        return False
+    write(path, text.replace(old, new, 1))
+    report.append(f"  ✓ {desc}")
+    return True
+
+
+def jstr(s: str) -> str:
+    return s.replace("\\", "\\\\").replace('"', '\\"')
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--root", default=".")
+    ap.add_argument("--app-info", default="custom/config/app_info.json")
+    ap.add_argument("--check", action="store_true")
+    args = ap.parse_args()
+
+    root = os.path.abspath(args.root)
+    app = os.path.join(root, "app")
+    report: List[str] = []
+
+    info_path = args.app_info if os.path.isabs(args.app_info) else os.path.join(root, args.app_info)
+    app_info = json.loads(read(info_path)) if os.path.isfile(info_path) else {}
+
+    repo = os.environ.get("GITHUB_REPOSITORY", "OWNER/REPO")
+    presets = [str(i.get("url", "")).replace("{REPO}", repo)
+               for i in (app_info.get("presetConfigUrls") or []) if i.get("url")]
+    # merge_assets.py 生成的预置清单优先（名字|地址）
+    presets_file = os.path.join(root, "dist/presets.txt")
+    if os.path.isfile(presets_file):
+        from_file = []
+        for line in open(presets_file, encoding="utf-8"):
+            line = line.strip()
+            if not line:
+                continue
+            url = line.split("|", 1)[-1].strip()
+            if url and url not in from_file:
+                from_file.append(url)
+        if from_file:
+            presets = from_file
+    if not presets:
+        presets = ["assets://builtin/tvbox.json"]
+
+    # 1) strings.xml
+    for rel in ("app/src/main/res/values/strings.xml",
+                "app/src/main/res/values-zh/strings.xml"):
+        p = os.path.join(root, rel)
+        if not os.path.isfile(p):
+            continue
+        text = read(p)
+        new = re.sub(r'<string name="app_source">.*?</string>',
+                     '<string name="app_source">assets://builtin/tvbox.json</string>', text)
+        new = re.sub(r'\s*<string name="app_name">.*?</string>', "", new)
+        if new != text:
+            write(p, new)
+            report.append(f"  ✓ {rel}：app_source→内置仓，app_name 交给构建")
+        else:
+            report.append(f"  = {rel}：已处理")
+
+    # 2) ApiConfig：assets://
+    tok = BN % "ASSET"
+    block = f"""        // {tok} 支持 assets:// 内置配置（无需网络也能出内容）
+        if (apiUrl.startsWith("assets://")) {{
+            try {{
+                java.io.InputStream in = App.getInstance().getAssets().open(apiUrl.substring(9));
+                java.io.ByteArrayOutputStream bos = new java.io.ByteArrayOutputStream();
+                byte[] buf = new byte[8192];
+                int n;
+                while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
+                in.close();
+                parseJson(apiUrl, new String(bos.toByteArray(), "UTF-8"));
+                callback.success();
+                return;
+            }} catch (Throwable th) {{
+                th.printStackTrace();
+                callback.error("内置配置读取失败: " + th.getMessage());
+                return;
+            }}
+        }}
+"""
+    anchor = ("        String apiUrl = Hawk.get(HawkConfig.API_URL, "
+              "HomeActivity.getRes().getString(R.string.app_source));\n")
+    apply(os.path.join(app, "src/main/java/com/github/tvbox/osc/api/ApiConfig.java"),
+          anchor, anchor + block, "ApiConfig：assets:// 内置配置", tok, report)
+
+    # 3) App：预置配置地址
+    tok = BN % "PRESET"
+    quoted = ",\n                ".join(f'"{jstr(u)}"' for u in presets)
+    block = f"""        // {tok} 预置配置地址：App 内“配置地址→历史”可直接点选
+        putDefault(HawkConfig.API_HISTORY, new java.util.ArrayList<String>(java.util.Arrays.asList(
+                {quoted}
+        )));
+"""
+    p = os.path.join(app, "src/main/java/com/github/tvbox/osc/base/App.java")
+    if os.path.isfile(p):
+        text = read(p)
+        if tok in text:
+            report.append("  = 已应用：App 预置配置地址")
+        else:
+            m = re.search(r"(private void initParams\(\)\s*\{\n)", text)
+            line = re.search(r"(?m)^(\s*putDefault\(HawkConfig\.DOH_URL, 0\);.*\n)", text)
+            if line:
+                write(p, text[: line.end()] + block + text[line.end():])
+                report.append("  ✓ App：预置配置地址")
+            elif m:
+                write(p, text[: m.end()] + block + text[m.end():])
+                report.append("  ✓ App：预置配置地址（备用锚点）")
+            else:
+                report.append("  ✗ App：initParams 锚点缺失")
+    else:
+        report.append(f"  ✗ 文件缺失：{p}")
+
+    # 4) Manifest：启动分类占位符
+    tok = BN % "LAUNCHER"
+    apply(os.path.join(app, "src/main/AndroidManifest.xml"),
+          '<category android:name="android.intent.category.LAUNCHER" />\n'
+          '                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />',
+          f'<category android:name="${{tvbLauncherCategory}}" /> <!-- {tok} -->',
+          "Manifest：TV/手机启动分类切换", tok, report)
+
+    # 5) build.gradle：版本/应用名/包名后缀/启动分类
+    tok = BN % "VER"
+    apply(os.path.join(app, "build.gradle"),
+          '        versionCode 1\n        versionName "1.0.".concat(buildTime())',
+          '        versionCode = (project.findProperty(\'tvbVersionCode\') ?: 1).toInteger()\n'
+          '        versionName = (project.findProperty(\'tvbVersionName\') ?: ("1.0." + buildTime()))\n'
+          f'        // {tok} 构建参数注入：应用名 / 包名后缀 / 启动分类\n'
+          '        resValue "string", "app_name", (project.findProperty(\'tvbAppName\') ?: "TVBox")\n'
+          '        manifestPlaceholders = [tvbLauncherCategory: (project.findProperty(\'tvbLauncherCategory\') ?: "android.intent.category.LAUNCHER")]\n'
+          '        if (project.hasProperty(\'tvbAppIdSuffix\') && project.property(\'tvbAppIdSuffix\')) {\n'
+          '            applicationIdSuffix project.property(\'tvbAppIdSuffix\')\n'
+          '        }',
+          "build.gradle：版本号/应用名/包名后缀参数化", tok, report)
+
+    # 6) build.gradle：签名配置
+    tok = BN % "SIGN"
+    apply(os.path.join(app, "build.gradle"),
+          '    buildTypes {\n        release {',
+          '    signingConfigs {\n'
+          f'        // {tok} 密钥只在 CI Secret 中，仓库里没有\n'
+          '        create("tvbRelease") {\n'
+          '            def ks = System.getenv("TVB_KEYSTORE_FILE")\n'
+          '            if (ks != null && new File(ks).exists()) {\n'
+          '                storeFile file(ks)\n'
+          '                storePassword System.getenv("TVB_KEYSTORE_PASSWORD")\n'
+          '                keyAlias System.getenv("TVB_KEY_ALIAS")\n'
+          '                keyPassword System.getenv("TVB_KEY_PASSWORD")\n'
+          '            }\n'
+          '        }\n'
+          '    }\n\n'
+          '    buildTypes {\n        release {',
+          "build.gradle：签名配置读环境变量", tok, report)
+
+    tok = BN % "SIGNUSE"
+    apply(os.path.join(app, "build.gradle"),
+          '        release {\n            minifyEnabled true\n\n        }',
+          '        release {\n            minifyEnabled true\n'
+          f'            // {tok}\n'
+          '            def ks = System.getenv("TVB_KEYSTORE_FILE")\n'
+          '            if (ks != null && new File(ks).exists()) signingConfig signingConfigs.tvbRelease\n'
+          '        }',
+          "build.gradle：release 启用签名", tok, report)
+
+    # 7) 裁掉 Python 源模块（上游 pyramid 模块写死了 Windows Python 路径且要联网装 pip 包，
+    #    我们只构建 Java 播放内核，不需要它；避免 CI 因下载 Python 失败）
+    tok = BN % "PYRAMID"
+    apply(os.path.join(root, "settings.gradle"),
+          "include ':pyramid'",
+          f"// include ':pyramid'  // {tok} 不使用 Python 源",
+          "settings.gradle：移除 pyramid（Python 源）模块", tok, report)
+    apply(os.path.join(app, "build.gradle"),
+          '    pythonImplementation project(":pyramid")',
+          f'    // {tok} 不使用 Python 源',
+          "build.gradle：移除 pyramid 依赖", tok, report)
+    apply(os.path.join(root, "build.gradle"),
+          '        classpath "com.chaquo.python:gradle:12.0.1"',
+          f'        // {tok}\n'
+          '        // classpath "com.chaquo.python:gradle:12.0.1"',
+          "根 build.gradle：移除 chaquo python 插件", tok, report)
+
+    # 7) 输出文件名带设备标识
+    tok = BN % "NAME"
+    apply(os.path.join(app, "build.gradle"),
+          'def fileName = "TVBox_${variant.buildType.name}-${flavorNames}.apk"',
+          'def fileName = "TVBox_${variant.buildType.name}-${flavorNames}-'
+          '${project.findProperty(\'tvbTag\') ?: \'generic\'}.apk"  // ' + tok,
+          "build.gradle：APK 文件名带设备标识", tok, report)
+
+    print("== 自用化补丁 ==")
+    for line in report:
+        print(line)
+    if args.check:
+        return 1 if any(l.strip().startswith("✗") for l in report) else 0
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

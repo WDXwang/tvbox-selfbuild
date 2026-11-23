@@ -1,0 +1,17 @@
+# 共享 TVBox 配置源清单（每行一个配置地址，可加备注：名字 | 地址）
+# 支持：
+#   1) 单仓配置（顶层有 sites）
+#   2) 多仓配置（顶层有 urls），会自动展开子仓
+# 说明：这里是“来源清单”，最终进 APK 的只保留每日实测通过的线路。
+# 想加自己的共享源：直接追加一行 URL 即可。
+
+# --- 高天流云（gaotianliuyun/gao，老牌聚合仓，单仓/多仓混合） ---
+高天流云 0821 | https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json
+高天流云 0825 | https://raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json
+高天流云 0826 | https://raw.githubusercontent.com/gaotianliuyun/gao/master/0826.json
+高天流云 0827 | https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json
+高天流云 多仓入口 | https://raw.githubusercontent.com/gaotianliuyun/gao/master/0707.json
+
+# --- 说明 ---
+# 自动发现的新仓库会由 discover_sources.py 写入 discovered.txt，与本源清单合并采集。
+# 如发现某个源长期失效或不想采集，在本清单里用 # 注释掉即可。

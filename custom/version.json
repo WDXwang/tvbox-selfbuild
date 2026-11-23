@@ -1,0 +1,6 @@
+{
+  "code": 1000,
+  "name": "1.0.0",
+  "builds": 0,
+  "_说明": "每次构建自动 +1：versionCode=code+builds，versionName=name.<日期>.<builds>"
+}

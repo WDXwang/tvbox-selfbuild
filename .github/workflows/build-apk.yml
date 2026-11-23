@@ -1,0 +1,207 @@
+name: 构建 TVBox APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      device:
+        description: "构建哪个端"
+        type: choice
+        options: ["both", "tv", "phone"]
+        default: "both"
+      abi:
+        description: "CPU 架构（绝大多数盒子/手机用 arm64；很老的盒子选 armeabi）"
+        type: choice
+        options: ["arm64", "armeabi", "两个都要"]
+        default: "arm64"
+      refresh_sources:
+        description: "构建前重新采集并校验线路"
+        type: boolean
+        default: true
+  push:
+    tags: ["v*", "build-*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  # 1) 先算出版本号、采集校验线路、生成内置配置，作为小体积产物传给各构建任务
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      version_code: ${{ steps.ver.outputs.code }}
+      version_name: ${{ steps.ver.outputs.name }}
+      sites: ${{ steps.ver.outputs.sites }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 注入自用源（来自仓库 Secret）
+        env:
+          USER_CFG: ${{ secrets.TVB_USER_CONFIG }}
+        run: |
+          # 自用线路放在 Secret 里，不进仓库、不进公开产物
+          if [ -n "$USER_CFG" ]; then
+            printf '%s' "$USER_CFG" > custom/config/user_sources.json
+            echo "已注入 TVB_USER_CONFIG（长度 ${#USER_CFG}）"
+          else
+            echo "::warning::未配置 TVB_USER_CONFIG，内置配置将只包含自动采集的线路"
+          fi
+
+      - name: 采集共享线路
+        if: github.event_name == 'push' || inputs.refresh_sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 custom/scripts/collect_sources.py
+
+      - name: 校验线路可用性
+        if: github.event_name == 'push' || inputs.refresh_sources
+        run: python3 custom/scripts/validate_sources.py --timeout 8 --concurrency 16
+
+      - name: 生成内置配置
+        run: python3 custom/scripts/merge_assets.py --root .
+
+      - name: 计算版本号
+        id: ver
+        run: |
+          BASE=$(python3 -c "import json;print(json.load(open('custom/version.json'))['code'])")
+          CODE=$((BASE + GITHUB_RUN_NUMBER))
+          NAME="1.0.$(date -u +%Y%m%d).${GITHUB_RUN_NUMBER}"
+          SITES=$(python3 -c "import json;print(len(json.load(open('app/src/main/assets/builtin/tvbox.json'))['sites']))")
+          echo "code=$CODE" >> $GITHUB_OUTPUT
+          echo "name=$NAME" >> $GITHUB_OUTPUT
+          echo "sites=$SITES" >> $GITHUB_OUTPUT
+          echo "本次版本：$CODE / $NAME / 内置 $SITES 个站点"
+
+      - name: 打包待用素材
+        run: |
+          mkdir -p prepared
+          cp -r app/src/main/assets/builtin prepared/builtin
+          cp dist/presets.txt prepared/presets.txt || echo "assets://builtin/tvbox.json" > prepared/presets.txt
+          test -f dist/report.md && cp dist/report.md prepared/report.md || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prepared
+          path: prepared
+          retention-days: 1
+
+  # 2) 分端构建：电视版 LEANBACK 入口，手机版 LAUNCHER 入口
+  build:
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - device: tv
+            tag: tv
+            appname: "TVBox 电视版"
+            category: "android.intent.category.LEANBACK_LAUNCHER"
+            suffix: ""
+          - device: phone
+            tag: phone
+            appname: "TVBox 手机版"
+            category: "android.intent.category.LAUNCHER"
+            suffix: ".phone"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: prepared
+          path: prepared
+
+      - name: 恢复内置配置
+        run: |
+          mkdir -p app/src/main/assets
+          cp -r prepared/builtin app/src/main/assets/
+          mkdir -p dist && cp prepared/presets.txt dist/presets.txt
+
+      - name: 打自用化补丁
+        run: |
+          python3 custom/scripts/apply_custom.py --root . \
+            --app-info custom/config/app_info.json
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+
+      - name: 准备签名
+        id: sign
+        env:
+          KS_B64: ${{ secrets.TVB_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/tvb.jks"
+            echo "TVB_KEYSTORE_FILE=$RUNNER_TEMP/tvb.jks" >> "$GITHUB_ENV"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+            echo "已加载签名密钥"
+          else
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::未配置签名密钥，本次只产出临时可装的 debug 包（无法覆盖升级）"
+          fi
+
+      - name: 构建 APK
+        env:
+          TVB_KEYSTORE_PASSWORD: ${{ secrets.TVB_KEYSTORE_PASSWORD }}
+          TVB_KEY_ALIAS: ${{ secrets.TVB_KEY_ALIAS }}
+          TVB_KEY_PASSWORD: ${{ secrets.TVB_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          BUILD_TYPE=$([ "${{ steps.sign.outputs.signed }}" = "true" ] && echo Release || echo Debug)
+          echo "可选构建任务："
+          ./gradlew -q :app:tasks --all | grep -E "assemble.*${BUILD_TYPE}$" | head -20 || true
+
+          ABIS="${{ inputs.abi }}"
+          [ -z "$ABIS" ] && ABIS="arm64"
+          if [ "$ABIS" = "两个都要" ]; then ABIS="arm64 armeabi"; fi
+
+          for AB in $ABIS; do
+            if [ "$AB" = "arm64" ]; then VARIANT="Arm64GenericNormal"; else VARIANT="ArmeabiGenericNormal"; fi
+            echo "== 构建 $AB / ${{ matrix.tag }} =="
+            ./gradlew --no-daemon --stacktrace \
+              -Dorg.gradle.jvmargs="-Xmx3g -XX:MaxMetaspaceSize=1g" \
+              ":app:assemble${VARIANT}${BUILD_TYPE}" \
+              -PtvbVersionCode=${{ needs.prepare.outputs.version_code }} \
+              -PtvbVersionName=${{ needs.prepare.outputs.version_name }} \
+              -PtvbAppName="${{ matrix.appname }}" \
+              -PtvbLauncherCategory="${{ matrix.category }}" \
+              -PtvbAppIdSuffix="${{ matrix.suffix }}" \
+              -PtvbTag="${{ matrix.tag }}-$AB"
+          done
+
+          echo "== 产物 =="
+          find app/build/outputs/apk -name "*.apk" -printf "%p  %k KB\n"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk-${{ matrix.tag }}
+          path: app/build/outputs/apk/**/*.apk
+          if-no-files-found: error
+
+      - name: 发布到 Release（仅打 tag 时）
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          FILES=$(find app/build/outputs/apk -name "*.apk")
+          echo "$FILES"
+          gh release create "${GITHUB_REF_NAME}" \
+            --title "TVBox 自用构建 ${GITHUB_REF_NAME}" \
+            --notes "内置 ${{ needs.prepare.outputs.sites }} 个已校验站点；版本 ${{ needs.prepare.outputs.version_name }}" \
+            $FILES || gh release upload "${GITHUB_REF_NAME}" $FILES --clobber

@@ -1,0 +1,23 @@
+{
+  "_说明": "应用与构建参数。改完提交即可，下次 Actions 构建时生效。",
+  "appNameBase": "TVBox 自用版",
+  "appNameTv": "TVBox 电视版",
+  "appNamePhone": "TVBox 手机版",
+  "applicationId": "com.github.tvbox.osc.tk",
+  "applicationIdSuffixPhone": ".phone",
+  "buildBothDevices": true,
+  "presetConfigUrls": [
+    {
+      "name": "内置自用仓（离线，随 APK 打包）",
+      "url": "assets://builtin/tvbox.json"
+    },
+    {
+      "name": "云端每日校验仓（自动更新）",
+      "url": "https://raw.githubusercontent.com/{REPO}/main/dist/tvbox.json"
+    },
+    {
+      "name": "高天流云 0821（完整仓，含爬虫）",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
+    }
+  ]
+}

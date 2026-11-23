@@ -1,0 +1,79 @@
+name: 每日线路校验
+
+on:
+  schedule:
+    # GitHub cron 是 UTC；19:00 UTC = 次日 03:00 北京时间
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+    inputs:
+      include_user_sources:
+        description: "是否把自用源也纳入校验并写入 dist（仅私有仓库建议开启）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-validate
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 注入自用源（可选）
+        if: inputs.include_user_sources
+        env:
+          USER_CFG: ${{ secrets.TVB_USER_CONFIG }}
+        run: |
+          if [ -n "$USER_CFG" ]; then
+            printf '%s' "$USER_CFG" > custom/config/user_sources.json
+            echo "已注入自用源"
+          else
+            echo "未配置 TVB_USER_CONFIG，跳过"
+          fi
+
+      - name: 自动发现新的共享源
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 custom/scripts/discover_sources.py --max-repos 20 --max-lines 40
+        continue-on-error: true
+
+      - name: 采集配置
+        run: python3 custom/scripts/collect_sources.py
+
+      - name: 校验线路
+        run: python3 custom/scripts/validate_sources.py --timeout 8 --concurrency 16
+
+      - name: 写入任务摘要
+        run: |
+          {
+            echo "## 本次校验结果"
+            echo ""
+            cat dist/report.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 提交校验结果
+        run: |
+          git config user.name "tvbox-bot"
+          git config user.email "tvbox-bot@users.noreply.github.com"
+          git add dist custom/sources/discovered.txt
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: 线路校验 $(date -u +%F) [skip ci]"
+            git push
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tvbox-dist
+          path: dist
+          retention-days: 14

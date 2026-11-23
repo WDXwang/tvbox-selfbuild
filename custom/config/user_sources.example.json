@@ -1,0 +1,16 @@
+{
+  "_说明": "把你自用的播放线路放在这里。两种填法任选一种：",
+  "_填法A": "config_url 填一个远程单仓/多仓配置地址（每天会自动重新拉取）",
+  "_填法B": "把整个配置 JSON 内联到 config 字段里（离线可用，随 APK 打包）",
+  "_站点字段": "sites 里每个站点至少要有 key/name/type/api；type 0=xml采集, 1=json采集, 3=爬虫(jar/js/csp_*), 4=外部api",
+  "_直播字段": "lives 数组原样保留进内置配置，可填 {name,type,url,playerType}",
+  "config_url": "",
+  "config": {
+    "name": "我的自用线路",
+    "spider": "",
+    "wallpaper": "",
+    "sites": [],
+    "lives": [],
+    "parses": []
+  }
+}

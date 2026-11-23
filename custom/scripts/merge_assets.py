@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""把校验后的配置写进 App 资产，成为“离线内置配置”，并生成预置地址清单。
+
+产物：
+    app/src/main/assets/builtin/tvbox.json     主内置配置（自用源 + 实测线路）
+    app/src/main/assets/builtin/full-<n>.json  完整备用仓（含各自 spider，可整仓切换）
+    app/src/main/assets/builtin/meta.json      构建信息（日期/站点数/来源）
+    dist/presets.txt                            App 内“配置历史”预置项
+
+用法：
+    python3 merge_assets.py --root <Box 仓库根目录>
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import json
+import os
+import shutil
+import sys
+from typing import List
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tvbox_lib as T  # noqa: E402
+
+
+def load_fallback(root: str) -> dict:
+    """没有 dist 时，退回用自用源文件里的内联配置。"""
+    p = os.path.join(root, "custom/config/user_sources.json")
+    if not os.path.isfile(p):
+        p = os.path.join(root, "custom/config/user_sources.example.json")
+    if os.path.isfile(p):
+        try:
+            raw = json.loads(open(p, encoding="utf-8").read())
+            cfg = raw.get("config")
+            if isinstance(cfg, dict) and cfg.get("sites"):
+                return cfg
+        except Exception:
+            pass
+    return {"name": "空配置（等待填写自用源）", "sites": []}
+
+
+def sanitize_for_app(cfg: dict) -> dict:
+    """只保留 Box 解析的字段，避免私有 / 调试字段进 APK。"""
+    out = {}
+    for k in ("name", "spider", "wallpaper", "logo", "lives", "parses", "flags",
+              "rules", "doh", "ads", "livePlayHeaders"):
+        if k in cfg and cfg[k]:
+            out[k] = cfg[k]
+    sites = []
+    for s in cfg.get("sites") or []:
+        if not isinstance(s, dict):
+            continue
+        item = {k: v for k, v in s.items() if not str(k).startswith("_")}
+        if not item.get("key") or not item.get("api"):
+            continue
+        try:
+            item["type"] = int(item.get("type") or 0)
+        except Exception:
+            item["type"] = 0
+        sites.append(item)
+    out["sites"] = sites
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--root", default=".")
+    ap.add_argument("--dist", default="dist")
+    ap.add_argument("--backups", type=int, default=2, help="内置完整备用仓数量")
+    args = ap.parse_args()
+
+    root = os.path.abspath(args.root)
+    dist = os.path.join(root, args.dist) if not os.path.isabs(args.dist) else args.dist
+    assets = os.path.join(root, "app/src/main/assets/builtin")
+    os.makedirs(assets, exist_ok=True)
+
+    main_cfg_path = os.path.join(dist, "tvbox.json")
+    if os.path.isfile(main_cfg_path):
+        cfg = json.loads(open(main_cfg_path, encoding="utf-8").read())
+        source_desc = "dist/tvbox.json（每日校验产物）"
+    else:
+        cfg = load_fallback(root)
+        source_desc = "custom/config/user_sources.json（内联兜底）"
+
+    clean = sanitize_for_app(cfg)
+    if not clean["sites"]:
+        print("[警告] 内置配置没有站点，App 首次启动会提示配置为空。请填好自用源后重跑。")
+    with open(os.path.join(assets, "tvbox.json"), "w", encoding="utf-8") as f:
+        json.dump(clean, f, ensure_ascii=False, indent=1)
+
+    # 完整备用仓（保留 spider，整仓切换即可用）
+    presets: List[str] = ["内置自用仓（离线）|assets://builtin/tvbox.json"]
+    collected_p = os.path.join(dist, "collected.json")
+    if args.backups > 0 and os.path.isfile(collected_p):
+        collected = json.loads(open(collected_p, encoding="utf-8").read())
+        cands = [c for c in collected.get("configs", [])
+                 if c.get("ok") and c.get("kind") == "single" and int(c.get("site_count") or 0) > 10]
+        cands.sort(key=lambda c: -int(c.get("site_count") or 0))
+        picked = []
+        for c in cands:
+            if len(picked) >= args.backups:
+                break
+            if any(p["url"] == c["url"] for p in picked):
+                continue
+            picked.append(c)
+        for i, c in enumerate(picked, 1):
+            r = T.http_get(c["url"], timeout=15, retries=2)
+            if not r.ok:
+                continue
+            try:
+                full = T.loads_lenient(r.text)
+            except Exception:
+                continue
+            if not isinstance(full, dict) or not T.sites_of(full):
+                continue
+            # 完整仓也要剔除成人/违规站点，避免内置包里混入
+            clean_sites = [x for x in T.sites_of(full) if not T.is_blocked(x)]
+            if len(clean_sites) < 10:
+                continue
+            if len(clean_sites) != len(T.sites_of(full)):
+                if isinstance(full.get("sites"), list):
+                    full["sites"] = clean_sites
+                elif isinstance(full.get("video"), dict) and isinstance(full["video"].get("sites"), list):
+                    full["video"]["sites"] = clean_sites
+            name = f"full-{i}"
+            with open(os.path.join(assets, name + ".json"), "w", encoding="utf-8") as f:
+                json.dump(full, f, ensure_ascii=False, indent=1)
+            label = (c.get("name") or c["url"].split("/")[-1])[:20]
+            presets.append(f"完整仓 {label}（内置 {len(clean_sites)} 站）|assets://builtin/{name}.json")
+
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if repo:
+        presets.append(f"云端每日校验仓|https://raw.githubusercontent.com/{repo}/main/dist/tvbox.json")
+
+    with open(os.path.join(dist, "presets.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(presets) + "\n")
+    os.makedirs(dist, exist_ok=True)
+
+    meta = {
+        "generated_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+        "sites": len(clean["sites"]),
+        "source": source_desc,
+        "presets": len(presets),
+    }
+    with open(os.path.join(assets, "meta.json"), "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1)
+
+    print(f"内置配置 -> {assets}/tvbox.json（{len(clean['sites'])} 站点，来源：{source_desc}）")
+    print(f"预置地址 {len(presets)} 条 -> dist/presets.txt")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
