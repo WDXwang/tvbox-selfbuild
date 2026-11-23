@@ -13,14 +13,8 @@ android {
     defaultConfig {
         applicationId 'com.github.tvbox.osc.tk'
         targetSdkVersion 28
-        versionCode = (project.findProperty('tvbVersionCode') ?: 1).toInteger()
-        versionName = (project.findProperty('tvbVersionName') ?: ("1.0." + buildTime()))
-        // [TVB-CUSTOM:VER] 构建参数注入：应用名 / 包名后缀 / 启动分类
-        resValue "string", "app_name", (project.findProperty('tvbAppName') ?: "TVBox")
-        manifestPlaceholders = [tvbLauncherCategory: (project.findProperty('tvbLauncherCategory') ?: "android.intent.category.LAUNCHER")]
-        if (project.hasProperty('tvbAppIdSuffix') && project.property('tvbAppIdSuffix')) {
-            applicationIdSuffix project.property('tvbAppIdSuffix')
-        }
+        versionCode 1
+        versionName "1.0.".concat(buildTime())
         multiDexEnabled true
         //设置room的Schema的位置
         javaCompileOptions {
@@ -34,25 +28,10 @@ android {
         exclude 'META-INF/DEPENDENCIES'
     }
 
-    signingConfigs {
-        // [TVB-CUSTOM:SIGN] 密钥只在 CI Secret 中，仓库里没有
-        create("tvbRelease") {
-            def ks = System.getenv("TVB_KEYSTORE_FILE")
-            if (ks != null && new File(ks).exists()) {
-                storeFile file(ks)
-                storePassword System.getenv("TVB_KEYSTORE_PASSWORD")
-                keyAlias System.getenv("TVB_KEY_ALIAS")
-                keyPassword System.getenv("TVB_KEY_PASSWORD")
-            }
-        }
-    }
-
     buildTypes {
         release {
             minifyEnabled true
-            // [TVB-CUSTOM:SIGNUSE]
-            def ks = System.getenv("TVB_KEYSTORE_FILE")
-            if (ks != null && new File(ks).exists()) signingConfig signingConfigs.tvbRelease
+
         }
     }
 
@@ -97,7 +76,7 @@ android {
         variant.outputs.configureEach { output ->
             def flavorNames = variant.productFlavors.collect { it.name == "normal" ? "java" : it.name }.join('-')
             // 构建自定义文件名
-            def fileName = "TVBox_${variant.buildType.name}-${flavorNames}-${project.findProperty('tvbTag') ?: 'generic'}.apk"  // [TVB-CUSTOM:NAME]
+            def fileName = "TVBox_${variant.buildType.name}-${flavorNames}.apk"
             outputFileName = fileName
         }
     }
@@ -145,7 +124,7 @@ dependencies {
     implementation 'androidx.recyclerview:recyclerview:1.3.2'
     implementation 'com.google.android.material:material:1.12.0'
     implementation project(path: ':quickjs')
-    // [TVB-CUSTOM:PYRAMID] 不使用 Python 源
+    pythonImplementation project(":pyramid")
     
     kapt 'androidx.room:room-compiler:2.6.1'
     implementation 'com.github.alidili:FlowLayout:v1.5'

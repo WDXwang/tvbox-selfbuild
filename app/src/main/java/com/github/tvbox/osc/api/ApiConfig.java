@@ -140,24 +140,6 @@ public class ApiConfig {
     public void loadConfig(boolean useCache, LoadConfigCallback callback, Activity activity) {
         // Embedded Source : Update in Strings.xml if required
         String apiUrl = Hawk.get(HawkConfig.API_URL, HomeActivity.getRes().getString(R.string.app_source));
-        // [TVB-CUSTOM:ASSET] 支持 assets:// 内置配置（无需网络也能出内容）
-        if (apiUrl.startsWith("assets://")) {
-            try {
-                java.io.InputStream in = App.getInstance().getAssets().open(apiUrl.substring(9));
-                java.io.ByteArrayOutputStream bos = new java.io.ByteArrayOutputStream();
-                byte[] buf = new byte[8192];
-                int n;
-                while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
-                in.close();
-                parseJson(apiUrl, new String(bos.toByteArray(), "UTF-8"));
-                callback.success();
-                return;
-            } catch (Throwable th) {
-                th.printStackTrace();
-                callback.error("内置配置读取失败: " + th.getMessage());
-                return;
-            }
-        }
         if (apiUrl.isEmpty()) {
             callback.error("源地址为空");
             return;
@@ -200,8 +182,6 @@ public class ApiConfig {
                     public void onSuccess(Response<String> response) {
                         try {
                             String json = response.body();
-                            // [TVB-CUSTOM:MULTIREPO] 多仓(urls)：先识别并异步加载可用子仓
-                            if (loadMultiRepo(apiUrl, json, callback)) return;
                             parseJson(apiUrl, json);
                             try {
                                 File cacheDir = cache.getParentFile();
@@ -364,77 +344,6 @@ public class ApiConfig {
     }
 
     private static  String jarCache ="true";
-    // [TVB-CUSTOM:MULTIREPO-M] 多仓(urls)支持：依次尝试各子仓，首个可用即加载；子仓地址写入配置历史
-    private boolean loadMultiRepo(final String apiUrl, final String json, final LoadConfigCallback callback) {
-        com.google.gson.JsonObject root;
-        try {
-            root = com.google.gson.JsonParser.parseString(json).getAsJsonObject();
-        } catch (Throwable th) {
-            return false;
-        }
-        if (root == null || root.has("sites")) return false;
-        com.google.gson.JsonArray urls = null;
-        if (root.has("urls")) {
-            urls = root.getAsJsonArray("urls");
-        } else if (root.has("video") && root.getAsJsonObject("video").has("urls")) {
-            urls = root.getAsJsonObject("video").getAsJsonArray("urls");
-        }
-        if (urls == null || urls.size() == 0) return false;
-        final java.util.List<String> list = new java.util.ArrayList<String>();
-        for (int i = 0; i < urls.size(); i++) {
-            com.google.gson.JsonElement el = urls.get(i);
-            if (el == null) continue;
-            if (el.isJsonPrimitive()) {
-                String u = el.getAsString().trim();
-                if (!u.isEmpty()) list.add(u);
-            } else if (el.isJsonObject()) {
-                String u = DefaultConfig.safeJsonString(el.getAsJsonObject(), "url", "").trim();
-                if (!u.isEmpty()) list.add(u);
-            }
-        }
-        if (list.isEmpty()) return false;
-        try {
-            java.util.ArrayList<String> his = Hawk.get(HawkConfig.API_HISTORY, new java.util.ArrayList<String>());
-            for (int i = 0; i < list.size(); i++) {
-                if (!his.contains(list.get(i))) his.add(list.get(i));
-            }
-            while (his.size() > 30) his.remove(0);
-            Hawk.put(HawkConfig.API_HISTORY, his);
-        } catch (Throwable ignore) {
-        }
-        tryLoadMultiChild(list, 0, callback);
-        return true;
-    }
-
-    private void tryLoadMultiChild(final java.util.List<String> list, final int idx, final LoadConfigCallback callback) {
-        if (idx >= list.size()) {
-            callback.error("多仓里的仓库都无法打开");
-            return;
-        }
-        final String childUrl = list.get(idx);
-        OkGo.<String>get(childUrl)
-                .headers("User-Agent", userAgent)
-                .headers("Accept", requestAccept)
-                .execute(new AbsCallback<String>() {
-                    @Override
-                    public void onSuccess(Response<String> response) {
-                        try {
-                            parseJson(childUrl, response.body());
-                            callback.success();
-                        } catch (Throwable th) {
-                            th.printStackTrace();
-                            tryLoadMultiChild(list, idx + 1, callback);
-                        }
-                    }
-
-                    @Override
-                    public void onError(Response<String> response) {
-                        super.onError(response);
-                        tryLoadMultiChild(list, idx + 1, callback);
-                    }
-                });
-    }
-
     private void parseJson(String apiUrl, String jsonStr) {
 //        pyLoader.setConfig(jsonStr);
         JsonObject infoJson = new Gson().fromJson(jsonStr, JsonObject.class);

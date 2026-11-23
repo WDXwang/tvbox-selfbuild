@@ -42,6 +42,14 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: 校验仓库未提交打补丁的源码
+        run: |
+          if grep -rl "TVB-CUSTOM" app/ ; then
+            echo "::error::仓库里存在已打补丁的源码，请先还原上游文件再提交"
+            exit 1
+          fi
+          echo "源码干净，补丁将在本流程生效"
+
       - name: 注入自用源（来自仓库 Secret）
         env:
           USER_CFG: ${{ secrets.TVB_USER_CONFIG }}
