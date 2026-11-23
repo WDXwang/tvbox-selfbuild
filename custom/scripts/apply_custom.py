@@ -78,8 +78,7 @@ JAVA_RETRY = """    // [TVB-CUSTOM:RETRY-M] 4xx/5xx 时自动换 UA / 换加速�
                     public void onError(Response<String> response) {
                         super.onError(response);
                         if (attempt >= 3) {
-                            callback.error("拉取配置失败\n"
-                                    + (response.getException() != null ? response.getException().getMessage() : ""));
+                            callback.error("拉取配置失败，请检查网络或换个配置地址重试");
                         } else {
                             retryLoadConfig(apiUrl, configUrl, configKey, cache, attempt + 1, callback);
                         }
