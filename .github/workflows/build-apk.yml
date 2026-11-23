@@ -78,6 +78,9 @@ jobs:
       - name: 巡检自用接口
         run: python3 custom/scripts/validate_interfaces.py --timeout 8 --concurrency 16
 
+      - name: 并入指定接口站点
+        run: python3 custom/scripts/merge_extra_sources.py
+
       - name: 生成内置配置
         run: python3 custom/scripts/merge_assets.py --root .
 

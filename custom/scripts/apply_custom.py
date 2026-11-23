@@ -513,6 +513,32 @@ def main() -> int:
               '        findViewById(R.id.llApi).setVisibility(View.GONE);  // ' + tok_u,
               "设置页：隐藏配置地址入口", tok_u, report)
 
+    # 13) 搜索防闪退：配置里已没有该源时不要空指针
+    tok = BN % "SEARCH-GUARD"
+    vm_java = os.path.join(app, "src/main/java/com/github/tvbox/osc/viewmodel/SourceViewModel.java")
+    apply(vm_java,
+          '        SourceBean sourceBean = ApiConfig.get().getSource(sourceKey);\n'
+          '        int type = sourceBean.getType();',
+          '        SourceBean sourceBean = ApiConfig.get().getSource(sourceKey);\n'
+          '        if (sourceBean == null) {  // ' + tok + ' 源已不在当前配置中，避免 null.getType() 闪退\n'
+          '            quickSearchResult.postValue(null);\n'
+          '            return;\n'
+          '        }\n'
+          '        int type = sourceBean.getType();',
+          "SourceViewModel：快捷搜索空源保护", tok, report)
+
+    tok2 = BN % "SEARCH-GUARD2"
+    apply(vm_java,
+          '        SourceBean sourceBean = ApiConfig.get().getSource(sourceKey);\n'
+          '        final int type = sourceBean.getType();',
+          '        SourceBean sourceBean = ApiConfig.get().getSource(sourceKey);\n'
+          '        if (sourceBean == null) {  // ' + tok2 + ' 首页分类/详情入口同一保护\n'
+          '            sortResult.postValue(null);\n'
+          '            return;\n'
+          '        }\n'
+          '        final int type = sourceBean.getType();',
+          "SourceViewModel：首页分类空源保护", tok2, report)
+
     print("== 自用化补丁 ==")
     for line in report:
         print(line)

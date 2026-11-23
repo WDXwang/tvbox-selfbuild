@@ -86,6 +86,57 @@ def main() -> int:
         source_desc = "custom/config/user_sources.json（内联兜底）"
 
     clean = sanitize_for_app(cfg)
+
+    # [TVB-CUSTOM:EXTRA] 并入指定接口站点；站点里的 GitHub 直链统一走加速前缀
+    try:
+        info = json.loads(open(os.path.join(root, "custom/config/app_info.json"),
+                               encoding="utf-8").read())
+    except Exception:  # noqa: BLE001
+        info = {}
+    gacc = (info.get("ghAccelPrefix") or "").strip()
+
+    def accel_url(u: str) -> str:
+        if not gacc or not u:
+            return u
+        for host in ("https://raw.githubusercontent.com/", "https://github.com/",
+                     "https://gist.githubusercontent.com/"):
+            if u.startswith(host):
+                return gacc + u
+        return u
+
+    extra_p = os.path.join(dist, "extra.json")
+    if os.path.isfile(extra_p):
+        try:
+            extra = json.loads(open(extra_p, encoding="utf-8").read())
+        except Exception:  # noqa: BLE001
+            extra = {}
+        sp = str(extra.get("spider") or "")
+        if sp and not clean.get("spider"):
+            clean["spider"] = accel_url(sp)
+            print(f"内置 spider 取自额外接口：{sp[:60]}")
+        used_keys = {str(x.get("key") or "") for x in clean["sites"]}
+        used_apis = {str(x.get("api") or "") for x in clean["sites"]}
+        for s in extra.get("sites") or []:
+            api = str(s.get("api") or "")
+            if not api or api in used_apis:
+                continue
+            item = {k: v for k, v in s.items() if not str(k).startswith("_")}
+            item["api"] = accel_url(api)
+            base_key = str(item.get("key") or "") or ("ex" + str(len(used_keys)))
+            key, n = base_key, 2
+            while key in used_keys:
+                key = base_key + "_" + str(n)
+                n += 1
+            item["key"] = key
+            used_keys.add(key)
+            used_apis.add(api)
+            if not item.get("name"):
+                item["name"] = key
+            clean["sites"].append(item)
+        for r in extra.get("reports") or []:
+            print("  " + str(r))
+    for s in clean["sites"]:
+        s["api"] = accel_url(str(s.get("api") or ""))
     if not clean["sites"]:
         print("[警告] 内置配置没有站点，App 首次启动会提示配置为空。请填好自用源后重跑。")
     with open(os.path.join(assets, "tvbox.json"), "w", encoding="utf-8") as f:
