@@ -26,6 +26,84 @@ from typing import List, Tuple
 
 BN = "[TVB-CUSTOM:%s]"
 
+JAVA_RETRY = """    // [TVB-CUSTOM:RETRY-M] 4xx/5xx 时自动换 UA / 换加速前缀重试，避免只报网络错误
+    private void retryLoadConfig(final String apiUrl, final String configUrl, final String configKey,
+                                 final File cache, final int attempt, final LoadConfigCallback callback) {
+        final String ua = (attempt == 2) ? "okhttp/3.15" : userAgent;
+        String target = configUrl;
+        if (attempt >= 3) {
+            String alt = alternateUrl(configUrl);
+            if (alt == null || alt.equals(configUrl)) {
+                callback.error("拉取配置失败：原始地址与加速地址都打不开（4xx/5xx）");
+                return;
+            }
+            target = alt;
+        }
+        final String finalTarget = target;
+        OkGo.<String>get(finalTarget)
+                .headers("User-Agent", ua)
+                .headers("Accept", requestAccept)
+                .execute(new AbsCallback<String>() {
+                    @Override
+                    public String convertResponse(okhttp3.Response response) throws Throwable {
+                        String result = response.body() == null ? "" : FindResult(response.body().string(), configKey);
+                        return fixContentPath(apiUrl, result);
+                    }
+
+                    @Override
+                    public void onSuccess(Response<String> response) {
+                        try {
+                            String json = response.body();
+                            if (loadMultiRepo(apiUrl, json, callback)) return;
+                            parseJson(apiUrl, json);
+                            try {
+                                File cacheDir = cache.getParentFile();
+                                if (cacheDir != null && !cacheDir.exists()) cacheDir.mkdirs();
+                                if (cache.exists()) cache.delete();
+                                FileOutputStream fos = new FileOutputStream(cache);
+                                fos.write(json.getBytes("UTF-8"));
+                                fos.flush();
+                                fos.close();
+                            } catch (Throwable th) {
+                                th.printStackTrace();
+                            }
+                            callback.success();
+                        } catch (Throwable th) {
+                            th.printStackTrace();
+                            callback.error("解析配置失败");
+                        }
+                    }
+
+                    @Override
+                    public void onError(Response<String> response) {
+                        super.onError(response);
+                        if (attempt >= 3) {
+                            callback.error("拉取配置失败\n"
+                                    + (response.getException() != null ? response.getException().getMessage() : ""));
+                        } else {
+                            retryLoadConfig(apiUrl, configUrl, configKey, cache, attempt + 1, callback);
+                        }
+                    }
+                });
+    }
+
+    // 原始地址 <-> ghfast.top 加速地址互换；非 GitHub 地址返回 null
+    private String alternateUrl(String url) {
+        final String accel = "https://ghfast.top/";
+        if (url.startsWith(accel)) {
+            return url.substring(accel.length());
+        }
+        if (url.startsWith("https://raw.githubusercontent.com/")
+                || url.startsWith("https://github.com/")
+                || url.startsWith("https://gist.githubusercontent.com/")) {
+            return accel + url;
+        }
+        return null;
+    }
+
+"""
+
+
 JAVA_MULTIREPO = """    // [TVB-CUSTOM:MULTIREPO-M] 多仓(urls)支持：依次尝试各子仓，首个可用即加载；子仓地址写入配置历史
     private boolean loadMultiRepo(final String apiUrl, final String json, final LoadConfigCallback callback) {
         com.google.gson.JsonObject root;
@@ -355,6 +433,34 @@ def main() -> int:
           '    private void parseJson(String apiUrl, String jsonStr) {',
           JAVA_MULTIREPO + '    private void parseJson(String apiUrl, String jsonStr) {',
           "ApiConfig：新增多仓子仓加载方法", tok2, report)
+
+    # 10) 默认 UA 换成浏览器 UA：okhttp/3.15 会被大量站点直接 503
+    tok = BN % "UA"
+    apply(api_java,
+          '    private final String userAgent = "okhttp/3.15";',
+          '    // ' + tok + ' 用浏览器 UA，避免被 CDN 以 503 拦截\n'
+          '    private final String userAgent = "Mozilla/5.0 (Linux; Android 13; SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";',
+          "ApiConfig：默认请求 UA 改为浏览器 UA", tok, report)
+
+    # 11) 拉取失败时换 UA / 换加速前缀重试
+    tok = BN % "RETRY"
+    apply(api_java,
+          '        System.out.println("API URL :" + configUrl);',
+          '        System.out.println("API URL :" + configUrl);\n'
+          '        final String finalConfigUrl = configUrl;  // ' + tok,
+          "ApiConfig：固化 configUrl 供重试使用", tok, report)
+
+    tok2 = BN % "RETRY-E"
+    apply(api_java,
+          '                        callback.error("拉取配置失败\\n" + (response.getException() != null ? response.getException().getMessage() : ""));',
+          '                        retryLoadConfig(apiUrl, finalConfigUrl, configKey, cache, 2, callback);  // ' + tok2,
+          "ApiConfig：4xx/5xx 自动重试", tok2, report)
+
+    tok3 = BN % "RETRY-M"
+    apply(api_java,
+          '    public void loadJar(boolean useCache, String spider, LoadConfigCallback callback) {',
+          JAVA_RETRY + '    public void loadJar(boolean useCache, String spider, LoadConfigCallback callback) {',
+          "ApiConfig：新增重试与地址互换方法", tok3, report)
 
     print("== 自用化补丁 ==")
     for line in report:
