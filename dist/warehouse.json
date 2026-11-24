@@ -1,17 +1,77 @@
 {
- "name": "校验后的共享仓 2026-11-23",
+ "name": "校验后的共享仓 2026-11-24",
  "urls": [
+  {
+   "url": "https://raw.githubusercontent.com/hubeizgd1979/tvbox-merge/main/config_all.json",
+   "name": "config_all.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
+   "name": "zijian-full.json"
+  },
   {
    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
    "name": "高天流云 JS"
+  },
+  {
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "name": "高天流云js #17"
+  },
+  {
+   "url": "https://raw.liucn.cc/box/m.json",
+   "name": "老刘备 #9"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
+   "name": "tvbox.json"
+  },
+  {
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+   "name": "心魔在线 #15"
   },
   {
    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json",
    "name": "高天流云 0825"
   },
   {
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
+   "name": "雷蒙"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
+   "name": "zijian.json"
+  },
+  {
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
+   "name": "潇洒"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "name": "box.json"
+  },
+  {
+   "url": "https://clun.top/box.json",
+   "name": "🚀5-Clun在线 #25"
+  },
+  {
    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
    "name": "高天流云 0821"
+  },
+  {
+   "url": "https://13413.kstore.space/tv/changqing.json",
+   "name": "科技长青"
+  },
+  {
+   "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+   "name": "健康家用 #19"
+  },
+  {
+   "url": "https://szyyds.cn/tv/x.json",
+   "name": "小马 #10"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
+   "name": "4k.json"
   },
   {
    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0826.json",
@@ -22,8 +82,108 @@
    "name": "高天流云 XYQ"
   },
   {
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+   "name": "高天流云XYQ #18"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/feimao.json",
+   "name": "feimao.json"
+  },
+  {
+   "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+   "name": "🚀7-香雅情 #27"
+  },
+  {
+   "url": "https://ztha.top/TVBox/thdjk.json",
+   "name": "挺好分享"
+  },
+  {
+   "url": "https://www.252035.xyz/z/FongMi.json",
+   "name": "真心"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json",
+   "name": "index.json"
+  },
+  {
    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
    "name": "高天流云 0827"
+  },
+  {
+   "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+   "name": "FongMI线路 #16"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
+   "name": "aa.json"
+  },
+  {
+   "url": "https://www.yingm.cc/dm/dm.json",
+   "name": "动漫城"
+  },
+  {
+   "url": "http://home.jundie.top:81/top98.json",
+   "name": "俊佬"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
+   "name": "0426.json"
+  },
+  {
+   "url": "https://d.kstore.dev/download/4684/hgrc.json",
+   "name": "刺刺音乐"
+  },
+  {
+   "url": "http://zhangqun1818.serv00.net/zq/api.json",
+   "name": "采集"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/config.json",
+   "name": "config.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/config-pages.json",
+   "name": "config-pages.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/tvbox.json",
+   "name": "tvbox.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json",
+   "name": "wv.json"
+  },
+  {
+   "url": "https://ys.cxkjg.cn/api/provide/tvbox",
+   "name": "创享影视 #7"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
+   "name": "ouge.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/temp.json",
+   "name": "temp.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/li5bo5/TVBox/main/2026.json",
+   "name": "2026.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/s18.json",
+   "name": "s18.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/yangxiaoge/tvbox_cust/master/tvbox/fongmi_config.json",
+   "name": "fongmi_config.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/yangxiaoge/tvbox_cust/master/tvbox/PyramidStore/plugin/app/example.json",
+   "name": "我的py(可下载本地使用)"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/yangxiaoge/tvbox_cust@master/tvbox/alist/cust_littleyang.json",
+   "name": "我的云盘-自用"
   }
  ]
 }
