@@ -21,3 +21,12 @@ https://raw.githubusercontent.com/larry-biu/tvbox-config/main/tvbox.json
 https://raw.githubusercontent.com/Inliang/tvbox/main/feimao.json
 https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json
 https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json
+https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json
+https://raw.githubusercontent.com/jiusanzhou/tvbox/main/docs/tvbox.json
+https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/tvbox.json
+https://raw.githubusercontent.com/longer519/tvbox/main/config.json
+https://raw.githubusercontent.com/longer519/tvbox/main/config-lite.json
+https://raw.githubusercontent.com/longer519/tvbox/main/upstream_m.json
+https://raw.githubusercontent.com/ewctt/tvbox/main/aa.json
+https://raw.githubusercontent.com/ewctt/tvbox/main/ok.json
+https://raw.githubusercontent.com/ewctt/tvbox/main/box.json
