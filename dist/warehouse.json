@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-11-26",
+ "name": "校验后的共享仓 2026-11-27",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -34,6 +34,10 @@
    "name": "upstream_m.json"
   },
   {
+   "url": "https://zhouyu86-bh1.pages.dev/ok/m.json",
+   "name": "📺ok接口"
+  },
+  {
    "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
    "name": "tvbox.json"
   },
@@ -62,6 +66,10 @@
    "name": "雷蒙"
   },
   {
+   "url": "https://zhouyu86-bh1.pages.dev/ouyang/api.json",
+   "name": "📺ouyang接口"
+  },
+  {
    "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
    "name": "zijian.json"
   },
@@ -78,8 +86,16 @@
    "name": "潇洒Github备用"
   },
   {
+   "url": "https://zhouyu86-bh1.pages.dev/xs/api.json",
+   "name": "📺xs接口"
+  },
+  {
    "url": "https://6800.kstore.vip/fish.json",
    "name": "摸鱼儿"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/moyu.json",
+   "name": "📺moyu接口"
   },
   {
    "url": "http://550.3vcn.work/wdjyys.json",
@@ -106,6 +122,14 @@
    "name": "牛儿"
   },
   {
+   "url": "https://zhouyu86-bh1.pages.dev/wex/api.json",
+   "name": "📺wex接口"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/dl/api.json",
+   "name": "📺dl接口"
+  },
+  {
    "url": "http://47.96.82.41:5188/api.json",
    "name": "软件内置源"
   },
@@ -114,8 +138,16 @@
    "name": "高天流云 0821"
   },
   {
+   "url": "https://zhouyu86-bh1.pages.dev/tvurl/api.json",
+   "name": "📺tvurl接口"
+  },
+  {
    "url": "https://raw.githubusercontent.com/ewctt/tvbox/main/ok.json",
    "name": "ok.json"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/pg/pg.json",
+   "name": "📺aowu接口"
   },
   {
    "url": "https://13413.kstore.space/tv/changqing.json",
@@ -138,6 +170,10 @@
    "name": "4k.json"
   },
   {
+   "url": "https://zhouyu86-bh1.pages.dev/fty/api.json",
+   "name": "📺fty接口"
+  },
+  {
    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0826.json",
    "name": "高天流云 0826"
   },
@@ -158,6 +194,18 @@
    "name": "feimao.json"
   },
   {
+   "url": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
+   "name": "b.json"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/b.json",
+   "name": "📺b接口"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/fty.json",
+   "name": "fty.json"
+  },
+  {
    "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
    "name": "🚀7-香雅情 #27"
   },
@@ -168,6 +216,10 @@
   {
    "url": "https://www.252035.xyz/z/FongMi.json",
    "name": "真心"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/wmz/wmz.json",
+   "name": "📺wmz接口"
   },
   {
    "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json",
@@ -198,6 +250,10 @@
    "name": "aa.json"
   },
   {
+   "url": "https://zhouyu86-bh1.pages.dev/cl/aa.json",
+   "name": "📺cl接口"
+  },
+  {
    "url": "https://www.yingm.cc/dm/dm.json",
    "name": "动漫城"
   },
@@ -208,6 +264,10 @@
   {
    "url": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
    "name": "0426.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json",
+   "name": "jj.json"
   },
   {
    "url": "https://d.kstore.dev/download/4684/hgrc.json",

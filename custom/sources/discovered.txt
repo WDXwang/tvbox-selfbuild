@@ -33,3 +33,7 @@ https://raw.githubusercontent.com/ewctt/tvbox/main/box.json
 https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json
 https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json
 https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json
+https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json
+https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json
+https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/all.json
+https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/fty.json
