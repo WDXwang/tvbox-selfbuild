@@ -1,6 +1,6 @@
 内置自用仓（离线）|assets://builtin/tvbox.json
-完整仓 tvbox_full.json（内置 1380 站）|assets://builtin/full-1.json
-完整仓 config_all.json（内置 709 站）|assets://builtin/full-2.json
+完整仓 tvbox_full.json（内置 1405 站）|assets://builtin/full-1.json
+完整仓 config_all.json（内置 711 站）|assets://builtin/full-2.json
 云端每日校验仓|https://ghfast.top/https://raw.githubusercontent.com/WDXwang/tvbox-data/main/dist/tvbox.json
 接口 v（161 站）|https://qist.wyfc.qzz.io/jsm.json
 接口 电视（161 站）|https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/master/jsm.json
@@ -15,8 +15,8 @@
 接口 饭太硬（50 站）|https://qist.wyfc.qzz.io/fty.json
 接口 L佬（45 站）|https://android.lushunming.qzz.io/json/index.json
 接口 荐片（36 站）|https://tv.203511.xyz/0821.json
-接口 1（33 站）|https://700sjro44343.vicp.fun/vip/vip/tv.json
-接口 二月红接口（33 站）|https://700sjro44343.vicp.fun/eggp/0211/tv.json
+接口 1（34 站）|https://700sjro44343.vicp.fun/vip/vip/tv.json
+接口 二月红接口（34 站）|https://700sjro44343.vicp.fun/eggp/0211/tv.json
 接口 茄子（33 站）|https://700sjro44343.vicp.fun/eggp/qzku/tv.json
 接口 动漫（27 站）|https://www.yingm.cc/dm/dm.json
 接口 俊哥接口（24 站）|http://home.jundie.top:81/top98.json

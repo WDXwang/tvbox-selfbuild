@@ -37,3 +37,5 @@ https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json
 https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json
 https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/all.json
 https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/fty.json
+https://raw.githubusercontent.com/aa123jg/tvbox-FL/main/wyykFL/wyykFL.json
+https://raw.githubusercontent.com/anbola/tvbox/main/tvbox_clean.json
