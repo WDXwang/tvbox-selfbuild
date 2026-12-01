@@ -1,13 +1,9 @@
 {
- "name": "校验后的共享仓 2026-11-30",
+ "name": "校验后的共享仓 2026-12-01",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
    "name": "tvbox_full.json"
-  },
-  {
-   "url": "https://raw.githubusercontent.com/hubeizgd1979/tvbox-merge/main/config_all.json",
-   "name": "config_all.json"
   },
   {
    "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
@@ -38,12 +34,12 @@
    "name": "📺ok接口"
   },
   {
-   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
-   "name": "peter_tvbox_pro.json"
-  },
-  {
    "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
    "name": "tvbox.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
+   "name": "peter_tvbox_pro.json"
   },
   {
    "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
@@ -230,12 +226,12 @@
    "name": "荐片"
   },
   {
-   "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-   "name": "二月红接口"
-  },
-  {
    "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
    "name": "1号VIP源"
+  },
+  {
+   "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+   "name": "二月红接口"
   },
   {
    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
@@ -294,12 +290,12 @@
    "name": "tvbox.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/longer519/tvbox/main/config-lite.json",
-   "name": "config-lite.json"
-  },
-  {
    "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json",
    "name": "wv.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/longer519/tvbox/main/config-lite.json",
+   "name": "config-lite.json"
   },
   {
    "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
@@ -316,6 +312,10 @@
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json",
    "name": "tvbox.json"
+  },
+  {
+   "url": "https://ys.cxkjg.cn/api/provide/tvbox",
+   "name": "创享影视 #7"
   },
   {
    "url": "https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json",
