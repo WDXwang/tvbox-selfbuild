@@ -1,75 +1,75 @@
-# TVBox 线路校验报告 · 2026-12-01 08:53
+# TVBox 线路校验报告 · 2026-12-02 15:30
 
 - 自用源：未提供自用源（使用示例模板，内置配置仅含采集线路）
-- 采样配置：93/155 可用
-- 采集站点：3629（去重后），参与校验 3629
-- 实测可用：397 直连 + 573 资源可达
+- 采样配置：93/156 可用
+- 采集站点：3638（去重后），参与校验 3638
+- 实测可用：395 直连 + 585 资源可达
 - 合并进内置配置：120 个站点
 
 ## 直连线路实测明细
 
 | 站点 | 类型 | 结果 | 延迟 | 分类/条目 | 来源 |
 | --- | --- | --- | --- | --- | --- |
-| 最大资源 | 1 | ✅ 可用 | 29ms | 59/20 | peter_tvbox_pro.js |
-| [1185ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 30ms | 44/20 | tvbox_full.json |
-| 🦊火狐采集 | 1 | ✅ 可用 | 31ms | 48/20 | zijian.json |
-| 暴风资源 | 1 | ✅ 可用 | 31ms | 49/20 | b.json |
-| [1185ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 33ms | 49/20 | tvbox_full.json |
-| 🔥️火狐┃秒播 | 1 | ✅ 可用 | 35ms | 48/20 | 金鹰 |
-| [209ms｜我的] 最大资源 | 1 | ✅ 可用 | 35ms | 59/20 | tvbox_full.json |
-| 暴風┃采集 | 1 | ✅ 可用 | 36ms | 49/20 | zijian.json |
-| 红牛资源 | 1 | ✅ 可用 | 36ms | 44/20 | peter_tvbox_pro.js |
-| [1185ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 36ms | 48/20 | tvbox_full.json |
-| 光速资源(切) | 1 | ✅ 可用 | 37ms | 44/20 | tvbox.json |
-| [3454KB/s｜2809ms｜稳] 🎀红 | 1 | ✅ 可用 | 37ms | 44/20 | tvbox.json |
-| [209ms｜我的] 光速资源2 | 1 | ✅ 可用 | 37ms | 44/20 | tvbox_full.json |
-| [474ms｜123] 豪华资源 | 1 | ✅ 可用 | 37ms | 48/20 | tvbox_full.json |
-| [650ms｜直播] 🐝暴风资源 | 1 | ✅ 可用 | 37ms | 49/20 | tvbox_full.json |
-| ❤红牛资源 | 1 | ✅ 可用 | 38ms | 44/20 | tvbox.json |
-| 光速资源 | 1 | ✅ 可用 | 38ms | 44/20 | peter_tvbox_pro.js |
-| [445ms｜https://clun.to | 1 | ✅ 可用 | 38ms | 24/20 | tvbox_full.json |
-| [1185ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 38ms | 44/20 | tvbox_full.json |
-| 红牛资源(切) | 1 | ✅ 可用 | 40ms | 44/20 | tvbox.json |
-| [474ms｜123] 最大资源 | 1 | ✅ 可用 | 40ms | 59/20 | tvbox_full.json |
-| [474ms｜123] 虎牙资源 | 1 | ✅ 可用 | 40ms | 44/20 | tvbox_full.json |
-| [650ms｜直播] 🧞暴风┃短剧 | 1 | ✅ 可用 | 40ms | 49/20 | tvbox_full.json |
-| 🚀155 | 1 | ✅ 可用 | 40ms | 24/20 | jj.json |
-| 🦊火狐采集 | 1 | ✅ 可用 | 41ms | 48/20 | tvbox.json |
-| 😺暴风 | 1 | ✅ 可用 | 41ms | 49/20 | temp.json |
-| 💖分享最大 | 1 | ✅ 可用 | 41ms | 59/20 | zijian.json |
-| 💖分享金鹰 | 1 | ✅ 可用 | 41ms | 44/20 | zijian.json |
-| 📛火焰狐妖 | 1 | ✅ 可用 | 41ms | 48/20 | zijian.json |
-| [1185ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 41ms | 61/20 | tvbox_full.json |
-| [474ms｜123] 火狐资源 | 1 | ✅ 可用 | 41ms | 48/20 | tvbox_full.json |
-| ❤暴风资源 | 1 | ✅ 可用 | 42ms | 49/20 | tvbox.json |
-| 🔰金鹰┃影视 | 1 | ✅ 可用 | 42ms | 44/20 | 金鹰 |
-| [474ms｜123] 暴风资源 | 1 | ✅ 可用 | 42ms | 49/20 | tvbox_full.json |
-| [1185ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 42ms | 48/20 | tvbox_full.json |
-| 豪华资源 | 1 | ✅ 可用 | 43ms | 48/20 | peter_tvbox_pro.js |
-| 影视 ｜ 暴風[直连] | 1 | ✅ 可用 | 44ms | 49/20 | tvbox.json |
-| 🎥┃索尼┃资源 | 1 | ✅ 可用 | 45ms | 61/20 | tvbox.json |
-| [87ms｜我] 暴风 | 1 | ✅ 可用 | 45ms | 49/20 | tvbox_full.json |
-| 💖分享暴风 | 1 | ✅ 可用 | 46ms | 49/20 | zijian.json |
-| [445ms｜https://clun.to | 1 | ✅ 可用 | 46ms | 25/20 | tvbox_full.json |
-| 雷蒙影视 ｜ 🚀暴风资源 | 1 | ✅ 可用 | 47ms | 49/20 | 雷蒙 |
-| [80ms｜apple] 豪华资源 | 1 | ✅ 可用 | 47ms | 48/20 | tvbox_full.json |
-| [474ms｜123] 极速资源 | 1 | ✅ 可用 | 47ms | 48/20 | tvbox_full.json |
-| [474ms｜123] 无尽资源 | 1 | ✅ 可用 | 47ms | 63/20 | tvbox_full.json |
-| 极速资源 | 1 | ✅ 可用 | 52ms | 48/20 | peter_tvbox_pro.js |
-| [209ms｜我的] 无尽CC | 1 | ✅ 可用 | 52ms | 63/20 | tvbox_full.json |
-| [474ms｜123] 索尼资源 | 1 | ✅ 可用 | 53ms | 44/20 | tvbox_full.json |
-| [80ms｜apple] 极速资源 | 1 | ✅ 可用 | 54ms | 48/20 | tvbox_full.json |
-| 金鹰资源 | 1 | ✅ 可用 | 55ms | 44/20 | zijian.json |
-| [1185ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 55ms | 63/20 | tvbox_full.json |
-| 雷蒙影视 ｜ 🚀索尼资源 | 1 | ✅ 可用 | 59ms | 61/20 | 雷蒙 |
-| 影视 ｜ 索尼[直连] | 0 | ✅ 可用 | 60ms | 61/20 | tvbox.json |
-| 大师兄影视 | 1 | ✅ 可用 | 60ms | 6/0 | b.json |
-| [209ms｜我的] 海豚资源 | 1 | ✅ 可用 | 61ms | 48/20 | tvbox_full.json |
-| [209ms｜我的] 无尽ME | 1 | ✅ 可用 | 61ms | 63/20 | tvbox_full.json |
-| [209ms｜我的] 索尼资源 | 1 | ✅ 可用 | 62ms | 61/20 | tvbox_full.json |
-| [1185ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 65ms | 63/20 | tvbox_full.json |
-| 🎀极速┃采集 | 1 | ✅ 可用 | 66ms | 48/20 | 金鹰 |
-| 索尼 ｜ 采集  | 1 | ✅ 可用 | 74ms | 61/20 | box.json |
+| 🍀｜天堂｜采集 | 1 | ✅ 可用 | 39ms | 32/20 | zijian.json |
+| 🔰金鹰┃影视 | 1 | ✅ 可用 | 39ms | 44/20 | 金鹰 |
+| [498ms｜123] 电影天堂 | 1 | ✅ 可用 | 39ms | 32/20 | tvbox_full.json |
+| [1358ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 39ms | 48/20 | tvbox_full.json |
+| [498ms｜123] 极速资源 | 1 | ✅ 可用 | 40ms | 48/20 | tvbox_full.json |
+| 红牛资源(切) | 1 | ✅ 可用 | 42ms | 44/20 | tvbox.json |
+| [106ms｜https://clun.to | 1 | ✅ 可用 | 42ms | 24/20 | tvbox_full.json |
+| [498ms｜123] 暴风资源 | 1 | ✅ 可用 | 44ms | 48/20 | tvbox_full.json |
+| ❤红牛资源 | 1 | ✅ 可用 | 45ms | 44/20 | tvbox.json |
+| 😺暴风 | 1 | ✅ 可用 | 45ms | 48/20 | temp.json |
+| [1358ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 45ms | 48/20 | tvbox_full.json |
+| [498ms｜123] 无尽资源 | 1 | ✅ 可用 | 46ms | 63/20 | tvbox_full.json |
+| 🦊火狐采集 | 1 | ✅ 可用 | 47ms | 48/20 | tvbox.json |
+| 红牛资源 | 1 | ✅ 可用 | 47ms | 44/20 | zijian.json |
+| 🔥 暴风 | 1 | ✅ 可用 | 47ms | 48/20 | tvbox.json |
+| 🔥️火狐┃秒播 | 1 | ✅ 可用 | 47ms | 48/20 | 金鹰 |
+| 🎀极速┃采集 | 1 | ✅ 可用 | 47ms | 48/20 | 金鹰 |
+| 雷蒙影视 ｜ 🚀暴风资源 | 1 | ✅ 可用 | 48ms | 48/20 | 雷蒙 |
+| [93ms｜apple] 豪华资源 | 1 | ✅ 可用 | 48ms | 48/20 | tvbox_full.json |
+| 🚀155 | 1 | ✅ 可用 | 48ms | 24/20 | jj.json |
+| 🦊火狐采集 | 1 | ✅ 可用 | 49ms | 48/20 | zijian.json |
+| [2770KB/s｜4260ms｜稳] 🎀红 | 1 | ✅ 可用 | 49ms | 44/20 | tvbox.json |
+| [335ms｜我的] 光速资源2 | 1 | ✅ 可用 | 49ms | 44/20 | tvbox_full.json |
+| [476ms｜直播] 🐝暴风资源 | 1 | ✅ 可用 | 49ms | 48/20 | tvbox_full.json |
+| [498ms｜123] 索尼资源 | 1 | ✅ 可用 | 49ms | 44/20 | tvbox_full.json |
+| [1358ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 49ms | 48/20 | tvbox_full.json |
+| 光速资源 | 1 | ✅ 可用 | 50ms | 44/20 | zijian.json |
+| [1358ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 50ms | 44/20 | tvbox_full.json |
+| [476ms｜直播] 🧞暴风┃短剧 | 1 | ✅ 可用 | 50ms | 48/20 | tvbox_full.json |
+| [498ms｜123] 虎牙资源 | 1 | ✅ 可用 | 50ms | 44/20 | tvbox_full.json |
+| 电影天堂 | 1 | ✅ 可用 | 50ms | 32/20 | b.json |
+| 金鹰资源 | 1 | ✅ 可用 | 51ms | 44/20 | zijian.json |
+| 💖分享暴风 | 1 | ✅ 可用 | 51ms | 48/20 | zijian.json |
+| 最大资源 | 1 | ✅ 可用 | 51ms | 59/20 | peter_tvbox_pro.js |
+| 光速资源 | 1 | ✅ 可用 | 51ms | 44/20 | peter_tvbox_pro.js |
+| 极速资源 | 1 | ✅ 可用 | 51ms | 48/20 | peter_tvbox_pro.js |
+| [55ms｜我] 暴风 | 1 | ✅ 可用 | 51ms | 48/20 | tvbox_full.json |
+| 红牛资源 | 1 | ✅ 可用 | 52ms | 44/20 | peter_tvbox_pro.js |
+| [1732KB/s｜933ms｜稳] 鸡坤  | 1 | ✅ 可用 | 52ms | 25/20 | tvbox.json |
+| [476ms｜直播] 🐝非凡资源 | 1 | ✅ 可用 | 52ms | 31/20 | tvbox_full.json |
+| 影视 ｜ 暴風[直连] | 1 | ✅ 可用 | 53ms | 48/20 | tvbox.json |
+| 豪华资源 | 1 | ✅ 可用 | 53ms | 48/20 | peter_tvbox_pro.js |
+| [335ms｜我的] 海豚资源 | 1 | ✅ 可用 | 54ms | 48/20 | tvbox_full.json |
+| 虎牙采集 | 1 | ✅ 可用 | 55ms | 44/20 | peter_tvbox_pro.js |
+| [498ms｜123] 豪华资源 | 1 | ✅ 可用 | 55ms | 48/20 | tvbox_full.json |
+| 影视 ｜ 率率[直连] | 1 | ✅ 可用 | 56ms | 61/20 | tvbox.json |
+| 💖分享最大 | 1 | ✅ 可用 | 56ms | 59/20 | zijian.json |
+| [498ms｜123] 樱花资源 | 1 | ✅ 可用 | 56ms | 29/20 | tvbox_full.json |
+| [1358ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 56ms | 63/20 | tvbox_full.json |
+| 💖分享金鹰 | 1 | ✅ 可用 | 57ms | 44/20 | zijian.json |
+| 💖分享U｜酷 | 1 | ✅ 可用 | 58ms | 29/20 | zijian.json |
+| U酷资源 | 1 | ✅ 可用 | 58ms | 29/20 | peter_tvbox_pro.js |
+| [335ms｜我的] 最大资源 | 1 | ✅ 可用 | 58ms | 59/20 | tvbox_full.json |
+| [498ms｜123] 最大资源 | 1 | ✅ 可用 | 58ms | 59/20 | tvbox_full.json |
+| [1358ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 58ms | 44/20 | tvbox_full.json |
+| 非凡5 | 1 | ✅ 可用 | 58ms | 31/20 | tvbox_clean.json |
+| [93ms｜apple] 💥┃火狐2K┃有广 | 1 | ✅ 可用 | 59ms | 48/20 | tvbox_full.json |
+| [498ms｜123] 火狐资源 | 1 | ✅ 可用 | 59ms | 48/20 | tvbox_full.json |
+| 😺悠酷 | 0 | ✅ 可用 | 60ms | 24/20 | temp.json |
+| 豪华资源 | 1 | ✅ 可用 | 60ms | 48/20 | zijian.json |
 
 ## 源仓库健康度
 

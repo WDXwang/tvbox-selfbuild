@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-01",
+ "name": "校验后的共享仓 2026-12-02",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -290,12 +290,12 @@
    "name": "tvbox.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json",
-   "name": "wv.json"
-  },
-  {
    "url": "https://raw.githubusercontent.com/longer519/tvbox/main/config-lite.json",
    "name": "config-lite.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json",
+   "name": "wv.json"
   },
   {
    "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
