@@ -1,14 +1,14 @@
 内置自用仓（离线）|assets://builtin/tvbox.json
-完整仓 tvbox_full.json（内置 1403 站）|assets://builtin/full-1.json
+完整仓 tvbox_full.json（内置 1402 站）|assets://builtin/full-1.json
 完整仓 zijian-full.json（内置 497 站）|assets://builtin/full-2.json
 云端每日校验仓|https://ghfast.top/https://raw.githubusercontent.com/WDXwang/tvbox-data/main/dist/tvbox.json
-接口 v（165 站）|https://qist.wyfc.qzz.io/jsm.json
-接口 电视（165 站）|https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/master/jsm.json
-接口 潇洒（117 站）|https://qist.wyfc.qzz.io/xiaosa/api.json
+接口 v（164 站）|https://qist.wyfc.qzz.io/jsm.json
+接口 电视（164 站）|https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/master/jsm.json
+接口 潇洒（116 站）|https://qist.wyfc.qzz.io/xiaosa/api.json
 接口 凯速地址（104 站）|https://6800.kstore.vip/fish.json
-接口 牛二（95 站）|https://9280.kstore.space/newwex.json
-接口 王二小（95 站）|https://9280.kstore.vip/newwex.json
-接口 王二小放牛娃（95 站）|https://9280.kstore.vip/wex.json
+接口 牛二（98 站）|https://9280.kstore.space/newwex.json
+接口 王二小（98 站）|https://9280.kstore.vip/newwex.json
+接口 王二小放牛娃（98 站）|https://9280.kstore.vip/wex.json
 接口 软件（90 站）|http://47.96.82.41:5188/api.json
 接口 18（64 站）|https://ghfast.top/https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e366896ea6a64e32f/xzqzy/18.json
 接口 小马（62 站）|https://szyyds.cn/tv/x.json
