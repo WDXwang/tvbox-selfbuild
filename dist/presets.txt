@@ -1,5 +1,5 @@
 内置自用仓（离线）|assets://builtin/tvbox.json
-完整仓 tvbox_full.json（内置 1402 站）|assets://builtin/full-1.json
+完整仓 tvbox_full.json（内置 1408 站）|assets://builtin/full-1.json
 完整仓 zijian-full.json（内置 497 站）|assets://builtin/full-2.json
 云端每日校验仓|https://ghfast.top/https://raw.githubusercontent.com/WDXwang/tvbox-data/main/dist/tvbox.json
 接口 v（164 站）|https://qist.wyfc.qzz.io/jsm.json

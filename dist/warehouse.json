@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-03",
+ "name": "校验后的共享仓 2026-12-05",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -310,12 +310,12 @@
    "name": "temp.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json",
-   "name": "tvbox.json"
-  },
-  {
    "url": "https://ys.cxkjg.cn/api/provide/tvbox",
    "name": "创享影视 #7"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json",
+   "name": "tvbox.json"
   },
   {
    "url": "https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json",
