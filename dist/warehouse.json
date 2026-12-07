@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-06",
+ "name": "校验后的共享仓 2026-12-07",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -34,12 +34,12 @@
    "name": "📺ok接口"
   },
   {
-   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
-   "name": "peter_tvbox_pro.json"
-  },
-  {
    "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
    "name": "tvbox.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
+   "name": "peter_tvbox_pro.json"
   },
   {
    "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
@@ -324,6 +324,10 @@
   {
    "url": "https://raw.githubusercontent.com/li5bo5/TVBox/main/2026.json",
    "name": "2026.json"
+  },
+  {
+   "url": "https://ys.cxkjg.cn/api/provide/tvbox",
+   "name": "创享影视 #7"
   },
   {
    "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/s18.json",
