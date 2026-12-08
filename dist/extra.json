@@ -1,5 +1,5 @@
 {
- "spider": "http://oss4liview.moji.com/thd_file/2026/12/06/1a22b4445703d74d897dfc2b747172cc.jpg;md5;3d05302028877115c7469a681efba898",
+ "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
  "sites": [
   {
    "key": "Douban",
@@ -15,7 +15,7 @@
   },
   {
    "key": "Doubanaaaa",
-   "name": "🐮【更新日期:20261206】🐮",
+   "name": "🐮【更新日期:20261208】🐮",
    "type": 3,
    "api": "csp_NewDouBanGuard",
    "indexs": 1,
@@ -459,15 +459,6 @@
    "name": "🐳斗鱼┃直播🐳",
    "type": 3,
    "api": "csp_LiveAiDouYuGuard",
-   "searchable": 1,
-   "changeable": 0,
-   "_src": "王二小"
-  },
-  {
-   "key": "LiveAiBiLi",
-   "name": "🅱️哔哩┃直播🅱️",
-   "type": 3,
-   "api": "csp_LiveAiBiLiGuard",
    "searchable": 1,
    "changeable": 0,
    "_src": "王二小"
@@ -1077,6 +1068,6 @@
   }
  ],
  "reports": [
-  "王二小: 并入 98 站，跳过 0 站（spider 不匹配）"
+  "王二小: 并入 97 站，跳过 0 站（spider 不匹配）"
  ]
 }
