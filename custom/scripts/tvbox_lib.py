@@ -253,19 +253,14 @@ def is_blocked(site: dict) -> bool:
     return any(d in host for d in BLOCK_DOMAINS)
 
 
-# 苹果CMS（AppleCMS）采集接口特征：JSON/XML 采集接口，如 /provide/vod、apijson_vod、api/xml.php
-MACCMS_API_HINTS = ("provide/vod", "provide//vod", "apijson", "xml.php")
-
-
 def is_maccms_site(site: dict) -> bool:
-    """是否为苹果CMS采集线路（type 0/1 的 JSON/XML 采集接口，LibreTV 数据源同源）。
+    """是否为苹果CMS采集线路（LibreTV 数据源同源），本项目一律不收录。
 
-    本项目只保留爬虫/资源类线路，不再收录这类纯采集接口。
+    TVBox 的 type 0(xml采集) / 1(json采集) 都是「整站采集接口」，
+    不论 api 路径写成哪种变体（api.php、api_mac10.php、ls.php/vod…），一律剔除；
+    只保留爬虫/资源类线路（type 3）与外部 api（type 4）。
     """
-    if site_type(site) not in (0, 1):
-        return False
-    api = str(site.get("api") or "").lower()
-    return any(h in api for h in MACCMS_API_HINTS)
+    return site_type(site) in (0, 1)
 
 
 def probe_direct(api: str, timeout: float = 10.0) -> dict:
