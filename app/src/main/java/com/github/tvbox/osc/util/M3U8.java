@@ -25,6 +25,16 @@ public class M3U8 {
     private static final String TAG_MEDIA_DURATION = "#EXTINF";
     private static final String TAG_ENDLIST = "#EXT-X-ENDLIST";
     private static final String TAG_KEY = "#EXT-X-KEY";
+    private static final String TAG_CUE_OUT = "#EXT-X-CUE-OUT";
+    private static final String TAG_CUE_OUT_CONT = "#EXT-X-CUE-OUT-CONT";
+    private static final String TAG_CUE_IN = "#EXT-X-CUE-IN";
+    private static final String TAG_SCTE35 = "#EXT-X-SCTE35";
+
+    // 广告分段常见的路径关键词（中插广告多来自独立广告位路径）
+    private static final String[] AD_URL_KEYWORDS = {
+            "/ad/", "/ads/", "/adv/", "/ad_", "/ad-", "_ad_",
+            "advert", "guanggao", "caipiao", "/bet/", "bet365", "/gg/"
+    };
 
     private static final Pattern REGEX_X_DISCONTINUITY = Pattern.compile("#EXT-X-DISCONTINUITY[\\s\\S]*?(?=#EXT-X-DISCONTINUITY|$)");
     private static final Pattern REGEX_MEDIA_DURATION = Pattern.compile(TAG_MEDIA_DURATION + ":([\\d\\.]+)\\b");
@@ -40,12 +50,77 @@ public class M3U8 {
         currentAdCount = 0;
         if (null == m3u8content || m3u8content.length() == 0) return null;
         if (!m3u8content.startsWith("#EXTM3U")) return null;
-        String result = removeMinorityUrl(tsUrlPre, m3u8content);
+        // 1. 标准 SCTE-35 广告标记（CUE-OUT ~ CUE-IN）整段剔除
+        String content = removeCueOutAds(m3u8content);
+        // 2. 广告位路径关键词分段剔除（中插广告常见 /ad/、/gg/、guanggao 等）
+        content = removeKeywordAds(content);
+        // 3. 少数派域名/前缀剔除（原有逻辑）
+        String result = removeMinorityUrl(tsUrlPre, content);
         if (result != null) return result;
-        result = get(tsUrlPre, m3u8content);
+        // 4. 按站点规则的广告块剔除（原有逻辑）
+        result = get(tsUrlPre, content);
+        if (result == null && !content.equals(m3u8content)) result = content;
         long cost = System.currentTimeMillis() - start;
         LOG.i("echo-fixAdM3u8Ai 耗时：" + cost + "ms");
         return result;
+    }
+
+    /** 剔除 SCTE-35 标记的广告区间：从 #EXT-X-CUE-OUT 到 #EXT-X-CUE-IN（含） */
+    private static String removeCueOutAds(String content) {
+        String ls = content.contains("\r\n") ? "\r\n" : "\n";
+        String[] lines = content.split(ls);
+        StringBuilder sb = new StringBuilder();
+        boolean inAd = false, found = false;
+        for (String line : lines) {
+            String trim = line.trim();
+            if (!inAd && (trim.startsWith(TAG_CUE_OUT) || trim.startsWith(TAG_SCTE35))) {
+                inAd = true;
+                found = true;
+                continue;
+            }
+            if (inAd) {
+                if (trim.startsWith(TAG_CUE_IN)) {
+                    inAd = false;
+                } else if (trim.startsWith(TAG_MEDIA_DURATION) || trim.startsWith(TAG_CUE_OUT_CONT)) {
+                    if (trim.startsWith(TAG_MEDIA_DURATION)) currentAdCount++;
+                }
+                continue;
+            }
+            sb.append(line).append(ls);
+        }
+        // 未闭合（直播流等）时保持原样，避免误删正常内容
+        if (!found || inAd) return content;
+        return sb.toString();
+    }
+
+    /** 按分段 URL 关键词剔除广告分段，并同步去掉其前置的 #EXTINF */
+    private static String removeKeywordAds(String content) {
+        String ls = content.contains("\r\n") ? "\r\n" : "\n";
+        String[] lines = content.split(ls);
+        StringBuilder sb = new StringBuilder();
+        boolean changed = false;
+        for (String line : lines) {
+            String trim = line.trim();
+            if (!trim.isEmpty() && trim.charAt(0) != '#' && isAdUrl(trim.toLowerCase())) {
+                changed = true;
+                currentAdCount++;
+                int idx = sb.lastIndexOf(TAG_MEDIA_DURATION);
+                if (idx >= 0) {
+                    int cut = sb.lastIndexOf(ls, idx);
+                    sb.setLength(cut >= 0 ? cut + ls.length() : 0);
+                }
+                continue;
+            }
+            sb.append(line).append(ls);
+        }
+        return changed ? sb.toString() : content;
+    }
+
+    private static boolean isAdUrl(String url) {
+        for (String kw : AD_URL_KEYWORDS) {
+            if (url.contains(kw)) return true;
+        }
+        return false;
     }
 
     private static double maxPercent(HashMap<String, Integer> preUrlMap) {
