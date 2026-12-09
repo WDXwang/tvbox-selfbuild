@@ -20,9 +20,6 @@ on:
   push:
     tags: ["v*", "build-*"]
 
-env:
-  TVB_DATA_REPO: WDXwang/tvbox-data
-
 permissions:
   contents: write
 
