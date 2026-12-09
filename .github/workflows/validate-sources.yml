@@ -11,9 +11,6 @@ on:
         type: boolean
         default: false
 
-env:
-  TVB_DATA_REPO: WDXwang/tvbox-data
-
 permissions:
   contents: write
 
@@ -57,28 +54,6 @@ jobs:
 
       - name: 巡检自用接口
         run: python3 custom/scripts/validate_interfaces.py --timeout 8 --concurrency 16
-
-      - name: 发布到公开数据仓
-        env:
-          TVB_DATA_TOKEN: ${{ secrets.TVB_DATA_TOKEN }}
-          TVB_DATA_REPO: WDXwang/tvbox-data
-        run: |
-          if [ -z "$TVB_DATA_TOKEN" ]; then
-            echo "::warning::未配置 TVB_DATA_TOKEN，跳过数据仓发布"
-            exit 0
-          fi
-          rm -rf /tmp/data && mkdir -p /tmp/data
-          cp app/src/main/assets/builtin/tvbox.json /tmp/data/tvbox.json 2>/dev/null || cp dist/tvbox.json /tmp/data/
-          cp dist/interfaces.json dist/report.md /tmp/data/ 2>/dev/null || true
-          cp dist/interfaces.md /tmp/data/ 2>/dev/null || true
-          cp README-DATA.md /tmp/data/README.md 2>/dev/null || true
-          cd /tmp/data
-          git init -q -b main
-          git config user.name "tvbox-bot"
-          git config user.email "tvbox-bot@users.noreply.github.com"
-          git add -A
-          git commit -q -m "data: 自动更新 $(date -u +%Y-%m-%dT%H:%M:%SZ)" || echo "无变化"
-          git push -f "https://x-access-token:${TVB_DATA_TOKEN}@github.com/${TVB_DATA_REPO}.git" main:main
 
       - name: 并入指定接口站点
         run: python3 custom/scripts/merge_extra_sources.py

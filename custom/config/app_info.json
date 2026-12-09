@@ -23,7 +23,7 @@
   "ghAccelPrefix": "https://ghfast.top/",
   "_加速说明": "GitHub 链接前缀加速；置空字符串即关闭。只作用于 raw.githubusercontent.com / github.com 开头的地址。",
   "lockConfig": true,
-  "lockedConfigUrl": "https://ghfast.top/https://raw.githubusercontent.com/WDXwang/tvbox-data/main/tvbox.json",
+  "lockedConfigUrl": "https://ghfast.top/https://raw.githubusercontent.com/WDXwang/tvbox-selfbuild/main/dist/tvbox.json",
   "_锁定说明": "lockConfig=true 时配置地址写死为 lockedConfigUrl，设置页入口隐藏、用户改动不生效；云端失败自动回退随包内置配置。改回 false 即可恢复可编辑。",
   "extraInterfaces": [
     {
