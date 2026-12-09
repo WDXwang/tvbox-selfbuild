@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:45:03+00:00",
+  "generated_at": "2026-12-09T07:27:03+00:00",
   "configs": [
     {
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
@@ -4418,7 +4418,7 @@
       "name": "摸鱼儿 #3",
       "ok": false,
       "kind": "error",
-      "error": "JSON 解析失败: Extra data: line 1 column 94 (char 93)",
+      "error": "JSON 解析失败: Extra data: line 1 column 90 (char 89)",
       "spider": "",
       "site_count": 0
     },
@@ -8772,7 +8772,7 @@
       "name": "潇洒",
       "ok": false,
       "kind": "error",
-      "error": "TimeoutError('The read operation timed out')",
+      "error": "HTTP 502",
       "spider": "",
       "site_count": 0
     },
@@ -66488,7 +66488,7 @@
     "[多仓] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/merged.json -> 22 个子仓",
     "[跳过] http://www.饭太硬.net/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.net', 4, 7, 'ordinal not in range(256)')",
     "[跳过] http://www.饭太硬.cc/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.cc', 4, 7, 'ordinal not in range(256)')",
-    "[跳过] http://www.y456y.com -> JSON 解析失败 Extra data: line 1 column 94 (char 93)",
+    "[跳过] http://www.y456y.com -> JSON 解析失败 Extra data: line 1 column 90 (char 89)",
     "[跳过] http://new.王二小放牛娃.top -> UnicodeEncodeError('latin-1', 'new.王二小放牛娃.top', 4, 10, 'ordinal not in range(256)')",
     "[跳过] http://肥猫.net/ -> UnicodeEncodeError('latin-1', '肥猫.net', 0, 2, 'ordinal not in range(256)')",
     "[跳过] http://xhztv.top/4k.json -> JSON 解析失败 Invalid control character at: line 657 column 142 (char 18913)",
@@ -66551,7 +66551,7 @@
     "[跳过] https://4708.kstore.space/svip/svip.json -> HTTP 401",
     "[过滤] https://www.252035.xyz/z/FongMi.json 剔除 4 个苹果CMS采集线路",
     "[跳过] https://o.nxog.top/apitv.php?id=100&b=o -> HTTP 404",
-    "[跳过] https://9877.kstore.space/AnotherD/api.json -> TimeoutError('The read operation timed out')",
+    "[跳过] https://9877.kstore.space/AnotherD/api.json -> HTTP 502",
     "[跳过] https://bitbucket.org/1771245847/tvbox/raw/main/tvbox.json -> JSON 解析失败 no json start",
     "[过滤] https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json 剔除 9 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/skyyaman/tvbox/main/s18.json 剔除 5 个苹果CMS采集线路",
