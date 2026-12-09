@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-08",
+ "name": "校验后的共享仓 2026-12-09",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -50,6 +50,10 @@
    "name": "心魔在线 #15"
   },
   {
+   "url": "https://zhouyu86-bh1.pages.dev/xinmo/yw.json",
+   "name": "📺心魔接口"
+  },
+  {
    "url": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
    "name": "box.json"
   },
@@ -86,10 +90,6 @@
    "name": "📺xs接口"
   },
   {
-   "url": "http://550.3vcn.work/wdjyys.json",
-   "name": "金鹰"
-  },
-  {
    "url": "https://6800.kstore.vip/fish.json",
    "name": "摸鱼儿"
   },
@@ -104,6 +104,10 @@
   {
    "url": "https://clun.top/box.json",
    "name": "🚀5-Clun在线 #25"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/zhenxin/huban/hb.json",
+   "name": "📺虎斑接口"
   },
   {
    "url": "https://9280.kstore.vip/newwex.json",
@@ -152,6 +156,10 @@
   {
    "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
    "name": "健康家用 #19"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/jiankang/tvbox1.json",
+   "name": "📺健康家用接口"
   },
   {
    "url": "https://szyyds.cn/tv/x.json",
@@ -212,6 +220,10 @@
   {
    "url": "https://www.252035.xyz/z/FongMi.json",
    "name": "真心"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
+   "name": "📺夏夏影视接口"
   },
   {
    "url": "https://zhouyu86-bh1.pages.dev/wmz/wmz.json",
@@ -306,10 +318,6 @@
    "name": "aa.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/temp.json",
-   "name": "temp.json"
-  },
-  {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json",
    "name": "tvbox.json"
   },
@@ -332,6 +340,10 @@
   {
    "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/s18.json",
    "name": "s18.json"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/chuangxiang/cx.json",
+   "name": "📺创享影视接口"
   },
   {
    "url": "https://raw.githubusercontent.com/yangxiaoge/tvbox_cust/master/tvbox/fongmi_config.json",
