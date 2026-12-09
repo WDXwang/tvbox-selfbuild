@@ -87,6 +87,10 @@ def fetch_config(url: str, timeout: float, depth: int, visited: set,
     sites = [s for s in sites if not T.is_blocked(s)]
     if blocked:
         logs.append(f"[过滤] {url} 剔除 {len(blocked)} 个成人/违规站点")
+    cms = [s for s in sites if T.is_maccms_site(s)]
+    sites = [s for s in sites if not T.is_maccms_site(s)]
+    if cms:
+        logs.append(f"[过滤] {url} 剔除 {len(cms)} 个苹果CMS采集线路")
     out.append({
         "url": url,
         "name": str(cfg.get("name") or "").strip(),

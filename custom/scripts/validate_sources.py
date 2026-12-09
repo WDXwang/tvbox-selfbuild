@@ -201,11 +201,15 @@ def main() -> int:
         with open(args.collected, "r", encoding="utf-8") as f:
             collected = json.load(f)
     configs = collected.get("configs", [])
-    items = collected.get("sites", [])
+    items = [s for s in collected.get("sites", []) if not T.is_maccms_site(s)]
+    cms_dropped = len(collected.get("sites", [])) - len(items)
+    if cms_dropped:
+        print(f"  已过滤 {cms_dropped} 个苹果CMS采集线路（type=1）")
 
     user_cfg, user_note = load_user_sources(args.user, args.timeout)
     user_base = user_cfg.get("__base__") or user_cfg.get("_config_url") or ""
-    user_sites = [s for s in T.sites_of(user_cfg) if not T.is_blocked(s)]
+    user_sites = [s for s in T.sites_of(user_cfg)
+                  if not T.is_blocked(s) and not T.is_maccms_site(s)]
 
     tasks: List[dict] = []
     for s in user_sites:

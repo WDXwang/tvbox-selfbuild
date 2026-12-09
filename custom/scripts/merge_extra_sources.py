@@ -56,7 +56,8 @@ def fetch(url: str, timeout: float) -> Dict:
 
 
 def sites_of(cfg: Dict) -> List[Dict]:
-    return [s for s in T.sites_of(cfg) if not T.is_blocked(s)]
+    return [s for s in T.sites_of(cfg)
+            if not T.is_blocked(s) and not T.is_maccms_site(s)]
 
 
 def main() -> int:

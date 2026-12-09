@@ -56,6 +56,8 @@ def sanitize_for_app(cfg: dict) -> dict:
         item = {k: v for k, v in s.items() if not str(k).startswith("_")}
         if not item.get("key") or not item.get("api"):
             continue
+        if T.is_maccms_site(item):
+            continue
         try:
             item["type"] = int(item.get("type") or 0)
         except Exception:
@@ -167,8 +169,9 @@ def main() -> int:
                 continue
             if not isinstance(full, dict) or not T.sites_of(full):
                 continue
-            # 完整仓也要剔除成人/违规站点，避免内置包里混入
-            clean_sites = [x for x in T.sites_of(full) if not T.is_blocked(x)]
+            # 完整仓也要剔除成人/违规站点与苹果CMS采集线路，避免混入内置包
+            clean_sites = [x for x in T.sites_of(full)
+                           if not T.is_blocked(x) and not T.is_maccms_site(x)]
             if len(clean_sites) < 10:
                 continue
             if len(clean_sites) != len(T.sites_of(full)):

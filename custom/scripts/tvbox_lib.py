@@ -253,6 +253,21 @@ def is_blocked(site: dict) -> bool:
     return any(d in host for d in BLOCK_DOMAINS)
 
 
+# 苹果CMS（AppleCMS）JSON 采集接口特征：/provide/vod、apijson_vod 等
+MACCMS_API_HINTS = ("provide/vod", "provide//vod", "apijson")
+
+
+def is_maccms_site(site: dict) -> bool:
+    """是否为苹果CMS采集线路（type=1 的 JSON 采集接口，LibreTV 数据源同源）。
+
+    本项目只保留爬虫/资源类线路，不再收录这类纯采集接口。
+    """
+    if site_type(site) != 1:
+        return False
+    api = str(site.get("api") or "").lower()
+    return any(h in api for h in MACCMS_API_HINTS)
+
+
 def probe_direct(api: str, timeout: float = 10.0) -> dict:
     """探测 type 0(xml)/1(json) 采集接口：请求 ?ac=list，统计分类与列表条数。"""
     if re.search(r"(^|[?&])ac=", api):
