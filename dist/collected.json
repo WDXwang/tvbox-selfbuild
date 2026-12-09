@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:39:27+00:00",
+  "generated_at": "2026-12-09T06:45:03+00:00",
   "configs": [
     {
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
@@ -1212,7 +1212,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
-      "site_count": 30
+      "site_count": 29
     },
     {
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json",
@@ -1576,7 +1576,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-      "site_count": 81
+      "site_count": 73
     },
     {
       "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
@@ -4393,7 +4393,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "site_count": 147
+      "site_count": 142
     },
     {
       "url": "http://www.饭太硬.net/tv",
@@ -4452,10 +4452,344 @@
     {
       "url": "https://ys.cxkjg.cn/api/provide/tvbox",
       "name": "创享影视 #7",
-      "ok": false,
-      "kind": "error",
-      "error": "TimeoutError('The read operation timed out')",
-      "spider": "",
+      "ok": true,
+      "kind": "single",
+      "spider": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2",
+      "lives": [
+        {
+          "name": "创享影视直播",
+          "type": 0,
+          "playerType": 1,
+          "url": "https://cxys1.top/static/tvbox/live.m3u",
+          "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+          "logo": "https://epg.112114.xyz/logo/{name}.png"
+        }
+      ],
+      "parses": [
+        {
+          "name": "Json聚合",
+          "type": 3,
+          "url": "Demo"
+        },
+        {
+          "name": "Web聚合",
+          "type": 3,
+          "url": "Web"
+        },
+        {
+          "name": "json一",
+          "type": 1,
+          "url": "http://119.91.123.253:2345/Api/yun.php?url=",
+          "ext": {
+            "flag": [
+              "YuMi",
+              "FYNB",
+              "qq",
+              "腾讯",
+              "qiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "优酷",
+              "mgtv",
+              "芒果",
+              "letv",
+              "乐视",
+              "pptv",
+              "PPTV",
+              "sohu",
+              "bilibili",
+              "哔哩哔哩",
+              "哔哩"
+            ],
+            "header": {
+              "User-Agent": "okhttp/3.12.11"
+            }
+          }
+        },
+        {
+          "name": "赛文",
+          "type": 1,
+          "url": "http://xiutan.shiyifacai.com/json/qingfeng.php?url=",
+          "ext": {
+            "flag": [
+              "seven"
+            ],
+            "header": {
+              "User-Agent": "Lavf/58.12.100"
+            }
+          }
+        },
+        {
+          "name": "json三",
+          "type": 1,
+          "url": "http://xiutan.shiyifacai.com/json/qingfeng.php?url=",
+          "ext": {
+            "flag": [
+              "YuMi",
+              "SMD",
+              "FYNB",
+              "qq",
+              "腾讯",
+              "qiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "优酷",
+              "mgtv",
+              "芒果",
+              "letv",
+              "乐视",
+              "pptv",
+              "PPTV",
+              "sohu",
+              "bilibili",
+              "哔哩哔哩",
+              "哔哩"
+            ],
+            "header": {
+              "User-Agent": "okhttp/3.12.11"
+            }
+          }
+        },
+        {
+          "name": "json四",
+          "type": 1,
+          "url": "https://vip.mosangkeji.com:443/api/?key=q7mSY5L8ssbm1J3Eai&url=",
+          "ext": {
+            "flag": [
+              "YuMi",
+              "SMD",
+              "FYNB",
+              "qq",
+              "腾讯",
+              "qiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "优酷",
+              "mgtv",
+              "芒果",
+              "letv",
+              "乐视",
+              "pptv",
+              "PPTV",
+              "sohu",
+              "bilibili",
+              "哔哩哔哩",
+              "哔哩"
+            ],
+            "header": {
+              "User-Agent": "okhttp/3.12.11"
+            }
+          }
+        },
+        {
+          "name": "json五",
+          "type": 1,
+          "url": "http://110.42.2.247:880/analysis/json/?uid=2148&my=ehmqrtuCEJNQTVX047&format=json&url=",
+          "ext": {
+            "flag": [
+              "YuMi",
+              "SMD",
+              "FYNB",
+              "qq",
+              "腾讯",
+              "qiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "优酷",
+              "mgtv",
+              "芒果",
+              "letv",
+              "乐视",
+              "pptv",
+              "PPTV",
+              "sohu",
+              "bilibili",
+              "哔哩哔哩",
+              "哔哩"
+            ],
+            "header": {
+              "User-Agent": "okhttp/3.12.11"
+            }
+          }
+        },
+        {
+          "name": "解析一",
+          "type": 1,
+          "url": "http://119.91.123.253:2345/Api/yun.php?url=",
+          "ext": {
+            "flag": [
+              "qq",
+              "腾讯",
+              "企鹅",
+              "IQiYi",
+              "qiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "YouKu",
+              "优酷",
+              "sohu",
+              "SoHu",
+              "搜狐",
+              "letv",
+              "LeShi",
+              "乐视",
+              "imgo",
+              "mgtv",
+              "MangGuo",
+              "芒果",
+              "SLYS4k",
+              "BYGA",
+              "luanzi",
+              "AliS",
+              "dxzy",
+              "bilibili",
+              "QEYSS",
+              "xigua",
+              "西瓜视频",
+              "腾讯视频",
+              "奇艺视频",
+              "优酷视频",
+              "芒果视频",
+              "乐视视频"
+            ],
+            "header": {
+              "User-Agent": "Dart/2.18 (dart:io)"
+            }
+          }
+        },
+        {
+          "name": "绣探",
+          "type": 0,
+          "url": "https://www.pangujiexi.com/pangu/?url="
+        },
+        {
+          "name": "虾米",
+          "type": 0,
+          "url": "https://jx.xmflv.com/?url=",
+          "ext": {
+            "flag": [
+              "qq",
+              "腾讯",
+              "qiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "优酷",
+              "sohu",
+              "搜狐",
+              "letv",
+              "乐视",
+              "mgtv",
+              "芒果",
+              "imgo",
+              "rx",
+              "ltnb",
+              "bilibili",
+              "1905",
+              "xigua"
+            ]
+          }
+        },
+        {
+          "name": "天下嗅探",
+          "type": 0,
+          "url": "https://jx.jsonplayer.com/player/?=&url=",
+          "ext": {
+            "flag": [
+              "qq",
+              "腾讯",
+              "qiyi",
+              "iqiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "yk",
+              "优 酷",
+              "mgtv",
+              "imgo",
+              "芒果"
+            ]
+          }
+        },
+        {
+          "name": "7777嗅探",
+          "type": 0,
+          "url": "https://jx.777jiexi.com/player/?url="
+        },
+        {
+          "name": "杰森嗅探",
+          "type": 0,
+          "url": "https://jx.jsonplayer.com/player/?url="
+        },
+        {
+          "name": "vip嗅探",
+          "type": 0,
+          "url": "https://vip.lianfaka.com/vip/?url=",
+          "ext": {
+            "flag": [
+              "qq",
+              "腾讯",
+              "qiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "优酷",
+              "mgtv",
+              "芒 果",
+              "imgo",
+              "letv",
+              "乐视",
+              "pptv",
+              "PPTV",
+              "sohu",
+              "bilibili",
+              "哔哩哔哩",
+              "哔哩"
+            ],
+            "header": {
+              "User-Agent": "okhttp/4.1.0"
+            }
+          }
+        },
+        {
+          "name": "8090嗅探",
+          "type": 0,
+          "url": "https://www.8090g.cn/jiexi/?url="
+        },
+        {
+          "name": "m3u8嗅探",
+          "type": 0,
+          "url": "https://jx.m3u8.tv/jiexi/?url=",
+          "ext": {
+            "flag": [
+              "qq",
+              "腾讯",
+              "qiyi",
+              "iqiyi",
+              "爱奇艺",
+              "奇艺",
+              "youku",
+              "yk",
+              "优 酷",
+              "mgtv",
+              "imgo",
+              "芒果"
+            ]
+          }
+        },
+        {
+          "name": "夜幕嗅探",
+          "type": 0,
+          "url": "https://www.yemu.xyz/?url="
+        }
+      ],
+      "error": null,
+      "_base": "https://ys.cxkjg.cn/api/provide/tvbox",
       "site_count": 0
     },
     {
@@ -5121,7 +5455,7 @@
       ],
       "error": null,
       "_base": "https://raw.liucn.cc/box/m.json",
-      "site_count": 222
+      "site_count": 219
     },
     {
       "url": "https://szyyds.cn/tv/x.json",
@@ -5891,7 +6225,7 @@
       ],
       "error": null,
       "_base": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-      "site_count": 132
+      "site_count": 130
     },
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
@@ -6851,7 +7185,7 @@
       ],
       "error": null,
       "_base": "https://clun.top/box.json",
-      "site_count": 81
+      "site_count": 73
     },
     {
       "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
@@ -7006,7 +7340,7 @@
       ],
       "error": null,
       "_base": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "site_count": 48
+      "site_count": 47
     },
     {
       "url": "https://raw.githubusercontent.com/yangxiaoge/tvbox_cust/master/tvbox/fongmi_config.json",
@@ -7774,7 +8108,7 @@
       ],
       "error": null,
       "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-      "site_count": 19
+      "site_count": 17
     },
     {
       "url": "https://xn--reer-rp5imh.v.nxog.top/api.php?id=3",
@@ -8422,7 +8756,7 @@
       "parses": [],
       "error": null,
       "_base": "https://www.252035.xyz/z/FongMi.json",
-      "site_count": 40
+      "site_count": 39
     },
     {
       "url": "https://o.nxog.top/apitv.php?id=100&b=o",
@@ -8438,7 +8772,7 @@
       "name": "潇洒",
       "ok": false,
       "kind": "error",
-      "error": "HTTP 502",
+      "error": "TimeoutError('The read operation timed out')",
       "spider": "",
       "site_count": 0
     },
@@ -9154,7 +9488,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json",
-      "site_count": 32
+      "site_count": 30
     },
     {
       "url": "https://raw.githubusercontent.com/hubeizgd1979/tvbox-merge/main/config_all.json",
@@ -9454,7 +9788,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
-      "site_count": 49
+      "site_count": 46
     },
     {
       "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
@@ -9598,7 +9932,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
-      "site_count": 388
+      "site_count": 382
     },
     {
       "url": "https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json",
@@ -11427,7 +11761,7 @@
       ],
       "error": null,
       "_base": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
-      "site_count": 222
+      "site_count": 219
     },
     {
       "url": "https://6800.kstore.vip/fish.json",
@@ -11919,7 +12253,7 @@
       ],
       "error": null,
       "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-      "site_count": 146
+      "site_count": 145
     },
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
@@ -12705,7 +13039,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/longer519/tvbox/main/config.json",
-      "site_count": 29
+      "site_count": 27
     },
     {
       "url": "https://raw.githubusercontent.com/longer519/tvbox/main/config-lite.json",
@@ -14011,7 +14345,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/longer519/tvbox/main/upstream_m.json",
-      "site_count": 222
+      "site_count": 219
     },
     {
       "url": "https://raw.githubusercontent.com/ewctt/tvbox/main/aa.json",
@@ -14108,7 +14442,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/aa.json",
-      "site_count": 12
+      "site_count": 11
     },
     {
       "url": "https://raw.githubusercontent.com/ewctt/tvbox/main/ok.json",
@@ -14394,7 +14728,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-      "site_count": 128
+      "site_count": 118
     },
     {
       "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
@@ -14746,7 +15080,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
-      "site_count": 197
+      "site_count": 195
     },
     {
       "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json",
@@ -17840,7 +18174,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "site_count": 1190
+      "site_count": 1182
     },
     {
       "url": "https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json",
@@ -17943,7 +18277,7 @@
       ],
       "error": null,
       "_base": "https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json",
-      "site_count": 3
+      "site_count": 1
     },
     {
       "url": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
@@ -18010,7 +18344,7 @@
       "parses": [],
       "error": null,
       "_base": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
-      "site_count": 14
+      "site_count": 13
     },
     {
       "url": "https://zhouyu86-bh1.pages.dev/xs/api.json",
@@ -18548,7 +18882,7 @@
       ],
       "error": null,
       "_base": "https://zhouyu86-bh1.pages.dev/cl/aa.json",
-      "site_count": 30
+      "site_count": 29
     },
     {
       "url": "https://zhouyu86-bh1.pages.dev/ouyang/api.json",
@@ -18898,7 +19232,7 @@
       ],
       "error": null,
       "_base": "https://zhouyu86-bh1.pages.dev/dl/api.json",
-      "site_count": 90
+      "site_count": 89
     },
     {
       "url": "https://zhouyu86-bh1.pages.dev/tvurl/api.json",
@@ -19630,7 +19964,7 @@
       "parses": [],
       "error": null,
       "_base": "https://zhouyu86-bh1.pages.dev/b.json",
-      "site_count": 14
+      "site_count": 13
     },
     {
       "url": "https://zhouyu86-bh1.pages.dev/ok/m.json",
@@ -20286,7 +20620,7 @@
       ],
       "error": null,
       "_base": "https://zhouyu86-bh1.pages.dev/ok/m.json",
-      "site_count": 222
+      "site_count": 219
     },
     {
       "url": "https://zhouyu86-bh1.pages.dev/nf/XC.json",
@@ -20689,7 +21023,7 @@
       ],
       "error": null,
       "_base": "https://zhouyu86-bh1.pages.dev/xinmo/yw.json",
-      "site_count": 132
+      "site_count": 130
     },
     {
       "url": "https://zhouyu86-bh1.pages.dev/jiankang/tvbox1.json",
@@ -20938,7 +21272,7 @@
       ],
       "error": null,
       "_base": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
-      "site_count": 39
+      "site_count": 37
     },
     {
       "url": "https://zhouyu86-bh1.pages.dev/chuangxiang/cx.json",
@@ -21404,8 +21738,8 @@
   "summary": {
     "aggregators": 45,
     "configs_total": 163,
-    "configs_ok": 96,
-    "unique_sites": 3276
+    "configs_ok": 97,
+    "unique_sites": 3247
   },
   "sites": [
     {
@@ -26854,20 +27188,6 @@
       "_origin_name": "aa.json"
     },
     {
-      "key": "cctv",
-      "name": "CCTV",
-      "type": 1,
-      "api": "https://zhangqun19.serv00.net/cctv.php",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "changeable": 1,
-      "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
-      "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
-      "_origin_name": "aa.json"
-    },
-    {
       "key": "exp_ai",
       "name": "AI 平台",
       "type": 3,
@@ -29572,49 +29892,6 @@
       "_origin_name": "tvbox.json"
     },
     {
-      "key": "taopian",
-      "name": "🕹️淘片┃采集",
-      "type": 1,
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "searchable": 1,
-      "filterable": 0,
-      "categories": [
-        "动漫/国产动漫",
-        "动漫/日本动漫",
-        "动漫/欧美动漫",
-        "动漫/海外动漫",
-        "综艺/大陆综艺",
-        "综艺/港台综艺",
-        "综艺/日韩综艺",
-        "综艺/欧美综艺",
-        "综艺/海外综艺",
-        "电视剧/国产剧",
-        "电视剧/香港剧",
-        "电视剧/欧美剧",
-        "电视剧/海外剧",
-        "电视剧/韩国剧",
-        "电视剧/日本剧",
-        "电视剧/泰国剧",
-        "电视剧/台湾剧",
-        "电影/战争片",
-        "电影/科幻片",
-        "电影/奇幻片",
-        "电影/冒险片",
-        "电影/动画片",
-        "电影/喜剧片",
-        "电影/动作片",
-        "电影/爱情片",
-        "电影/恐怖片",
-        "电影/惊悚片",
-        "电影/剧情片",
-        "电影/悬疑片",
-        "电影/纪录片"
-      ],
-      "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin_name": "tvbox.json"
-    },
-    {
       "key": "js_4KHDR",
       "name": "🧲世界磁力┃Js",
       "type": 3,
@@ -29662,21 +29939,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://raw.liucn.cc/box/lib/dr/kuba.js",
-      "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin_name": "tvbox.json"
-    },
-    {
-      "key": "MV_vod",
-      "name": "🎶明星┃MV",
-      "type": 1,
-      "api": "https://mv.wogg.link/mv/vod",
-      "style": {
-        "type": "oval"
-      },
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
       "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
       "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
       "_origin_name": "tvbox.json"
@@ -29946,58 +30208,6 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "http://xhztv.top/xhz/js/JRKAN直播.js",
-      "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin_name": "tvbox.json"
-    },
-    {
-      "key": "csp_xml_优质",
-      "name": "❤优质资源",
-      "type": 1,
-      "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "爱情片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "动画片",
-        "国产剧",
-        "欧美剧",
-        "香港剧",
-        "韩国剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺"
-      ],
-      "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin_name": "tvbox.json"
-    },
-    {
-      "key": "淘片资源",
-      "name": "❤淘片资源",
-      "type": 1,
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "searchable": 1,
-      "quickSearch": 1,
       "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
       "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
       "_origin_name": "tvbox.json"
@@ -30355,55 +30565,6 @@
       "type": 3,
       "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
       "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/金牌影视.js",
-      "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-      "_origin_name": "tvbox.json"
-    },
-    {
-      "key": "柚子资源",
-      "name": "🍊柚子资源",
-      "type": 0,
-      "api": "https://api.yzzy-api.com/inc/api.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "台湾剧",
-        "韩国剧",
-        "欧美剧",
-        "香港剧",
-        "泰国剧",
-        "日本剧",
-        "福利",
-        "记录片",
-        "动画片",
-        "海外剧",
-        "倫理片",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫",
-        "搞笑",
-        "音乐",
-        "影视",
-        "汽车",
-        "短剧大全",
-        "预告片",
-        "预告片",
-        "体育"
-      ],
       "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
       "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
       "_origin_name": "tvbox.json"
@@ -38001,21 +38162,6 @@
       "_origin_name": "采集"
     },
     {
-      "key": "旺旺短剧",
-      "name": "旺旺短剧",
-      "type": 1,
-      "api": "../ww.php",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "searchable": 1,
-      "changeable": 0,
-      "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-      "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-      "_origin_name": "采集"
-    },
-    {
       "key": "采集集合",
       "name": "采集集合",
       "type": 4,
@@ -38112,20 +38258,6 @@
       "type": 4,
       "api": "../ytlb1.php",
       "searchable": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "changeable": 1,
-      "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-      "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-      "_origin_name": "采集"
-    },
-    {
-      "key": "CNTV低分辨",
-      "name": "CNTV低分辨",
-      "type": 1,
-      "api": "../cctv.php",
       "style": {
         "type": "rect",
         "ratio": 1.33
@@ -40898,48 +41030,6 @@
       "_origin_name": "真心"
     },
     {
-      "key": "360资源",
-      "name": "360资源-采集",
-      "type": 1,
-      "api": "https://360zy.com/api.php/seaxml/vod/",
-      "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "国产动漫",
-        "日韩动漫",
-        "国产剧",
-        "韩国剧",
-        "日本剧",
-        "电影片",
-        "连续剧",
-        "综艺片",
-        "动漫片",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "香港剧",
-        "欧美剧",
-        "记录片",
-        "台湾剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫"
-      ],
-      "_base": "https://www.252035.xyz/z/FongMi.json",
-      "_origin": "https://www.252035.xyz/z/FongMi.json",
-      "_origin_name": "真心"
-    },
-    {
       "key": "豆瓣榜单",
       "name": "0426",
       "type": 3,
@@ -41947,81 +42037,6 @@
       "_origin_name": "index.json"
     },
     {
-      "key": "独思",
-      "name": "😺独思",
-      "type": 0,
-      "api": "http://y.ds05.cn/zyapi.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "电影",
-        "电视剧",
-        "综艺",
-        "动漫",
-        "动作片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "战争片",
-        "喜剧片",
-        "纪录片",
-        "剧情片",
-        "大陆剧",
-        "港台剧",
-        "欧美剧",
-        "日韩剧",
-        "短剧",
-        "动画片"
-      ],
-      "_origin": "https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json",
-      "group": "采集站",
-      "_base": "https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json",
-      "_origin_name": "index.json"
-    },
-    {
-      "key": "三六",
-      "name": "😺三六",
-      "type": 1,
-      "api": "https://360zy.com/api.php/seaxml/vod/",
-      "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "国产剧",
-        "韩国剧",
-        "日本剧",
-        "电影片",
-        "连续剧",
-        "国产动漫",
-        "日韩动漫",
-        "综艺片",
-        "动漫片",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "香港剧",
-        "欧美剧",
-        "记录片",
-        "台湾剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫"
-      ],
-      "_base": "https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json",
-      "_origin": "https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json",
-      "_origin_name": "index.json"
-    },
-    {
       "key": "玩偶哥哥",
       "name": "玩偶哥哥·网盘",
       "type": 3,
@@ -42331,21 +42346,6 @@
       "_origin_name": "feimao.json"
     },
     {
-      "key": "1080资源",
-      "name": "1080资源",
-      "type": 1,
-      "api": "https://api.1080zyku.com/inc/api_mac10.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "timeout": 10,
-      "group": "影视",
-      "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
-      "_origin": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
-      "_origin_name": "zijian.json"
-    },
-    {
       "key": "Jianpian",
       "name": "荐片视频",
       "type": 3,
@@ -42365,20 +42365,6 @@
       "searchable": 1,
       "changeable": 0,
       "group": "音乐",
-      "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
-      "_origin": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
-      "_origin_name": "zijian.json"
-    },
-    {
-      "key": "请勿扒取",
-      "name": "💝分享亢龙",
-      "type": 1,
-      "api": "http://110.42.66.100:12678/api.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2,
-      "group": "影视",
       "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
       "_origin": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
       "_origin_name": "zijian.json"
@@ -45281,19 +45267,6 @@
       "filterable": 1,
       "ext": "./libs/hccx/奇优影院.json",
       "jar": "./libs/jar/HCCX.jar",
-      "group": "影视",
-      "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
-      "_origin": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
-      "_origin_name": "zijian-full.json"
-    },
-    {
-      "key": "爬虫影视",
-      "name": "💝分享爬虫",
-      "type": 1,
-      "api": "https://dy.7772888.xyz/api.php/tvbox",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "group": "影视",
       "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
       "_origin": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
@@ -49234,26 +49207,6 @@
       "_origin_name": "神秘大佬"
     },
     {
-      "key": "xkyk_4k_pan",
-      "name": "影视 • 星光4K[直连]",
-      "type": 1,
-      "api": "https://xkykmovie.com/api/maccms",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "categories": [
-        "电影",
-        "电视剧",
-        "动漫",
-        "综艺",
-        "纪录片"
-      ],
-      "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-      "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-      "_origin_name": "神秘大佬"
-    },
-    {
       "key": "Ncat",
       "name": "网飞猫",
       "type": 3,
@@ -50647,21 +50600,6 @@
       "name": "爱瓜TV",
       "type": 4,
       "api": "http://zhangqun66.com/aigua.php",
-      "searchable": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "changeable": 1,
-      "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/aa.json",
-      "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/aa.json",
-      "_origin_name": "aa.json"
-    },
-    {
-      "key": "采集集合",
-      "name": "采集集合",
-      "type": 1,
-      "api": "http://127.0.0.1:1988/lb?lb=3",
       "searchable": 1,
       "style": {
         "type": "rect",
@@ -52540,30 +52478,6 @@
       "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
       "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
       "_origin_name": "box.json"
-    },
-    {
-      "key": "seed_taopian",
-      "name": "淘片资源",
-      "type": 1,
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "_base": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
-      "_origin": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
-      "_origin_name": "peter_tvbox_pro.json"
-    },
-    {
-      "key": "seed_mxmv",
-      "name": "明星MV",
-      "type": 1,
-      "api": "https://mv.wogg.link/mv/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "_base": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
-      "_origin": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
-      "_origin_name": "peter_tvbox_pro.json"
     },
     {
       "key": "fm_豆瓣",
@@ -55488,82 +55402,6 @@
       "_base": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
       "_origin": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
       "_origin_name": "peter_tvbox_pro.json"
-    },
-    {
-      "key": "大地采集",
-      "name": "[143ms|apple] 🔞大地av",
-      "type": 0,
-      "api": "https://dadiapi.com/apple_m3u8.php",
-      "playUrl": "https://play.dadiapi.com/watch?url=",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin_name": "tvbox_full.json"
-    },
-    {
-      "key": "大地",
-      "name": "[146ms|https://clun.top/fun.json] 大地 | 采集",
-      "type": 0,
-      "api": "https://dadiapi.com/apple_m3u8.php",
-      "playUrl": "https://play.dadiapi.com/watch?url=",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "proxy",
-      "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin_name": "tvbox_full.json"
-    },
-    {
-      "key": "zp128",
-      "name": "[143ms|apple] 🔞鲨鱼影视",
-      "type": 0,
-      "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin_name": "tvbox_full.json"
-    },
-    {
-      "key": "(18+)JAV名优",
-      "name": "[143ms|apple] (18+)JAV名优",
-      "type": 0,
-      "api": "http://mygzycj.com/api.php?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin_name": "tvbox_full.json"
-    },
-    {
-      "key": "ap4i156dlyE",
-      "name": "[143ms|apple] 奶茶资源(已修复)",
-      "type": 0,
-      "api": "https://caiji.naichaapi.com/inc/api.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin_name": "tvbox_full.json"
-    },
-    {
-      "key": "奶茶",
-      "name": "[146ms|https://clun.top/fun.json] 奶茶 | 采集",
-      "type": 0,
-      "api": "https://caiji.naichaapi.com/inc/api.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "proxy",
-      "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-      "_origin_name": "tvbox_full.json"
     },
     {
       "key": "douban",
@@ -61920,30 +61758,6 @@
       "_origin_name": "jj.json"
     },
     {
-      "key": "(18+)富二代资源",
-      "name": "🚀富二代",
-      "type": 0,
-      "api": "http://f2dcj6.com/sapi/?ac=videolist",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "_base": "https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json",
-      "_origin": "https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json",
-      "_origin_name": "jj.json"
-    },
-    {
-      "key": "(18+)大地资源",
-      "name": "🚀大地资源",
-      "type": 0,
-      "api": "https://dadiapi.com/api.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "_base": "https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json",
-      "_origin": "https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json",
-      "_origin_name": "jj.json"
-    },
-    {
       "key": "gulu",
       "name": "🐧咕噜丨蓝光秒播",
       "type": 3,
@@ -62076,20 +61890,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "_base": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
-      "_origin": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
-      "_origin_name": "b.json"
-    },
-    {
-      "key": "丨步步高资源",
-      "name": "步步高资源",
-      "type": 1,
-      "api": "https://api.yparse.com/api/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "timeout": 10,
       "_base": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
       "_origin": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
       "_origin_name": "b.json"
@@ -66223,34 +66023,6 @@
       "_origin_name": "📺夏夏影视接口"
     },
     {
-      "key": "咪咕",
-      "name": "小咕｜星源",
-      "type": 1,
-      "api": "https://xy.183933.xyz/php/咪咕.php",
-      "playUrl": "json:https://183933.xyz/xiaye.php?url=",
-      "changeable": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "_base": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
-      "_origin": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
-      "_origin_name": "📺夏夏影视接口"
-    },
-    {
-      "key": "小乐",
-      "name": "小乐｜星源",
-      "type": 1,
-      "api": "https://xy.183933.xyz/php/ls.php/vod",
-      "playUrl": "http://8.155.50.80/xiayexk.php?url=",
-      "changeable": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "_base": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
-      "_origin": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
-      "_origin_name": "📺夏夏影视接口"
-    },
-    {
       "key": "华数",
       "name": "星华｜星源",
       "type": 3,
@@ -66710,8 +66482,9 @@
     "[跳过] https://github.moeyy.xyz/raw.githubusercontent.com/adminouyang/231006/main/tvbox/js/js.json -> URLError(gaierror(-2, 'Name or service not known'))",
     "[跳过] https://github.moeyy.xyz/raw.githubusercontent.com/adminouyang/231006/main/tvbox/gao/XBPQ.json -> URLError(gaierror(-2, 'Name or service not known'))",
     "[跳过] https://github.moeyy.xyz/raw.githubusercontent.com/adminouyang/231006/main/tvbox/gao/XYQ.json -> URLError(gaierror(-2, 'Name or service not known'))",
-    "[过滤] https://raw.githubusercontent.com/cluntop/tvbox/main/box.json 剔除 20 个苹果CMS采集线路",
-    "[过滤] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json 剔除 74 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json 剔除 1 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/cluntop/tvbox/main/box.json 剔除 28 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json 剔除 79 个苹果CMS采集线路",
     "[多仓] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/merged.json -> 22 个子仓",
     "[跳过] http://www.饭太硬.net/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.net', 4, 7, 'ordinal not in range(256)')",
     "[跳过] http://www.饭太硬.cc/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.cc', 4, 7, 'ordinal not in range(256)')",
@@ -66719,20 +66492,21 @@
     "[跳过] http://new.王二小放牛娃.top -> UnicodeEncodeError('latin-1', 'new.王二小放牛娃.top', 4, 10, 'ordinal not in range(256)')",
     "[跳过] http://肥猫.net/ -> UnicodeEncodeError('latin-1', '肥猫.net', 0, 2, 'ordinal not in range(256)')",
     "[跳过] http://xhztv.top/4k.json -> JSON 解析失败 Invalid control character at: line 657 column 142 (char 18913)",
-    "[跳过] https://ys.cxkjg.cn/api/provide/tvbox -> TimeoutError('The read operation timed out')",
+    "[过滤] https://ys.cxkjg.cn/api/provide/tvbox 剔除 5 个苹果CMS采集线路",
     "[跳过] http://124.71.19.220/c/1 -> JSON 解析失败 Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
-    "[过滤] https://raw.liucn.cc/box/m.json 剔除 12 个苹果CMS采集线路",
+    "[过滤] https://raw.liucn.cc/box/m.json 剔除 15 个苹果CMS采集线路",
     "[过滤] https://szyyds.cn/tv/x.json 剔除 16 个苹果CMS采集线路",
     "[跳过] http://xhztv.top/xhz -> JSON 解析失败 Expecting value: line 1 column 2 (char 1)",
     "[多仓] http://xhztv.top/dc -> 18 个子仓",
     "[跳过] http://xmbjm.fh4u.org/dc.txt -> JSON 解析失败 Extra data: line 221 column 1 (char 5277)",
     "[多仓] http://ztha.top/TVBox/GYCK.json -> 32 个子仓",
     "[过滤] https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json 剔除 1 个成人/违规站点",
-    "[过滤] https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json 剔除 18 个苹果CMS采集线路",
+    "[过滤] https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json 剔除 20 个苹果CMS采集线路",
     "[过滤] https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json 剔除 6 个苹果CMS采集线路",
     "[过滤] https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json 剔除 2 个成人/违规站点",
     "[跳过] https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json -> JSON 解析失败 no json start",
-    "[过滤] https://clun.top/box.json 剔除 20 个苹果CMS采集线路",
+    "[过滤] https://clun.top/box.json 剔除 28 个苹果CMS采集线路",
+    "[过滤] https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json 剔除 1 个苹果CMS采集线路",
     "[多仓] https://raw.githubusercontent.com/yangxiaoge/tvbox_cust/master/tvbox/%E5%A4%9A%E4%BB%93.json -> 58 个子仓",
     "[跳过] https://cdn.jsdelivr.net/gh/FongMi/CatVodSpider@main/json/demo.json -> HTTP 404",
     "[跳过] http://new.王二小放牛娃.top/ -> UnicodeEncodeError('latin-1', 'new.王二小放牛娃.top', 4, 10, 'ordinal not in range(256)')",
@@ -66752,6 +66526,7 @@
     "[跳过] http://pandown.pro/tvbox/tvbox.json -> URLError(TimeoutError('timed out'))",
     "[跳过] https://9xi4o.tk/tvbox.json -> URLError(gaierror(-2, 'Name or service not known'))",
     "[跳过] https://tv.蜗牛.top/svip -> UnicodeEncodeError('latin-1', 'tv.蜗牛.top', 3, 5, 'ordinal not in range(256)')",
+    "[过滤] http://zhangqun1818.serv00.net/zq/api.json 剔除 2 个苹果CMS采集线路",
     "[跳过] https://xn--reer-rp5imh.v.nxog.top/api.php?id=3 -> HTTP 404",
     "[跳过] https://box.iqinu.com/ -> JSON 解析失败 Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
     "[跳过] https://play.iptv365.org/天微/api.json -> UnicodeEncodeError('ascii', 'GET /天微/api.json HTTP/1.1', 5, 7, 'ordinal not in range(128)')",
@@ -66774,22 +66549,22 @@
     "[跳过] https://o.nxog.top/apitv.php?id=12 -> HTTP 404",
     "[跳过] https://fmbox.cc -> HTTP 403",
     "[跳过] https://4708.kstore.space/svip/svip.json -> HTTP 401",
-    "[过滤] https://www.252035.xyz/z/FongMi.json 剔除 3 个苹果CMS采集线路",
+    "[过滤] https://www.252035.xyz/z/FongMi.json 剔除 4 个苹果CMS采集线路",
     "[跳过] https://o.nxog.top/apitv.php?id=100&b=o -> HTTP 404",
-    "[跳过] https://9877.kstore.space/AnotherD/api.json -> HTTP 502",
+    "[跳过] https://9877.kstore.space/AnotherD/api.json -> TimeoutError('The read operation timed out')",
     "[跳过] https://bitbucket.org/1771245847/tvbox/raw/main/tvbox.json -> JSON 解析失败 no json start",
     "[过滤] https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json 剔除 9 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/skyyaman/tvbox/main/s18.json 剔除 5 个苹果CMS采集线路",
     "[跳过] https://raw.githubusercontent.com/skyyaman/tvbox/main/temp.json -> HTTP 404",
-    "[过滤] https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json 剔除 4 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json 剔除 6 个苹果CMS采集线路",
     "[跳过] https://raw.githubusercontent.com/hubeizgd1979/tvbox-merge/main/config_all.json -> HTTP 404",
     "[过滤] https://raw.githubusercontent.com/larry-biu/tvbox-config/main/config.json 剔除 3 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/larry-biu/tvbox-config/main/config-pages.json 剔除 3 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/larry-biu/tvbox-config/main/tvbox.json 剔除 3 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json 剔除 2 个成人/违规站点",
-    "[过滤] https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json 剔除 75 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json 剔除 78 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json 剔除 12 个成人/违规站点",
-    "[过滤] https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json 剔除 109 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json 剔除 115 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json 剔除 6 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/jiusanzhou/tvbox/main/docs/tvbox.json 剔除 6 个苹果CMS采集线路",
     "[多仓] https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/tvbox.json -> 23 个子仓",
@@ -66797,41 +66572,43 @@
     "[跳过] https://fty.888484.xyz/tv -> JSON 解析失败 Expecting property name enclosed in double quotes: line 1 column 3 (char 2)",
     "[过滤] https://tv.203511.xyz/0821.json 剔除 5 个苹果CMS采集线路",
     "[过滤] https://700sjro44343.vicp.fun/vip/vip/tv.json 剔除 3 个苹果CMS采集线路",
-    "[过滤] https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json 剔除 12 个苹果CMS采集线路",
+    "[过滤] https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json 剔除 15 个苹果CMS采集线路",
     "[跳过] http://www.xn--sss604efuw.net/tv -> JSON 解析失败 Expecting property name enclosed in double quotes: line 1 column 3 (char 2)",
     "[跳过] https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json -> JSON 解析失败 Invalid control character at: line 2819 column 25 (char 76078)",
-    "[过滤] https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json 剔除 15 个苹果CMS采集线路",
+    "[过滤] https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json 剔除 16 个苹果CMS采集线路",
     "[过滤] http://550.3vcn.work/wdjyys.json 剔除 14 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/longer519/tvbox/main/config.json 剔除 14 个成人/违规站点",
-    "[过滤] https://raw.githubusercontent.com/longer519/tvbox/main/config.json 剔除 27 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/longer519/tvbox/main/config.json 剔除 29 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/longer519/tvbox/main/config-lite.json 剔除 4 个成人/违规站点",
     "[过滤] https://raw.githubusercontent.com/longer519/tvbox/main/config-lite.json 剔除 16 个苹果CMS采集线路",
-    "[过滤] https://raw.githubusercontent.com/longer519/tvbox/main/upstream_m.json 剔除 12 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/longer519/tvbox/main/upstream_m.json 剔除 15 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/ewctt/tvbox/main/aa.json 剔除 1 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/ewctt/tvbox/main/ok.json 剔除 1 个苹果CMS采集线路",
-    "[过滤] https://raw.githubusercontent.com/ewctt/tvbox/main/box.json 剔除 12 个苹果CMS采集线路",
-    "[过滤] https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json 剔除 22 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/ewctt/tvbox/main/box.json 剔除 22 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json 剔除 24 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json 剔除 10 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json 剔除 18 个成人/违规站点",
-    "[过滤] https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json 剔除 214 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json 剔除 222 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json 剔除 1 个成人/违规站点",
-    "[过滤] https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json 剔除 20 个苹果CMS采集线路",
-    "[过滤] https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json 剔除 35 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/dlgt7/TVbox-interface/main/jj.json 剔除 22 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json 剔除 36 个苹果CMS采集线路",
     "[多仓] https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/all.json -> 22 个子仓",
+    "[过滤] https://zhouyu86-bh1.pages.dev/cl/aa.json 剔除 1 个苹果CMS采集线路",
     "[过滤] https://zhouyu86-bh1.pages.dev/ouyang/api.json 剔除 2 个成人/违规站点",
     "[过滤] https://zhouyu86-bh1.pages.dev/ouyang/api.json 剔除 2 个苹果CMS采集线路",
-    "[过滤] https://zhouyu86-bh1.pages.dev/dl/api.json 剔除 3 个苹果CMS采集线路",
+    "[过滤] https://zhouyu86-bh1.pages.dev/dl/api.json 剔除 4 个苹果CMS采集线路",
     "[过滤] https://zhouyu86-bh1.pages.dev/tvurl/api.json 剔除 7 个苹果CMS采集线路",
     "[过滤] https://zhouyu86-bh1.pages.dev/pg/pg.json 剔除 6 个苹果CMS采集线路",
-    "[过滤] https://zhouyu86-bh1.pages.dev/b.json 剔除 35 个苹果CMS采集线路",
-    "[过滤] https://zhouyu86-bh1.pages.dev/ok/m.json 剔除 12 个苹果CMS采集线路",
+    "[过滤] https://zhouyu86-bh1.pages.dev/b.json 剔除 36 个苹果CMS采集线路",
+    "[过滤] https://zhouyu86-bh1.pages.dev/ok/m.json 剔除 15 个苹果CMS采集线路",
     "[跳过] https://zhouyu86-bh1.pages.dev/nf/XC.json -> JSON 解析失败 no json start",
     "[多仓] https://zhouyu86-bh1.pages.dev/feimao/multi.json -> 10 个子仓",
     "[跳过] https://zhouyu86-bh1.pages.dev/lubin/api.json -> 顶层不是对象",
     "[多仓] https://zhouyu86-bh1.pages.dev/zhenxin/tvboxdx.json -> 19 个子仓",
     "[过滤] https://zhouyu86-bh1.pages.dev/xinmo/yw.json 剔除 1 个成人/违规站点",
-    "[过滤] https://zhouyu86-bh1.pages.dev/xinmo/yw.json 剔除 18 个苹果CMS采集线路",
+    "[过滤] https://zhouyu86-bh1.pages.dev/xinmo/yw.json 剔除 20 个苹果CMS采集线路",
     "[跳过] https://zhouyu86-bh1.pages.dev/xiaohezi/xhz.json -> JSON 解析失败 Expecting value: line 1 column 2 (char 1)",
-    "[过滤] https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json 剔除 4 个苹果CMS采集线路",
+    "[过滤] https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json 剔除 6 个苹果CMS采集线路",
     "[过滤] https://zhouyu86-bh1.pages.dev/chuangxiang/cx.json 剔除 5 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/aa123jg/tvbox-FL/main/wyykFL/wyykFL.json 剔除 3 个成人/违规站点",
     "[过滤] https://raw.githubusercontent.com/aa123jg/tvbox-FL/main/wyykFL/wyykFL.json 剔除 3 个苹果CMS采集线路",
