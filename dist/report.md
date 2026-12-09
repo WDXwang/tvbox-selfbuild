@@ -1,84 +1,84 @@
-# TVBox 线路校验报告 · 2026-12-09 04:03
+# TVBox 线路校验报告 · 2026-12-09 06:39
 
 - 自用源：未提供自用源（使用示例模板，内置配置仅含采集线路）
 - 采样配置：96/163 可用
-- 采集站点：3751（去重后），参与校验 3751
-- 实测可用：393 直连 + 593 资源可达
+- 采集站点：3276（去重后），参与校验 3276
+- 实测可用：19 直连 + 597 资源可达
 - 合并进内置配置：120 个站点
 
 ## 直连线路实测明细
 
 | 站点 | 类型 | 结果 | 延迟 | 分类/条目 | 来源 |
 | --- | --- | --- | --- | --- | --- |
-| 光速资源(切) | 1 | ✅ 可用 | 18ms | 44/20 | tvbox.json |
-| 光速资源 | 1 | ✅ 可用 | 18ms | 44/20 | zijian.json |
-| 影视 ｜ 暴風[直连] | 1 | ✅ 可用 | 19ms | 48/20 | tvbox.json |
-| ❤暴风资源 | 1 | ✅ 可用 | 20ms | 48/20 | tvbox.json |
-| [1172ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 20ms | 48/20 | tvbox_full.json |
-| [456ms｜123] 索尼资源 | 1 | ✅ 可用 | 21ms | 44/20 | tvbox_full.json |
-| [1172ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 21ms | 48/20 | tvbox_full.json |
-| 🚀155 | 1 | ✅ 可用 | 22ms | 24/20 | jj.json |
-| 红牛资源(切) | 1 | ✅ 可用 | 23ms | 44/20 | tvbox.json |
-| 📛火焰狐妖 | 1 | ✅ 可用 | 23ms | 48/20 | zijian.json |
-| [276ms｜我的] 光速资源2 | 1 | ✅ 可用 | 23ms | 44/20 | tvbox_full.json |
-| [552ms｜直播] 🧞暴风┃短剧 | 1 | ✅ 可用 | 23ms | 48/20 | tvbox_full.json |
-| 影视 ｜ 率率[直连] | 1 | ✅ 可用 | 24ms | 61/20 | tvbox.json |
-| 金鹰资源 | 1 | ✅ 可用 | 24ms | 44/20 | zijian.json |
-| 索尼资源 | 1 | ✅ 可用 | 24ms | 61/20 | peter_tvbox_pro.js |
-| [205ms｜https://clun.to | 1 | ✅ 可用 | 24ms | 24/20 | tvbox_full.json |
-| [1492ms｜金鹰] 🐂红牛┃采集 | 1 | ✅ 可用 | 25ms | 44/20 | tvbox_full.json |
-| [143ms｜apple] 极速资源 | 1 | ✅ 可用 | 25ms | 48/20 | tvbox_full.json |
-| ❤红牛资源 | 1 | ✅ 可用 | 26ms | 44/20 | tvbox.json |
-| 🔥 暴风 | 1 | ✅ 可用 | 27ms | 48/20 | tvbox.json |
-| 红牛资源 | 1 | ✅ 可用 | 27ms | 44/20 | peter_tvbox_pro.js |
-| [1492ms｜金鹰] 🔥️火狐┃秒播 | 1 | ✅ 可用 | 27ms | 48/20 | tvbox_full.json |
-| [1172ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 29ms | 48/20 | tvbox_full.json |
-| 红牛资源 | 1 | ✅ 可用 | 30ms | 44/20 | zijian.json |
-| [98ms｜我] 暴风 | 1 | ✅ 可用 | 30ms | 48/20 | tvbox_full.json |
-| 🦊火狐采集 | 1 | ✅ 可用 | 31ms | 48/20 | tvbox.json |
-| [456ms｜123] 暴风资源 | 1 | ✅ 可用 | 31ms | 48/20 | tvbox_full.json |
-| 暴风资源 | 1 | ✅ 可用 | 32ms | 48/20 | peter_tvbox_pro.js |
-| [552ms｜直播] 🐝暴风资源 | 1 | ✅ 可用 | 32ms | 48/20 | tvbox_full.json |
-| 💖分享最大 | 1 | ✅ 可用 | 33ms | 59/20 | zijian.json |
-| [143ms｜apple] 🎀光速┃采集 | 1 | ✅ 可用 | 34ms | 44/20 | tvbox_full.json |
-| 最大资源 | 1 | ✅ 可用 | 35ms | 59/20 | peter_tvbox_pro.js |
-| [1492ms｜金鹰] 🔰金鹰┃影视 | 1 | ✅ 可用 | 35ms | 44/20 | tvbox_full.json |
-| [276ms｜我的] 最大资源 | 1 | ✅ 可用 | 35ms | 59/20 | tvbox_full.json |
-| [1172ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 35ms | 44/20 | tvbox_full.json |
-| [1492ms｜金鹰] 🎀极速┃采集 | 1 | ✅ 可用 | 35ms | 48/20 | tvbox_full.json |
-| 🦊火狐采集 | 1 | ✅ 可用 | 38ms | 48/20 | zijian.json |
-| [205ms｜https://clun.to | 1 | ✅ 可用 | 38ms | 25/20 | tvbox_full.json |
-| [143ms｜apple] 💥┃火狐2K┃有 | 1 | ✅ 可用 | 38ms | 48/20 | tvbox_full.json |
-| [456ms｜123] 电影天堂 | 1 | ✅ 可用 | 38ms | 32/20 | tvbox_full.json |
-| [1172ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 38ms | 32/20 | tvbox_full.json |
-| ❤光速资源 | 1 | ✅ 可用 | 40ms | 44/20 | tvbox.json |
-| [456ms｜123] 虎牙资源 | 1 | ✅ 可用 | 41ms | 44/20 | tvbox_full.json |
-| [456ms｜123] 豪华资源 | 1 | ✅ 可用 | 42ms | 48/20 | tvbox_full.json |
-| [1172ms｜xn--6orr3pi6g9 | 1 | ✅ 可用 | 42ms | 31/20 | tvbox_full.json |
-| 影视 ｜ 电影天堂 | 1 | ✅ 可用 | 43ms | 32/20 | tvbox.json |
-| 无尽资源2 | 1 | ✅ 可用 | 44ms | 63/20 | zijian.json |
-| [143ms｜apple] 豪华资源 | 1 | ✅ 可用 | 45ms | 48/20 | tvbox_full.json |
-| 非凡影视 | 1 | ✅ 可用 | 46ms | 31/20 | config.json |
-| 虎牙采集 | 1 | ✅ 可用 | 46ms | 44/20 | peter_tvbox_pro.js |
-| [276ms｜我的] 海豚资源 | 1 | ✅ 可用 | 46ms | 48/20 | tvbox_full.json |
-| 索尼 ｜ 采集  | 1 | ✅ 可用 | 48ms | 61/20 | box.json |
-| 🐉┃索尼┃高清 | 1 | ✅ 可用 | 48ms | 61/20 | tvbox.json |
-| 🥗┃非凡┃资源 | 1 | ✅ 可用 | 48ms | 31/20 | tvbox.json |
-| [276ms｜我的] 索尼资源 | 1 | ✅ 可用 | 48ms | 61/20 | tvbox_full.json |
-| [456ms｜123] 极速资源 | 1 | ✅ 可用 | 48ms | 48/20 | tvbox_full.json |
-| 雷蒙影视 ｜ 🚀索尼资源 | 1 | ✅ 可用 | 52ms | 61/20 | 雷蒙 |
-| [276ms｜我的] 非凡资源2 | 1 | ✅ 可用 | 52ms | 31/20 | tvbox_full.json |
-| wujinapi无尽 | 1 | ✅ 可用 | 53ms | 63/20 | zijian.json |
-| [456ms｜123] 樱花资源 | 1 | ✅ 可用 | 53ms | 29/20 | tvbox_full.json |
+| [227ms｜我的] 索尼-闪电 | 4 | ✅ 可用 | 308ms | 59/20 | tvbox_full.json |
+| ❤优质资源 | 1 | ✅ 可用 | 400ms | 62/20 | tvbox.json |
+| 小乐｜星源 | 1 | ✅ 可用 | 482ms | 5/0 | 📺夏夏影视接口 |
+| 1080资源 | 1 | ✅ 可用 | 549ms | 62/20 | zijian.json |
+| 🕹️淘片┃采集 | 1 | ✅ 可用 | 566ms | 30/30 | tvbox.json |
+| 🍊柚子资源 | 0 | ✅ 可用 | 597ms | 62/20 | tvbox.json |
+| ❤淘片资源 | 1 | ✅ 可用 | 646ms | 30/30 | tvbox.json |
+| 淘片资源 | 1 | ✅ 可用 | 682ms | 30/30 | peter_tvbox_pro.js |
+| CCTV | 1 | ✅ 可用 | 729ms | 69/0 | aa.json |
+| 盘搜｜集合 | 4 | ✅ 可用 | 818ms | 4/48 | 📺虎斑接口 |
+| 360资源-采集 | 1 | ✅ 可用 | 819ms | 51/20 | 真心 |
+| 💝分享爬虫 | 1 | ✅ 可用 | 845ms | 4/20 | zijian-full.json |
+| [146ms｜https://clun.to | 0 | ✅ 可用 | 953ms | 29/20 | tvbox_full.json |
+| [143ms｜apple] 🔞鲨鱼影视 | 0 | ✅ 可用 | 966ms | 22/20 | tvbox_full.json |
+| 🚀大地资源 | 0 | ✅ 可用 | 975ms | 29/20 | jj.json |
+| [143ms｜apple] 🔞大地av | 0 | ✅ 可用 | 977ms | 29/20 | tvbox_full.json |
+| 😺三六 | 1 | ✅ 可用 | 1119ms | 51/20 | index.json |
+| 影视 • 星光4K[直连] | 1 | ✅ 可用 | 1200ms | 5/20 | 神秘大佬 |
+| 步步高资源 | 1 | ✅ 可用 | 1246ms | 24/20 | b.json |
+| 播放清单 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
+| 服务器油管go | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
+| 油管播放列表1 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
+| 油管播放列表2 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
+| 文件播放 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
+| 欧乐影院 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
+| 短剧 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
+| 直播转点播 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
+| [293ms｜00000] 人人影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 央视影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影探影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 喜福短剧 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 甜圈短剧 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 枫叶音乐 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-七壹APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-优兔APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-小猪APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-数字APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-橘子APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-段友APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-火猫APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-灵虎APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-爱盈APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-王子APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-缘梦APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-老鹰APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-蓝鹰APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-金牌APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-驿站APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-黑猫APP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 直播-飞流(T4 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-金牌(T4 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 影视-哇哇(T4 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] 直播-斗鱼(T4 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] B站-mybil | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] B站-高中(T4 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] B站-小灯塔科学 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] B站-儿童拼音( | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] B站-儿童思维( | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] B站-儿童硬笔( | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [293ms｜00000] B站-哔哩套餐1 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
 
 ## 源仓库健康度
 
 | 仓库 | 站点数 | 状态 |
 | --- | --- | --- |
-| 高天流云 0821 | 86 | ✅ |
-| 高天流云 0825 | 134 | ✅ |
+| 高天流云 0821 | 79 | ✅ |
+| 高天流云 0825 | 127 | ✅ |
 | 高天流云 0826 | 51 | ✅ |
-| 高天流云 0827 | 33 | ✅ |
+| 高天流云 0827 | 27 | ✅ |
 | 高天流云 JS | 296 | ✅ |
 | 高天流云 XYQ | 49 | ✅ |
 | 🦝肥猫  | 0 | ❌ |
@@ -91,18 +91,18 @@
 | gao XYQ | 0 | ❌ |
 | aa.json | 30 | ✅ |
 | wv.json | 15 | ✅ |
-| box.json | 101 | ✅ |
-| tvbox.json | 221 | ✅ |
+| box.json | 81 | ✅ |
+| tvbox.json | 147 | ✅ |
 | 饭太硬备用 #2 | 0 | ❌ |
 | 饭太硬 #1 | 0 | ❌ |
 | 摸鱼儿 #3 | 0 | ❌ |
 | 王二小 #4 | 0 | ❌ |
 | 肥猫 #5 | 0 | ❌ |
 | 小盒子4K #6 | 0 | ❌ |
-| 创享影视 #7 | 5 | ✅ |
+| 创享影视 #7 | 0 | ❌ |
 | 影仓 #8 | 0 | ❌ |
-| 老刘备 #9 | 234 | ✅ |
-| 小马 #10 | 62 | ✅ |
+| 老刘备 #9 | 222 | ✅ |
+| 小马 #10 | 46 | ✅ |
 | 小盒子单仓 #11 | 0 | ❌ |
 | 小盒子多仓 #12 | 0 | ✅ |
 
