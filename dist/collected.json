@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:45:06+00:00",
+  "generated_at": "2026-12-10T04:53:36+00:00",
   "configs": [
     {
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
@@ -4418,7 +4418,7 @@
       "name": "摸鱼儿 #3",
       "ok": false,
       "kind": "error",
-      "error": "JSON 解析失败: Extra data: line 1 column 94 (char 93)",
+      "error": "JSON 解析失败: Extra data: line 1 column 89 (char 88)",
       "spider": "",
       "site_count": 0
     },
@@ -7390,7 +7390,7 @@
       "name": "玩盒助手",
       "ok": false,
       "kind": "error",
-      "error": "HTTP 404",
+      "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
       "spider": "",
       "site_count": 0
     },
@@ -66738,7 +66738,7 @@
     "[多仓] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/merged.json -> 22 个子仓",
     "[跳过] http://www.饭太硬.net/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.net', 4, 7, 'ordinal not in range(256)')",
     "[跳过] http://www.饭太硬.cc/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.cc', 4, 7, 'ordinal not in range(256)')",
-    "[跳过] http://www.y456y.com -> JSON 解析失败 Extra data: line 1 column 94 (char 93)",
+    "[跳过] http://www.y456y.com -> JSON 解析失败 Extra data: line 1 column 89 (char 88)",
     "[跳过] http://new.王二小放牛娃.top -> UnicodeEncodeError('latin-1', 'new.王二小放牛娃.top', 4, 10, 'ordinal not in range(256)')",
     "[跳过] http://肥猫.net/ -> UnicodeEncodeError('latin-1', '肥猫.net', 0, 2, 'ordinal not in range(256)')",
     "[跳过] http://xhztv.top/4k.json -> JSON 解析失败 Invalid control character at: line 657 column 142 (char 18913)",
@@ -66763,7 +66763,7 @@
     "[跳过] http://itv666.cc/aowu/config.webp -> JSON 解析失败 Expecting property name enclosed in double quotes: line 1 column 3 (char 2)",
     "[跳过] https://gitee.com/yiwu369/6758/raw/master/青龙/1.json -> UnicodeEncodeError('ascii', 'GET /yiwu369/6758/raw/master/青龙/1.json HTTP/1.1', 29, 31, 'ordinal not in range(128)')",
     "[跳过] http://74.120.175.78/JK/XYQTVBox/dj.json -> URLError(TimeoutError('timed out'))",
-    "[跳过] https://chuanshuo.77blog.cn/tv.json -> HTTP 404",
+    "[跳过] https://chuanshuo.77blog.cn/tv.json -> URLError(ConnectionResetError(104, 'Connection reset by peer'))",
     "[跳过] http://tv.nxog.top/m -> HTTP 403",
     "[跳过] https://git.acwing.com/ocean2025/ocean/-/raw/main/api.json -> HTTP 403",
     "[跳过] http://fmys.top/fmys.json -> HTTP 404",
