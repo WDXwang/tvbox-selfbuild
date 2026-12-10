@@ -225,8 +225,6 @@ public class JsSpider extends Spider {
                 //ctx.evaluate("globalThis." + key + " = __JS_SPIDER__;");
             } else {
                 boolean hasExport = content.contains("export default")
-                        || content.contains("export{")
-                        || content.contains("export {")
                         || content.contains("__jsEvalReturn")
                         || content.contains("__JS_SPIDER__");
                 LOG.i("echo-JsSpider 站点=" + key + " len=" + content.length() + " hasExport=" + hasExport);

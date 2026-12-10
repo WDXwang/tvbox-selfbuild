@@ -320,8 +320,7 @@ def probe_file(url: str, timeout: float = 10.0) -> dict:
 # js 站点脚本必须能作为 ES 模块被客户端加载：
 # 返回 HTML 错误页会在 QuickJS 编译阶段崩溃，无任何导出的脚本会在取 default 导出时空指针崩溃
 JS_MODULE_MARKERS = (
-    "export default", "export{", "export {", "export const", "export function",
-    "__jsEvalReturn", "__JS_SPIDER__", "module.exports",
+    "export default", "__jsEvalReturn", "__JS_SPIDER__",
 )
 
 
