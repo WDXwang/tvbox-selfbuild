@@ -149,16 +149,24 @@ public class FileUtils {
             if (m.find()) {
                 if (!Hawk.get(HawkConfig.DEBUG_OPEN, false)) {
                     String cache = getCache(MD5.encode(name));
+                    if (isHtmlContent(cache)) {
+                        LOG.i("echo-loadModule 缓存为HTML，丢弃：" + name);
+                        cache = "";
+                    }
                     rel= cache;
                     if (StringUtils.isEmpty(cache)) {
                         String netStr = get(name);
-                        if (!TextUtils.isEmpty(netStr)) {
+                        if (isHtmlContent(netStr)) {
+                            LOG.i("echo-loadModule 返回HTML，按空处理：" + name);
+                            netStr = "";
+                        } else if (!TextUtils.isEmpty(netStr)) {
                             setCache(604800, MD5.encode(name), netStr);
                         }
                         rel= netStr;
                     }
                 } else {
                     rel= get(name);
+                    if (isHtmlContent(rel)) rel = "";
                 }
             } else if (name.startsWith("assets://")) {
                 rel= getAsOpen(name.substring(9));
@@ -183,6 +191,18 @@ public class FileUtils {
         return rel;
     }
 
+
+    /**
+     * 判断内容是否为网页(HTML)而不是脚本。
+     * 站点 js 地址失效时常见返回 404/403 的 HTML 错误页，若直接交给 QuickJS 编译，
+     * 会在 JNI 回调中抛 QuickJSException("unexpected token '<'") 触发 ART abort，导致 App 闪退。
+     */
+    public static boolean isHtmlContent(String s) {
+        if (s == null) return false;
+        int i = 0, n = s.length();
+        while (i < n && Character.isWhitespace(s.charAt(i))) i++;
+        return i < n && s.charAt(i) == '<';
+    }
 
     private static final Map<String, Set<String>> cachedDirFiles = new HashMap<>();
     public static boolean isAsFile(String name,String dir) {

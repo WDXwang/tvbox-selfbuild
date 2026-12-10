@@ -211,6 +211,10 @@ public class JsSpider extends Spider {
 
             String content = FileUtils.loadModule(api);            
             if (TextUtils.isEmpty(content)) {return null;}
+            if (FileUtils.isHtmlContent(content)) {
+                LOG.i("echo-JsSpider 脚本为HTML，跳过该站点：" + api);
+                return null;
+            }
             
             if(content.startsWith("//bb")){
                 cat = true;
@@ -251,6 +255,10 @@ public class JsSpider extends Spider {
             @Override
             public byte[] getModuleBytecode(String moduleName) {
                 String ss = FileUtils.loadModule(moduleName);
+                if (FileUtils.isHtmlContent(ss)) {
+                    LOG.i("echo-getModuleBytecode HTML按空处理 :" + moduleName);
+                    ss = "";
+                }
                 if (TextUtils.isEmpty(ss)) {
                     LOG.i("echo-getModuleBytecode empty :"+ moduleName);
                     return ctx.compileModule("", moduleName);

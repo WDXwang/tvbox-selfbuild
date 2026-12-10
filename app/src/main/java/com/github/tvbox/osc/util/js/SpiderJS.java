@@ -118,6 +118,10 @@ public class SpiderJS extends Spider {
                 runtime.getGlobalObject().set("jsapi", apiObj);
             }
             String jsContent = FileUtils.loadModule(js);
+            if (jsContent == null || jsContent.length() == 0 || FileUtils.isHtmlContent(jsContent)) {
+                LOG.i("echo-SpiderJS 脚本为空或HTML，跳过该站点：" + js);
+                return null;
+            }
 
             if (jsContent.contains("__jsEvalReturn")) {
                 runtime.evaluate("req = http");
