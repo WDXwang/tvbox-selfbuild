@@ -349,3 +349,18 @@ def probe_js_module(url: str, timeout: float = 10.0) -> dict:
     else:
         res["detail"] = "非模块脚本(无导出)"
     return res
+
+
+# 已失效/大陆不可达的脚本 CDN，站点脚本一旦依赖这些地址，运行时必然加载失败并可能崩客户端
+DEAD_CDN_MARKERS = ("pages.dev", "drpy-core-lite")
+
+
+def probe_js_deps(url: str, timeout: float = 10.0) -> dict:
+    """检查站点 ext 脚本是否依赖失效 CDN。"""
+    r = http_get(url, timeout=timeout, retries=1, max_bytes=512 * 1024)
+    if not r.ok or not r.text:
+        return {"ok": False, "ms": r.ms, "detail": r.error or f"HTTP {r.status}"}
+    dead = [m for m in DEAD_CDN_MARKERS if m in r.text]
+    if dead:
+        return {"ok": False, "ms": r.ms, "detail": "ext依赖失效CDN:" + ",".join(dead)}
+    return {"ok": True, "ms": r.ms, "detail": "ext正常"}

@@ -115,10 +115,19 @@ def probe_one(item: dict, timeout: float, origin: str) -> dict:
     if kind == "file":
         url = api.split(";md5;")[0]
         if url.lower().endswith(".js"):
-            # js 线路额外校验：HTML 错误页 / 无模块导出会让客户端 QuickJS 直接崩溃，源头剔除
+            # js 线路额外校验：HTML 错误页 / 无模块导出 / 依赖失效 CDN 都会让客户端 QuickJS 崩溃，源头剔除
             r = T.probe_js_module(url, timeout=timeout)
-            out.update(ok=r["ok"], ms=r["ms"], detail=r["detail"])
-            out["score"] = 60 if r["ok"] else 0
+            ok, detail = r["ok"], r["detail"]
+            if ok and "pages.dev" in url:
+                ok, detail = False, "api位于失效CDN(pages.dev)"
+            if ok:
+                ext_url = str(site.get("ext") or "").split(";md5;")[0]
+                if ext_url.lower().endswith(".js"):
+                    d = T.probe_js_deps(ext_url, timeout=timeout)
+                    if not d["ok"]:
+                        ok, detail = False, d["detail"]
+            out.update(ok=ok, ms=r["ms"], detail=detail)
+            out["score"] = 60 if ok else 0
             return out
         r = T.probe_file(url, timeout=timeout)
         out.update(ok=r["ok"], ms=r["ms"], detail=r["detail"])
