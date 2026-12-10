@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:50:32+00:00",
+  "generated_at": "2026-12-10T03:31:25+00:00",
   "configs": [
     {
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
@@ -4418,7 +4418,7 @@
       "name": "摸鱼儿 #3",
       "ok": false,
       "kind": "error",
-      "error": "JSON 解析失败: Extra data: line 1 column 92 (char 91)",
+      "error": "JSON 解析失败: Extra data: line 1 column 89 (char 88)",
       "spider": "",
       "site_count": 0
     },
@@ -11882,7 +11882,7 @@
       ],
       "error": null,
       "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-      "site_count": 144
+      "site_count": 135
     },
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
@@ -21474,7 +21474,7 @@
     "aggregators": 45,
     "configs_total": 160,
     "configs_ok": 96,
-    "unique_sites": 3280
+    "unique_sites": 3285
   },
   "sites": [
     {
@@ -47550,8 +47550,7 @@
       "key": "cupfox_in",
       "name": "茶杯狐 • cupfox.in",
       "type": 3,
-      "api": "./lib/drpy2.min.js",
-      "ext": "./js/茶杯狐.js",
+      "api": "./js/茶杯狐.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -47718,6 +47717,48 @@
       "name": "官源 • 优酷",
       "type": 3,
       "api": "./js/优酷.js",
+      "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "_origin_name": "神秘大佬"
+    },
+    {
+      "key": "drpy_js_去看吧",
+      "name": "动漫 • 去看吧",
+      "type": 3,
+      "api": "./js/去看吧.js",
+      "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "_origin_name": "神秘大佬"
+    },
+    {
+      "key": "drpy_js_A8音乐",
+      "name": "音频 • A8音乐",
+      "type": 3,
+      "api": "./js/A8音乐.js",
+      "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "_origin_name": "神秘大佬"
+    },
+    {
+      "key": "drpy_js_DJ音乐",
+      "name": "音频 • DJ音乐",
+      "type": 3,
+      "api": "./js/DJ音乐.js",
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1
+      },
+      "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "_origin_name": "神秘大佬"
+    },
+    {
+      "key": "drpy_js_蜻蜓FM",
+      "name": "广播 • 蜻蜓FM",
+      "type": 3,
+      "api": "./js/蜻蜓FM.js",
+      "changeable": 0,
       "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "_origin_name": "神秘大佬"
@@ -58524,6 +58565,23 @@
       "_origin_name": "tvbox_full.json"
     },
     {
+      "key": "cupfox_in",
+      "name": "[550ms|vv] 茶杯狐 • cupfox.in",
+      "type": 3,
+      "api": "./lib/drpy2.min.js",
+      "ext": "./js/茶杯狐.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
+      },
+      "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+      "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+      "_origin_name": "tvbox_full.json"
+    },
+    {
       "key": "包子",
       "name": "[663ms|1] 🍩包子┃多线",
       "type": 3,
@@ -66680,7 +66738,7 @@
     "[多仓] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/merged.json -> 22 个子仓",
     "[跳过] http://www.饭太硬.net/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.net', 4, 7, 'ordinal not in range(256)')",
     "[跳过] http://www.饭太硬.cc/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.cc', 4, 7, 'ordinal not in range(256)')",
-    "[跳过] http://www.y456y.com -> JSON 解析失败 Extra data: line 1 column 92 (char 91)",
+    "[跳过] http://www.y456y.com -> JSON 解析失败 Extra data: line 1 column 89 (char 88)",
     "[跳过] http://new.王二小放牛娃.top -> UnicodeEncodeError('latin-1', 'new.王二小放牛娃.top', 4, 10, 'ordinal not in range(256)')",
     "[跳过] http://肥猫.net/ -> UnicodeEncodeError('latin-1', '肥猫.net', 0, 2, 'ordinal not in range(256)')",
     "[跳过] http://xhztv.top/4k.json -> JSON 解析失败 Invalid control character at: line 657 column 142 (char 18913)",
