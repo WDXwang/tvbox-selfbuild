@@ -114,7 +114,8 @@ def probe_one(item: dict, timeout: float, origin: str) -> dict:
         return out
     if kind == "file":
         url = api.split(";md5;")[0]
-        if url.lower().endswith(".js"):
+        low_url = url.lower()
+        if low_url.endswith(".js") or ".js" in low_url:
             # js 线路额外校验：HTML 错误页 / 无模块导出 / 依赖失效 CDN 都会让客户端 QuickJS 崩溃，源头剔除
             r = T.probe_js_module(url, timeout=timeout)
             ok, detail = r["ok"], r["detail"]
