@@ -114,9 +114,12 @@ def probe_one(item: dict, timeout: float, origin: str) -> dict:
         return out
     if kind == "file":
         url = api.split(";md5;")[0]
-        if url.startswith("http") and not url.lower().endswith((".js", ".jar", ".py", ".txt", ".json")):
-            # 非爬虫文件也按可达性判断
-            pass
+        if url.lower().endswith(".js"):
+            # js 线路额外校验：HTML 错误页 / 无模块导出会让客户端 QuickJS 直接崩溃，源头剔除
+            r = T.probe_js_module(url, timeout=timeout)
+            out.update(ok=r["ok"], ms=r["ms"], detail=r["detail"])
+            out["score"] = 60 if r["ok"] else 0
+            return out
         r = T.probe_file(url, timeout=timeout)
         out.update(ok=r["ok"], ms=r["ms"], detail=r["detail"])
         out["score"] = 60 if r["ok"] else 0

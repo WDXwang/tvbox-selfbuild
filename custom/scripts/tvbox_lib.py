@@ -315,3 +315,38 @@ def probe_file(url: str, timeout: float = 10.0) -> dict:
     else:
         res["detail"] = r.error or f"HTTP {r.status}"
     return res
+
+
+# js 站点脚本必须能作为 ES 模块被客户端加载：
+# 返回 HTML 错误页会在 QuickJS 编译阶段崩溃，无任何导出的脚本会在取 default 导出时空指针崩溃
+JS_MODULE_MARKERS = (
+    "export default", "export{", "export {", "export const", "export function",
+    "__jsEvalReturn", "__JS_SPIDER__", "module.exports",
+)
+
+
+def probe_js_module(url: str, timeout: float = 10.0) -> dict:
+    """探测 js 线路：是否可下载、是否为网页错误页、是否含模块导出。"""
+    r = http_get(url, timeout=timeout, retries=1, max_bytes=512 * 1024)
+    res = {"kind": "js", "url": url, "ms": r.ms, "ok": False, "status": r.status,
+           "html": False, "module": False, "detail": ""}
+    if not r.ok or not r.text:
+        res["detail"] = r.error or f"HTTP {r.status}"
+        return res
+    text = r.text.lstrip()
+    if text[:1] == "<":
+        res["html"] = True
+        res["detail"] = "返回网页(HTML)"
+        return res
+    if text.startswith("//bb") or text.startswith("//DRPY"):
+        res["ok"] = True
+        res["module"] = True
+        res["detail"] = "编译字节码"
+        return res
+    if any(m in text for m in JS_MODULE_MARKERS):
+        res["ok"] = True
+        res["module"] = True
+        res["detail"] = "模块脚本"
+    else:
+        res["detail"] = "非模块脚本(无导出)"
+    return res
