@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-09",
+ "name": "校验后的共享仓 2026-12-10",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -70,10 +70,6 @@
    "name": "box.json"
   },
   {
-   "url": "https://zhouyu86-bh1.pages.dev/xs/api.json",
-   "name": "📺xs接口"
-  },
-  {
    "url": "https://gh-proxy.com/raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
    "name": "潇洒"
   },
@@ -86,8 +82,8 @@
    "name": "潇洒Github备用"
   },
   {
-   "url": "https://6800.kstore.vip/fish.json",
-   "name": "摸鱼儿"
+   "url": "https://zhouyu86-bh1.pages.dev/xs/api.json",
+   "name": "📺xs接口"
   },
   {
    "url": "https://zhouyu86-bh1.pages.dev/moyu.json",
@@ -160,6 +156,10 @@
   {
    "url": "https://zhouyu86-bh1.pages.dev/jiankang/tvbox1.json",
    "name": "📺健康家用接口"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/xiaohezi/xhz.json",
+   "name": "📺小盒子接口"
   },
   {
    "url": "https://zhouyu86-bh1.pages.dev/fty/api.json",
