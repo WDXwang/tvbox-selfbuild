@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:11:33+00:00",
+  "generated_at": "2026-12-10T08:08:21+00:00",
   "configs": [
     {
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
@@ -1583,7 +1583,7 @@
       "name": "tvbox.json",
       "ok": true,
       "kind": "single",
-      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/17d9edc960abb9846381a33009c8b0e7.jpg",
+      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg",
       "lives": [
         {
           "name": "综合",
@@ -1706,14 +1706,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "创享影视直播",
-          "type": 0,
-          "playerType": 1,
-          "url": "https://cxys1.top/static/tvbox/live.m3u",
-          "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-          "logo": "https://epg.112114.xyz/logo/{name}.png"
         },
         {
           "name": "平台直播",
@@ -2405,78 +2397,6 @@
           "name": "夜幕嗅探",
           "type": 0,
           "url": "https://www.yemu.xyz/?url="
-        },
-        {
-          "name": "天下嗅探",
-          "type": 0,
-          "url": "https://jx.jsonplayer.com/player/?=&url=",
-          "ext": {
-            "flag": [
-              "qq",
-              "腾讯",
-              "qiyi",
-              "iqiyi",
-              "爱奇艺",
-              "奇艺",
-              "youku",
-              "yk",
-              "优 酷",
-              "mgtv",
-              "imgo",
-              "芒果"
-            ]
-          }
-        },
-        {
-          "name": "vip嗅探",
-          "type": 0,
-          "url": "https://vip.lianfaka.com/vip/?url=",
-          "ext": {
-            "flag": [
-              "qq",
-              "腾讯",
-              "qiyi",
-              "爱奇艺",
-              "奇艺",
-              "youku",
-              "优酷",
-              "mgtv",
-              "芒 果",
-              "imgo",
-              "letv",
-              "乐视",
-              "pptv",
-              "PPTV",
-              "sohu",
-              "bilibili",
-              "哔哩哔哩",
-              "哔哩"
-            ],
-            "header": {
-              "User-Agent": "okhttp/4.1.0"
-            }
-          }
-        },
-        {
-          "name": "m3u8嗅探",
-          "type": 0,
-          "url": "https://jx.m3u8.tv/jiexi/?url=",
-          "ext": {
-            "flag": [
-              "qq",
-              "腾讯",
-              "qiyi",
-              "iqiyi",
-              "爱奇艺",
-              "奇艺",
-              "youku",
-              "yk",
-              "优 酷",
-              "mgtv",
-              "imgo",
-              "芒果"
-            ]
-          }
         },
         {
           "name": "-咸鱼-",
@@ -4418,7 +4338,7 @@
       "name": "摸鱼儿 #3",
       "ok": false,
       "kind": "error",
-      "error": "JSON 解析失败: Extra data: line 1 column 92 (char 91)",
+      "error": "JSON 解析失败: Extra data: line 1 column 89 (char 88)",
       "spider": "",
       "site_count": 0
     },
@@ -8438,7 +8358,7 @@
       "name": "潇洒",
       "ok": false,
       "kind": "error",
-      "error": "HTTP 502",
+      "error": "TimeoutError('The read operation timed out')",
       "spider": "",
       "site_count": 0
     },
@@ -28363,7 +28283,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <二修嘟嘟>",
+      "name": "片单┃ <修复所有>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -65493,11 +65413,11 @@
     "[跳过] https://github.moeyy.xyz/raw.githubusercontent.com/adminouyang/231006/main/tvbox/gao/XYQ.json -> URLError(gaierror(-2, 'Name or service not known'))",
     "[过滤] https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json 剔除 1 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/cluntop/tvbox/main/box.json 剔除 28 个苹果CMS采集线路",
-    "[过滤] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json 剔除 79 个苹果CMS采集线路",
+    "[过滤] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json 剔除 74 个苹果CMS采集线路",
     "[多仓] https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/merged.json -> 22 个子仓",
     "[跳过] http://www.饭太硬.net/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.net', 4, 7, 'ordinal not in range(256)')",
     "[跳过] http://www.饭太硬.cc/tv -> UnicodeEncodeError('latin-1', 'www.饭太硬.cc', 4, 7, 'ordinal not in range(256)')",
-    "[跳过] http://www.y456y.com -> JSON 解析失败 Extra data: line 1 column 92 (char 91)",
+    "[跳过] http://www.y456y.com -> JSON 解析失败 Extra data: line 1 column 89 (char 88)",
     "[跳过] http://new.王二小放牛娃.top -> UnicodeEncodeError('latin-1', 'new.王二小放牛娃.top', 4, 10, 'ordinal not in range(256)')",
     "[跳过] http://肥猫.net/ -> UnicodeEncodeError('latin-1', '肥猫.net', 0, 2, 'ordinal not in range(256)')",
     "[跳过] http://xhztv.top/4k.json -> JSON 解析失败 Invalid control character at: line 657 column 142 (char 18913)",
@@ -65560,7 +65480,7 @@
     "[跳过] https://4708.kstore.space/svip/svip.json -> HTTP 401",
     "[过滤] https://www.252035.xyz/z/FongMi.json 剔除 4 个苹果CMS采集线路",
     "[跳过] https://o.nxog.top/apitv.php?id=100&b=o -> HTTP 404",
-    "[跳过] https://9877.kstore.space/AnotherD/api.json -> HTTP 502",
+    "[跳过] https://9877.kstore.space/AnotherD/api.json -> TimeoutError('The read operation timed out')",
     "[跳过] https://bitbucket.org/1771245847/tvbox/raw/main/tvbox.json -> JSON 解析失败 no json start",
     "[过滤] https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json 剔除 9 个苹果CMS采集线路",
     "[过滤] https://raw.githubusercontent.com/skyyaman/tvbox/main/s18.json 剔除 5 个苹果CMS采集线路",
