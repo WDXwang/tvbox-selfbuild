@@ -224,6 +224,17 @@ public class JsSpider extends Spider {
                 //ctx.execute(byteFF(b), key + ".js","__jsEvalReturn");
                 //ctx.evaluate("globalThis." + key + " = __JS_SPIDER__;");
             } else {
+                boolean hasExport = content.contains("export default")
+                        || content.contains("export{")
+                        || content.contains("export {")
+                        || content.contains("__jsEvalReturn")
+                        || content.contains("__JS_SPIDER__");
+                LOG.i("echo-JsSpider 站点=" + key + " len=" + content.length() + " hasExport=" + hasExport);
+                if (!hasExport) {
+                    // 非 ES 模块脚本没有 default 导出，evaluateModule 取导出时会在 native 层空指针崩溃
+                    LOG.i("echo-JsSpider 无可导出模块，跳过该站点：" + api);
+                    return null;
+                }
                 if (content.contains("__JS_SPIDER__")) {
                     content = content.replaceAll("__JS_SPIDER__\\s*=", "export default ");
                 }
