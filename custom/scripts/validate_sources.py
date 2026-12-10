@@ -105,6 +105,12 @@ def probe_one(item: dict, timeout: float, origin: str) -> dict:
         "detail": "",
         "score": 0,
     }
+    jar = str(site.get("jar") or "").split(";md5;")[0]
+    if jar:
+        rj = T.probe_file(jar, timeout=timeout)
+        if not rj.get("ok"):
+            out.update(ok=False, detail="jar不可达")
+            return out
     if kind == "direct":
         r = T.probe_direct(api, timeout=timeout)
         out.update(ok=r["ok"], ms=r["ms"], classes=r["classes"],
@@ -310,6 +316,17 @@ def main() -> int:
               "livePlayHeaders"):
         if k in user_cfg and user_cfg[k]:
             out_cfg[k] = user_cfg[k]
+    if not out_cfg.get("spider"):
+        # 配置未指定 spider 时，客户端加载 jar/py 线路会报“从缓存加载jar失败”，回退到备用仓的 spider
+        try:
+            extra_path = os.path.join(os.getcwd(), "dist", "extra.json")
+            with open(extra_path, encoding="utf-8") as f:
+                extra_spider = str((json.load(f) or {}).get("spider") or "")
+            if extra_spider and T.probe_file(extra_spider.split(";md5;")[0], timeout=10).get("ok"):
+                out_cfg["spider"] = extra_spider
+                print("spider 回退到 extra.json:", extra_spider)
+        except Exception as e:
+            print("spider 回退失败:", e)
     base_name = str(user_cfg.get("name") or "自用+每日校验线路")
     out_cfg = {
         "name": f"{base_name}",
