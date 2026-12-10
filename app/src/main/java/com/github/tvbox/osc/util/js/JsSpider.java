@@ -255,13 +255,10 @@ public class JsSpider extends Spider {
             @Override
             public byte[] getModuleBytecode(String moduleName) {
                 String ss = FileUtils.loadModule(moduleName);
-                if (FileUtils.isHtmlContent(ss)) {
-                    LOG.i("echo-getModuleBytecode HTML按空处理 :" + moduleName);
-                    ss = "";
-                }
-                if (TextUtils.isEmpty(ss)) {
-                    LOG.i("echo-getModuleBytecode empty :"+ moduleName);
-                    return ctx.compileModule("", moduleName);
+                if (TextUtils.isEmpty(ss) || FileUtils.isHtmlContent(ss)) {
+                    LOG.i("echo-getModuleBytecode 空/HTML，使用空模块 :" + moduleName);
+                    // 必须是带默认导出的桩模块，否则 QuickJS 取 default 导出时空指针崩溃
+                    return ctx.compileModule("export default {};", moduleName);
                 }
                 if(ss.startsWith("//DRPY")){
                     return Base64.decode(ss.replace("//DRPY",""), Base64.URL_SAFE);

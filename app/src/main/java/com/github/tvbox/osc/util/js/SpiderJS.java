@@ -68,7 +68,12 @@ public class SpiderJS extends Spider {
             runtime.setModuleLoader(new QuickJSContext.DefaultModuleLoader() {
                 @Override
                 public String getModuleStringCode(String moduleName) {
-                    return FileUtils.loadModule(moduleName);
+                    String ss = FileUtils.loadModule(moduleName);
+                    if (ss == null || ss.length() == 0 || FileUtils.isHtmlContent(ss)) {
+                        LOG.i("echo-SpiderJS 模块为空/HTML，使用空模块：" + moduleName);
+                        return "export default {};";
+                    }
+                    return ss;
                 }
 
                 @Override
