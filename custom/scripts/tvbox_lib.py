@@ -356,10 +356,10 @@ DEAD_CDN_MARKERS = ("pages.dev", "drpy-core-lite")
 
 
 def probe_js_deps(url: str, timeout: float = 10.0) -> dict:
-    """检查站点 ext 脚本是否依赖失效 CDN。"""
+    """检查站点 ext 脚本是否依赖失效 CDN。取不到内容时按可达性未知处理，保留线路。"""
     r = http_get(url, timeout=timeout, retries=1, max_bytes=512 * 1024)
     if not r.ok or not r.text:
-        return {"ok": False, "ms": r.ms, "detail": r.error or f"HTTP {r.status}"}
+        return {"ok": True, "ms": r.ms, "detail": "ext不可达(保留)"}
     dead = [m for m in DEAD_CDN_MARKERS if m in r.text]
     if dead:
         return {"ok": False, "ms": r.ms, "detail": "ext依赖失效CDN:" + ",".join(dead)}
