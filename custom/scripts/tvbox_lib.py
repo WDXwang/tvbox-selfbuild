@@ -342,6 +342,10 @@ def probe_js_module(url: str, timeout: float = 10.0) -> dict:
         res["module"] = True
         res["detail"] = "编译字节码"
         return res
+    dead = [m for m in DEAD_CDN_MARKERS if m in text]
+    if dead:
+        res["detail"] = "脚本依赖失效CDN:" + ",".join(dead)
+        return res
     if any(m in text for m in JS_MODULE_MARKERS):
         res["ok"] = True
         res["module"] = True
@@ -352,7 +356,7 @@ def probe_js_module(url: str, timeout: float = 10.0) -> dict:
 
 
 # 已失效/大陆不可达的脚本 CDN，站点脚本一旦依赖这些地址，运行时必然加载失败并可能崩客户端
-DEAD_CDN_MARKERS = ("pages.dev", "drpy-core-lite")
+DEAD_CDN_MARKERS = ("pages.dev", "drpy-core-lite", "7moor")
 
 
 def probe_js_deps(url: str, timeout: float = 10.0) -> dict:
