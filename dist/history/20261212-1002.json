@@ -1,0 +1,17 @@
+{
+ "time": "2026-12-12T10:02:59+00:00",
+ "configs_total": 159,
+ "configs_ok": 94,
+ "collected": 3187,
+ "probed": 3187,
+ "direct_ok": 2,
+ "file_ok": 548,
+ "merged_sites": 111,
+ "dropped": 0,
+ "user_sites": 0,
+ "direct_ok_list": [
+  "[230ms|我的] 索尼-闪电",
+  "盘搜|集合"
+ ],
+ "dead_list": []
+}
