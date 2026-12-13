@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-12",
+ "name": "校验后的共享仓 2026-12-13",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -106,6 +106,10 @@
    "name": "📺wex接口"
   },
   {
+   "url": "http://550.3vcn.work/wdjyys.json",
+   "name": "金鹰"
+  },
+  {
    "url": "http://47.96.82.41:5188/api.json",
    "name": "软件内置源"
   },
@@ -134,12 +138,12 @@
    "name": "科技长青"
   },
   {
-   "url": "https://zhouyu86-bh1.pages.dev/tvurl/api.json",
-   "name": "📺tvurl接口"
-  },
-  {
    "url": "https://zhouyu86-bh1.pages.dev/pg/pg.json",
    "name": "📺aowu接口"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/tvurl/api.json",
+   "name": "📺tvurl接口"
   },
   {
    "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
@@ -262,12 +266,12 @@
    "name": "0426.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/aa123jg/tvbox-FL/main/wyykFL/wyykFL.json",
-   "name": "wyykFL.json"
-  },
-  {
    "url": "http://zhangqun1818.serv00.net/zq/api.json",
    "name": "采集"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/aa123jg/tvbox-FL/main/wyykFL/wyykFL.json",
+   "name": "wyykFL.json"
   },
   {
    "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json",
