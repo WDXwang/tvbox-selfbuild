@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-13",
+ "name": "校验后的共享仓 2026-12-14",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -88,6 +88,14 @@
   {
    "url": "https://zhouyu86-bh1.pages.dev/zhenxin/huban/hb.json",
    "name": "📺虎斑接口"
+  },
+  {
+   "url": "https://6800.kstore.vip/fish.json",
+   "name": "摸鱼儿"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/moyu.json",
+   "name": "📺moyu接口"
   },
   {
    "url": "https://9280.kstore.vip/newwex.json",
@@ -264,10 +272,6 @@
   {
    "url": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
    "name": "0426.json"
-  },
-  {
-   "url": "http://zhangqun1818.serv00.net/zq/api.json",
-   "name": "采集"
   },
   {
    "url": "https://raw.githubusercontent.com/aa123jg/tvbox-FL/main/wyykFL/wyykFL.json",
