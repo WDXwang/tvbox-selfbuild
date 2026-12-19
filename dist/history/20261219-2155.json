@@ -1,0 +1,20 @@
+{
+ "time": "2026-12-19T21:55:53+00:00",
+ "configs_total": 160,
+ "configs_ok": 97,
+ "collected": 3277,
+ "probed": 3277,
+ "direct_ok": 5,
+ "file_ok": 553,
+ "merged_sites": 117,
+ "dropped": 0,
+ "user_sites": 0,
+ "direct_ok_list": [
+  "[124ms|我的] 索尼-闪电",
+  "[639ms|直播] 老张影视",
+  "[639ms|直播] 影视播放",
+  "[639ms|直播] 采集┃聚合",
+  "盘搜|集合"
+ ],
+ "dead_list": []
+}
