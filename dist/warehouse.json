@@ -114,10 +114,6 @@
    "name": "📺wex接口"
   },
   {
-   "url": "http://550.3vcn.work/wdjyys.json",
-   "name": "金鹰"
-  },
-  {
    "url": "http://47.96.82.41:5188/api.json",
    "name": "软件内置源"
   },
