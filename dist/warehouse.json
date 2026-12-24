@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-23",
+ "name": "校验后的共享仓 2026-12-24",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -38,12 +38,12 @@
    "name": "peter_tvbox_pro.json"
   },
   {
-   "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-   "name": "tvbox.json"
-  },
-  {
    "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
    "name": "神秘大佬"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
+   "name": "tvbox.json"
   },
   {
    "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
@@ -258,12 +258,12 @@
    "name": "动漫城"
   },
   {
-   "url": "http://home.jundie.top:81/top98.json",
-   "name": "俊佬"
-  },
-  {
    "url": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
    "name": "0426.json"
+  },
+  {
+   "url": "http://zhangqun1818.serv00.net/zq/api.json",
+   "name": "采集"
   },
   {
    "url": "https://raw.githubusercontent.com/skyyaman/tvbox/main/index.json",
