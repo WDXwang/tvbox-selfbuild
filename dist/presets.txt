@@ -1,5 +1,5 @@
 内置自用仓（离线）|assets://builtin/tvbox.json
-完整仓 tvbox_full.json（内置 1144 站）|assets://builtin/full-1.json
+完整仓 tvbox_full.json（内置 1108 站）|assets://builtin/full-1.json
 完整仓 zijian-full.json（内置 382 站）|assets://builtin/full-2.json
 云端每日校验仓|https://ghfast.top/https://raw.githubusercontent.com/WDXwang/tvbox-selfbuild/main/dist/tvbox.json
 接口 v（154 站）|https://qist.wyfc.qzz.io/jsm.json
@@ -9,7 +9,8 @@
 接口 牛二（99 站）|https://9280.kstore.space/newwex.json
 接口 王二小（99 站）|https://9280.kstore.vip/newwex.json
 接口 王二小放牛娃（99 站）|https://9280.kstore.vip/wex.json
-接口 软件（90 站）|http://47.96.82.41:5188/api.json
+接口 my interface（65 站）|http://124.223.214.31:8/api.json
+接口 软件（65 站）|http://47.96.82.41:5188/api.json
 接口 18（64 站）|https://ghfast.top/https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e366896ea6a64e32f/xzqzy/18.json
 接口 小马（62 站）|https://szyyds.cn/tv/x.json
 接口 饭太硬（49 站）|https://qist.wyfc.qzz.io/fty.json
@@ -21,4 +22,3 @@
 接口 荐片（36 站）|https://tv.203511.xyz/0821.json
 接口 二月红接口（34 站）|https://700sjro44343.vicp.fun/eggp/0211/tv.json
 接口 茄子（33 站）|https://700sjro44343.vicp.fun/eggp/qzku/tv.json
-接口 动漫（27 站）|https://www.yingm.cc/dm/dm.json
