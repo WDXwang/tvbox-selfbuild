@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25 23:22:26",
+  "generated": "2026-12-26 22:41:03",
   "total": 73,
-  "alive": 22,
+  "alive": 23,
   "items": [
     {
       "name": "v",
@@ -9,7 +9,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 93,
+      "ms": 65,
       "sites": 154,
       "detail": "单仓 154 个站点"
     },
@@ -19,7 +19,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 199,
+      "ms": 94,
       "sites": 154,
       "detail": "单仓 154 个站点"
     },
@@ -29,7 +29,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 76,
+      "ms": 72,
       "sites": 112,
       "detail": "单仓 112 个站点"
     },
@@ -39,7 +39,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 265,
+      "ms": 413,
       "sites": 101,
       "detail": "单仓 101 个站点"
     },
@@ -49,7 +49,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 298,
+      "ms": 338,
       "sites": 99,
       "detail": "单仓 99 个站点"
     },
@@ -59,7 +59,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 290,
+      "ms": 368,
       "sites": 99,
       "detail": "单仓 99 个站点"
     },
@@ -69,7 +69,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 275,
+      "ms": 324,
       "sites": 99,
       "detail": "单仓 99 个站点"
     },
@@ -79,7 +79,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 610,
+      "ms": 530,
       "sites": 65,
       "detail": "单仓 65 个站点"
     },
@@ -89,7 +89,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 583,
+      "ms": 543,
       "sites": 65,
       "detail": "单仓 65 个站点"
     },
@@ -99,7 +99,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 291,
+      "ms": 160,
       "sites": 64,
       "detail": "单仓 64 个站点"
     },
@@ -109,7 +109,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 826,
+      "ms": 803,
       "sites": 62,
       "detail": "单仓 62 个站点"
     },
@@ -119,7 +119,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 95,
+      "ms": 88,
       "sites": 49,
       "detail": "单仓 49 个站点"
     },
@@ -129,7 +129,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 2069,
+      "ms": 2357,
       "sites": 45,
       "detail": "单仓 45 个站点"
     },
@@ -139,7 +139,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 770,
+      "ms": 554,
       "sites": 43,
       "detail": "单仓 43 个站点"
     },
@@ -149,7 +149,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 694,
+      "ms": 497,
       "sites": 43,
       "detail": "单仓 43 个站点"
     },
@@ -169,7 +169,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 1105,
+      "ms": 1025,
       "sites": 37,
       "detail": "单仓 37 个站点"
     },
@@ -179,7 +179,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 77,
+      "ms": 134,
       "sites": 36,
       "detail": "单仓 36 个站点"
     },
@@ -189,7 +189,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 1329,
+      "ms": 1138,
       "sites": 34,
       "detail": "单仓 34 个站点"
     },
@@ -199,7 +199,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 1269,
+      "ms": 1031,
       "sites": 33,
       "detail": "单仓 33 个站点"
     },
@@ -209,9 +209,19 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 564,
+      "ms": 722,
       "sites": 27,
       "detail": "单仓 27 个站点"
+    },
+    {
+      "name": "俊哥接口",
+      "url": "http://home.jundie.top:81/top98.json",
+      "ok": true,
+      "kind": "single",
+      "http": 200,
+      "ms": 826,
+      "sites": 24,
+      "detail": "单仓 24 个站点"
     },
     {
       "name": "苍蓝",
@@ -219,7 +229,7 @@
       "ok": true,
       "kind": "single",
       "http": 200,
-      "ms": 302,
+      "ms": 322,
       "sites": 17,
       "detail": "单仓 17 个站点"
     },
@@ -239,7 +249,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 986,
+      "ms": 672,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -249,7 +259,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 197,
+      "ms": 222,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -259,7 +269,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 403,
-      "ms": 448,
+      "ms": 447,
       "sites": 0,
       "detail": "HTTP 403"
     },
@@ -269,7 +279,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 404,
-      "ms": 1492,
+      "ms": 1240,
       "sites": 0,
       "detail": "HTTP 404"
     },
@@ -279,7 +289,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 110,
+      "ms": 36,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -289,7 +299,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 6023,
+      "ms": 962,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -299,7 +309,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 403,
-      "ms": 43,
+      "ms": 96,
       "sites": 0,
       "detail": "HTTP 403"
     },
@@ -309,17 +319,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 666,
-      "sites": 0,
-      "detail": "连接失败 URLError"
-    },
-    {
-      "name": "俊哥接口",
-      "url": "http://home.jundie.top:81/top98.json",
-      "ok": false,
-      "kind": "unknown",
-      "http": 0,
-      "ms": 8394,
+      "ms": 747,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -329,7 +329,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 404,
-      "ms": 481,
+      "ms": 483,
       "sites": 0,
       "detail": "HTTP 404"
     },
@@ -339,7 +339,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 933,
+      "ms": 672,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -348,10 +348,10 @@
       "url": "http://宝盒接口.top",
       "ok": false,
       "kind": "unknown",
-      "http": 0,
-      "ms": 8773,
+      "http": 200,
+      "ms": 1538,
       "sites": 0,
-      "detail": "连接失败 URLError"
+      "detail": "返回的不是 JSON（多为网页/空响应）"
     },
     {
       "name": "小盒子4K",
@@ -359,7 +359,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 38,
+      "ms": 138,
       "sites": 0,
       "detail": "JSON 解析失败 Invalid control character at: line 657 column 142 (char 18913)"
     },
@@ -379,7 +379,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 373,
+      "ms": 130,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -389,7 +389,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 1520,
+      "ms": 952,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -399,7 +399,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 403,
-      "ms": 52,
+      "ms": 108,
       "sites": 0,
       "detail": "HTTP 403"
     },
@@ -409,7 +409,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 403,
-      "ms": 630,
+      "ms": 538,
       "sites": 0,
       "detail": "HTTP 403"
     },
@@ -419,7 +419,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 50,
+      "ms": 67,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -429,7 +429,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 1104,
+      "ms": 812,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -439,7 +439,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 2031,
+      "ms": 1950,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -449,7 +449,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 232,
+      "ms": 8046,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -458,10 +458,10 @@
       "url": "http://枫斗.top/tv",
       "ok": false,
       "kind": "unknown",
-      "http": 0,
-      "ms": 8206,
+      "http": 200,
+      "ms": 1612,
       "sites": 0,
-      "detail": "连接失败 URLError"
+      "detail": "返回的不是 JSON（多为网页/空响应）"
     },
     {
       "name": "朱雀",
@@ -469,19 +469,9 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 4,
+      "ms": 3,
       "sites": 0,
       "detail": "连接失败 UnicodeEncodeError"
-    },
-    {
-      "name": "欧歌",
-      "url": "https://xn--54qz74d.u.xn--dkw.xn--6qq986b3xl/apib.php?id=2",
-      "ok": false,
-      "kind": "unknown",
-      "http": 0,
-      "ms": 530,
-      "sites": 0,
-      "detail": "连接失败 URLError"
     },
     {
       "name": "欧歌",
@@ -489,7 +479,17 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 460,
+      "ms": 462,
+      "sites": 0,
+      "detail": "连接失败 URLError"
+    },
+    {
+      "name": "欧歌",
+      "url": "https://xn--54qz74d.u.xn--dkw.xn--6qq986b3xl/apib.php?id=2",
+      "ok": false,
+      "kind": "unknown",
+      "http": 0,
+      "ms": 501,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -499,7 +499,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 445,
+      "ms": 497,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -509,7 +509,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 10,
+      "ms": 7,
       "sites": 0,
       "detail": "连接失败 UnicodeEncodeError"
     },
@@ -519,7 +519,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 488,
+      "ms": 472,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -529,7 +529,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 205,
+      "ms": 206,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -539,7 +539,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 683,
+      "ms": 496,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -549,7 +549,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 829,
+      "ms": 358,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -559,7 +559,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 504,
+      "ms": 151,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -569,7 +569,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 675,
+      "ms": 368,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -579,7 +579,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 403,
-      "ms": 762,
+      "ms": 715,
       "sites": 0,
       "detail": "HTTP 403"
     },
@@ -589,7 +589,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 404,
-      "ms": 300,
+      "ms": 378,
       "sites": 0,
       "detail": "HTTP 404"
     },
@@ -599,7 +599,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 8177,
+      "ms": 8286,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -609,7 +609,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 401,
-      "ms": 276,
+      "ms": 351,
       "sites": 0,
       "detail": "HTTP 401"
     },
@@ -619,7 +619,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 82,
+      "ms": 83,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -629,7 +629,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 423,
-      "ms": 1426,
+      "ms": 2234,
       "sites": 0,
       "detail": "HTTP 423"
     },
@@ -639,7 +639,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 95,
+      "ms": 135,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -649,7 +649,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 404,
-      "ms": 245,
+      "ms": 266,
       "sites": 0,
       "detail": "HTTP 404"
     },
@@ -669,7 +669,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 0,
-      "ms": 256,
+      "ms": 191,
       "sites": 0,
       "detail": "连接失败 URLError"
     },
@@ -679,7 +679,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 730,
+      "ms": 661,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -689,7 +689,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 488,
+      "ms": 363,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -699,7 +699,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 361,
+      "ms": 541,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -709,7 +709,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 1608,
+      "ms": 844,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -719,7 +719,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 200,
-      "ms": 16695,
+      "ms": 798,
       "sites": 0,
       "detail": "返回的不是 JSON（多为网页/空响应）"
     },
@@ -729,7 +729,7 @@
       "ok": false,
       "kind": "unknown",
       "http": 403,
-      "ms": 1479,
+      "ms": 3811,
       "sites": 0,
       "detail": "HTTP 403"
     }

@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-25",
+ "name": "校验后的共享仓 2026-12-26",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -260,6 +260,10 @@
   {
    "url": "https://www.yingm.cc/dm/dm.json",
    "name": "动漫城"
+  },
+  {
+   "url": "http://home.jundie.top:81/top98.json",
+   "name": "俊佬"
   },
   {
    "url": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
