@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-26",
+ "name": "校验后的共享仓 2026-12-27",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -38,12 +38,12 @@
    "name": "peter_tvbox_pro.json"
   },
   {
-   "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "name": "神秘大佬"
-  },
-  {
    "url": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
    "name": "tvbox.json"
+  },
+  {
+   "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "name": "神秘大佬"
   },
   {
    "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
@@ -66,6 +66,10 @@
    "name": "📺ouyang接口"
   },
   {
+   "url": "http://xhztv.top/xhz",
+   "name": "小盒子单仓 #11"
+  },
+  {
    "url": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
    "name": "box.json"
   },
@@ -86,12 +90,12 @@
    "name": "📺xs接口"
   },
   {
-   "url": "https://6800.kstore.vip/fish.json",
-   "name": "摸鱼儿"
-  },
-  {
    "url": "https://zhouyu86-bh1.pages.dev/zhenxin/huban/hb.json",
    "name": "📺虎斑接口"
+  },
+  {
+   "url": "https://6800.kstore.vip/fish.json",
+   "name": "摸鱼儿"
   },
   {
    "url": "https://zhouyu86-bh1.pages.dev/moyu.json",
