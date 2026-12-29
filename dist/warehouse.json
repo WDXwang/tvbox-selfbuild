@@ -1,5 +1,5 @@
 {
- "name": "校验后的共享仓 2026-12-27",
+ "name": "校验后的共享仓 2026-12-29",
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
@@ -68,6 +68,10 @@
   {
    "url": "http://xhztv.top/xhz",
    "name": "小盒子单仓 #11"
+  },
+  {
+   "url": "https://zhouyu86-bh1.pages.dev/xiaohezi/xhz.json",
+   "name": "📺小盒子接口"
   },
   {
    "url": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
@@ -164,10 +168,6 @@
   {
    "url": "https://zhouyu86-bh1.pages.dev/jiankang/tvbox1.json",
    "name": "📺健康家用接口"
-  },
-  {
-   "url": "https://zhouyu86-bh1.pages.dev/xiaohezi/xhz.json",
-   "name": "📺小盒子接口"
   },
   {
    "url": "https://zhouyu86-bh1.pages.dev/fty/api.json",

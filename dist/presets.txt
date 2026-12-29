@@ -1,5 +1,5 @@
 内置自用仓（离线）|assets://builtin/tvbox.json
-完整仓 tvbox_full.json（内置 1081 站）|assets://builtin/full-1.json
+完整仓 tvbox_full.json（内置 1107 站）|assets://builtin/full-1.json
 完整仓 zijian-full.json（内置 382 站）|assets://builtin/full-2.json
 云端每日校验仓|https://ghfast.top/https://raw.githubusercontent.com/WDXwang/tvbox-selfbuild/main/dist/tvbox.json
 接口 v（153 站）|https://qist.wyfc.qzz.io/jsm.json
@@ -14,7 +14,7 @@
 接口 18（64 站）|https://ghfast.top/https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e366896ea6a64e32f/xzqzy/18.json
 接口 小马（62 站）|https://szyyds.cn/tv/x.json
 接口 饭太硬（49 站）|https://qist.wyfc.qzz.io/fty.json
-接口 L佬（45 站）|https://android.lushunming.qzz.io/json/index.json
+接口 L佬（46 站）|https://android.lushunming.qzz.io/json/index.json
 接口 肥猫（43 站）|http://肥猫.net/
 接口 肥猫（43 站）|http://肥猫.net/tv
 接口 肥猫（43 站）|http://hello.肥猫.net
