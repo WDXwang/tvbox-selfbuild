@@ -1,32 +1,32 @@
-# 自用接口体检（2026-12-29 02:12:48）
+# 自用接口体检（2026-12-30 00:09:22）
 
 共 73 条，可用 **23** 条。
 
 | 名称 | 类型 | 站点/仓库 | 耗时 | 地址 |
 | --- | --- | --- | --- | --- |
-| v | single | 153 | 161ms | https://qist.wyfc.qzz.io/jsm.json |
-| 电视 | single | 153 | 25ms | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json |
-| 潇洒 | single | 111 | 86ms | https://qist.wyfc.qzz.io/xiaosa/api.json |
-| 凯速地址 | single | 100 | 614ms | https://6800.kstore.vip/fish.json |
-| 牛二 | single | 99 | 802ms | https://9280.kstore.space/newwex.json |
-| 王二小 | single | 99 | 579ms | https://9280.kstore.vip/newwex.json |
-| 王二小放牛娃 | single | 99 | 807ms | https://9280.kstore.vip/wex.json |
-| my interface | single | 65 | 2766ms | http://124.223.214.31:8/api.json |
-| 软件 | single | 65 | 735ms | http://47.96.82.41:5188/api.json |
-| 18 | single | 64 | 108ms | https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e3 |
-| 小马 | single | 62 | 849ms | https://szyyds.cn/tv/x.json |
-| 饭太硬 | single | 49 | 90ms | https://qist.wyfc.qzz.io/fty.json |
-| L佬 | single | 46 | 2316ms | https://android.lushunming.qzz.io/json/index.json |
-| 肥猫 | single | 43 | 561ms | http://肥猫.net/ |
-| 肥猫 | single | 43 | 451ms | http://肥猫.net/tv |
-| 肥猫 | single | 43 | 1530ms | http://hello.肥猫.net |
-| 1 | single | 37 | 1746ms | https://700sjro44343.vicp.fun/vip/vip/tv.json |
-| 荐片 | single | 36 | 61ms | https://tv.203511.xyz/0821.json |
-| 二月红接口 | single | 34 | 2329ms | https://700sjro44343.vicp.fun/eggp/0211/tv.json |
-| 茄子 | single | 33 | 1474ms | https://700sjro44343.vicp.fun/eggp/qzku/tv.json |
-| 动漫 | single | 27 | 738ms | https://www.yingm.cc/dm/dm.json |
-| 俊哥接口 | single | 24 | 1301ms | http://home.jundie.top:81/top98.json |
-| 苍蓝 | single | 16 | 639ms | https://13537.kstore.vip/tvbox/test.json |
+| v | single | 153 | 61ms | https://qist.wyfc.qzz.io/jsm.json |
+| 电视 | single | 153 | 84ms | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json |
+| 潇洒 | single | 111 | 93ms | https://qist.wyfc.qzz.io/xiaosa/api.json |
+| 凯速地址 | single | 100 | 582ms | https://6800.kstore.vip/fish.json |
+| 牛二 | single | 99 | 648ms | https://9280.kstore.space/newwex.json |
+| 王二小 | single | 99 | 600ms | https://9280.kstore.vip/newwex.json |
+| 王二小放牛娃 | single | 99 | 583ms | https://9280.kstore.vip/wex.json |
+| my interface | single | 65 | 756ms | http://124.223.214.31:8/api.json |
+| 软件 | single | 65 | 716ms | http://47.96.82.41:5188/api.json |
+| 18 | single | 64 | 76ms | https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e3 |
+| 小马 | single | 62 | 1042ms | https://szyyds.cn/tv/x.json |
+| 饭太硬 | single | 49 | 135ms | https://qist.wyfc.qzz.io/fty.json |
+| L佬 | single | 46 | 1918ms | https://android.lushunming.qzz.io/json/index.json |
+| 肥猫 | single | 43 | 688ms | http://肥猫.net/ |
+| 肥猫 | single | 43 | 761ms | http://肥猫.net/tv |
+| 肥猫 | single | 43 | 1395ms | http://hello.肥猫.net |
+| 1 | single | 37 | 2295ms | https://700sjro44343.vicp.fun/vip/vip/tv.json |
+| 荐片 | single | 36 | 110ms | https://tv.203511.xyz/0821.json |
+| 二月红接口 | single | 34 | 2125ms | https://700sjro44343.vicp.fun/eggp/0211/tv.json |
+| 茄子 | single | 33 | 1862ms | https://700sjro44343.vicp.fun/eggp/qzku/tv.json |
+| 动漫 | single | 27 | 1060ms | https://www.yingm.cc/dm/dm.json |
+| 俊哥接口 | single | 24 | 1033ms | http://home.jundie.top:81/top98.json |
+| 苍蓝 | single | 16 | 506ms | https://13537.kstore.vip/tvbox/test.json |
 
 ## 打不开的接口
 
@@ -56,8 +56,8 @@
 | 日后 | 连接失败 URLError | http://rihou.cc:555/nzk/nzk0722.json |
 | 最新大佬们的接口，主接口： | 返回的不是 JSON（多为网页/空响应） | http://枫斗.top/tv |
 | 朱雀 | 连接失败 UnicodeEncodeError | https://gitee.com/yiwu369/6758/raw/master/朱雀/api.json |
-| 欧歌 | 连接失败 URLError | https://xn--z7x900a.e.nxog.top/apib.php?id=4 |
 | 欧歌 | 连接失败 URLError | https://xn--i8sz35d1yr.u.nxog.top/apib.php?id=3 |
+| 欧歌 | 连接失败 URLError | https://xn--z7x900a.e.nxog.top/apib.php?id=4 |
 | 欧歌 | 连接失败 URLError | https://xn--54qz74d.u.xn--dkw.xn--6qq986b3xl/apib.php?id=2 |
 | 欧歌免费 | 连接失败 UnicodeEncodeError | https://tv.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=tv |
 | 欧歌接口 | 连接失败 URLError | https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id=3 |

@@ -4,7 +4,7 @@
  "sites": [
   {
    "key": "索尼-闪电",
-   "name": "[备] [302ms|我的] 索尼-闪电",
+   "name": "[备] [241ms|我的] 索尼-闪电",
    "type": 4,
    "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
    "searchable": 1,
@@ -13,116 +13,6 @@
    "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
    "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
    "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "影视单播放",
-   "name": "[备] [534ms|直播] 影视播放",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/zh/2243.php",
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "油管清单播放",
-   "name": "[备] 油管清单播放",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/zh/yt/2243.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin_name": "采集"
-  },
-  {
-   "key": "裤佬JS聚合",
-   "name": "[备] [534ms|直播] 采集┃聚合",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
-   "searchable": 1,
-   "changeable": 1,
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "服务器油管",
-   "name": "[备] 服务器油管",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/yt/yt0021.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "searchable": 1,
-   "changeable": 1,
-   "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin_name": "采集"
-  },
-  {
-   "key": "油管播放列表1",
-   "name": "[备] 油管播放列表1",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/ytlb.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "searchable": 1,
-   "changeable": 1,
-   "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin_name": "采集"
-  },
-  {
-   "key": "油管播放列表2",
-   "name": "[备] 油管播放列表2",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/ytlb1.php",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin_name": "采集"
-  },
-  {
-   "key": "js集合",
-   "name": "[备] js集合",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/js.php",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin_name": "采集"
-  },
-  {
-   "key": "采集集合",
-   "name": "[备] 采集集合",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "ext": "0",
-   "changeable": 1,
-   "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin_name": "采集"
   },
   {
    "key": "pansou",
@@ -134,74 +24,38 @@
    "_origin_name": "📺虎斑接口"
   },
   {
-   "key": "爱瓜TV",
-   "name": "[备] 爱瓜TV",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/aigua1.php",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin_name": "采集"
-  },
-  {
-   "key": "影视播放",
-   "name": "[备] [534ms|直播] 老张影视",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/zh/2242.php",
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "php集合",
-   "name": "[备] php集合",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/php.php",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "_base": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin": "http://zhangqun1818.serv00.net/zq/api.json",
-   "_origin_name": "采集"
-  },
-  {
-   "key": "drpy_js_曲奇动漫",
-   "name": "[备] 动漫 | 曲奇动漫[js]",
+   "key": "drpy_js_路漫漫",
+   "name": "[备] 动漫 | 路漫漫[js]",
    "type": 3,
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/曲奇动漫.js",
+   "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/路漫漫.js",
    "_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
    "_origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
    "_origin_name": "高天流云 JS"
   },
   {
-   "key": "网易影像",
-   "name": "[备] 网易影像",
+   "key": "dr_低端",
+   "name": "[备] 🔥┃低端┃Js",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/li5bo5/TVBox/main/lib/drpy2.min.js",
-   "ext": "https://raw.githubusercontent.com/li5bo5/TVBox/main/ext/网易影像.js",
-   "_base": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
-   "_origin": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
-   "_origin_name": "0426.json"
-  },
-  {
-   "key": "奇优",
-   "name": "[备]  🍩┃奇优┃影视",
-   "type": 3,
-   "playerType": "2",
    "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
-   "ext": "https://raw.liucn.cc/box/libs/js/奇优.js",
+   "searchable": 1,
+   "playerType": 2,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://raw.liucn.cc/box/libs/js/ddys.js",
    "_base": "https://raw.liucn.cc/box/m.json",
    "_origin": "https://raw.liucn.cc/box/m.json",
    "_origin_name": "老刘备 #9"
+  },
+  {
+   "key": "搜狗视频",
+   "name": "[备] 搜狗视频",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/li5bo5/TVBox/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/li5bo5/TVBox/main/ext/搜狗视频.js",
+   "_base": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
+   "_origin": "https://raw.githubusercontent.com/li5bo5/TVBox/main/0426.json",
+   "_origin_name": "0426.json"
   },
   {
    "key": "drpy_js_JRKAN直播",
@@ -219,16 +73,6 @@
    "_origin_name": "高天流云 JS"
   },
   {
-   "key": "drpy_js_Alist",
-   "name": "[备] 网盘 | Alist[js]",
-   "type": 3,
-   "api": "https://raw.liucn.cc/box/libs/js/alist.min.js",
-   "ext": "https://raw.liucn.cc/box/libs/js/alist.json",
-   "_base": "https://raw.liucn.cc/box/m.json",
-   "_origin": "https://raw.liucn.cc/box/m.json",
-   "_origin_name": "老刘备 #9"
-  },
-  {
    "key": "直播转点播",
    "name": "[备] 📺︎┃电视┃点播",
    "playerType": 1,
@@ -243,108 +87,51 @@
    "_origin_name": "老刘备 #9"
   },
   {
-   "key": "drpy_js_网易公版影像",
-   "name": "[备] 聚合 | 网易公版影像 ",
+   "key": "drpy_js_Alist",
+   "name": "[备] 网盘 | Alist[js]",
    "type": 3,
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/js/网易公版影像.js",
-   "_base": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-   "_origin_name": "心魔在线 #15"
+   "api": "https://raw.liucn.cc/box/libs/js/alist.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/alist.json",
+   "_base": "https://raw.liucn.cc/box/m.json",
+   "_origin": "https://raw.liucn.cc/box/m.json",
+   "_origin_name": "老刘备 #9"
   },
   {
-   "key": "drjs_tzfile_PG",
-   "name": "[备] 雷蒙影视 | 📀团长资源(DRPY)",
+   "key": "DRJS_虎牙",
+   "name": "[备] 虎牙直播(JS)",
+   "type": 3,
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/虎牙直播.js",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
+   "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
+   "_origin_name": "tvbox.json"
+  },
+  {
+   "key": "drjs_qimiao_PG",
+   "name": "[备] 雷蒙影视 | 📀奇妙搜(DRPY)",
    "type": 3,
    "api": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/libs/drpy2.min.js",
    "playerType": 1,
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/tzfile.js",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/qimiao.js",
    "_base": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
    "_origin": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
    "_origin_name": "雷蒙"
   },
   {
-   "key": "奇优影视",
-   "name": "[备] [237ms|5] 奇优影视",
+   "key": "drpy_js_低端",
+   "name": "[备] ❤  低端 ",
    "type": 3,
-   "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
-   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/qiyouys.js",
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "py_qiyoudy",
-   "name": "[备] 奇优影视[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/qiyoudy.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_shanzha",
-   "name": "[备] 山楂影视[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shanzha.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "drpy_js_优酷",
-   "name": "[备] 优酷[js]",
-   "type": 3,
-   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/优酷.js",
-   "_base": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-   "_origin": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-   "_origin_name": "🚀7-香雅情 #27"
-  },
-  {
-   "key": "py_wbbb",
-   "name": "[备] 歪比巴卜[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/wbbb.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_Egg",
-   "name": "[备] 蛋蛋[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/ddmf.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "drpy_js_金牌",
-   "name": "[备] [534ms|直播] 金牌影视[js]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-   "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/%E9%87%91%E7%89%8C%E5%BD%B1%E8%A7%86.js",
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "drpy_js_360影视",
-   "name": "[备] 💥360",
-   "type": 3,
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/360影视.js",
-   "_base": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
-   "_origin": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
-   "_origin_name": "健康家用 #19"
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/js/ddys.js",
+   "_base": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+   "_origin_name": "心魔在线 #15"
   },
   {
    "key": "lf_js_p2p",
@@ -361,11 +148,123 @@
    "_origin_name": "高天流云 JS"
   },
   {
-   "key": "py_4KAV",
-   "name": "[备] 4KAV[py]",
+   "key": "py_YYMP3",
+   "name": "[备] YYMP3[py]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/4KAV.py",
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yymp3.py",
    "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "奇优影视",
+   "name": "[备] [290ms|5] 奇优影视",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
+   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/qiyouys.js",
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "py_bubuzhuiju",
+   "name": "[备] 布布追剧[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/bubuzhuiju.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_fqdm",
+   "name": "[备] 番茄动漫[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/fqdm.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "drpy_js_Alist_2",
+   "name": "[备] 网盘 | Alist[js]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/alist.min.js",
+   "changeable": 0,
+   "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/alist.json",
+   "_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "_origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "_origin_name": "高天流云 JS"
+  },
+  {
+   "key": "js_KTV歌厅",
+   "name": "[备] KTV歌厅",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/cluntop/tvbox/main/js/drpy2.js",
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_duoduo",
+   "name": "[备] 多多影视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/duoduo.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_shanzha",
+   "name": "[备] 山楂影视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shanzha.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "apple",
+   "name": "[备] apple[js]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/js/apple.js",
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_qiyoudy",
+   "name": "[备] 奇优影视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/qiyoudy.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "drpy_js_奇珍异兽",
+   "name": "[备] 奇珍异兽[js]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/奇珍异兽.js",
+   "_base": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+   "_origin": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+   "_origin_name": "🚀7-香雅情 #27"
+  },
+  {
+   "key": "py_dsystv",
+   "name": "[备] 袋鼠影视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/dsystv.py",
+   "ext": {
+    "host": "https://dsystv.com"
+   },
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin_name": "box.json"
@@ -386,10 +285,30 @@
    "_origin_name": "高天流云 0827"
   },
   {
+   "key": "py_maple",
+   "name": "[备] 枫叶[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/maple.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
    "key": "py_aigua",
    "name": "[备] 爱瓜TV[py]",
    "type": 3,
    "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/aigua.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_pufferfish",
+   "name": "[备] 河豚[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/pufferfish.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
@@ -401,6 +320,202 @@
    "type": 3,
    "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/lib/live2vod.js",
    "ext": "https://raw.githubusercontent.com/cluntop/tvbox/main/lib/feimaolive.json",
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_8kvod",
+   "name": "[备] 酷客[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/8kvod.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "drpy_js_金牌",
+   "name": "[备] [497ms|直播] 金牌影视[js]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/%E9%87%91%E7%89%8C%E5%BD%B1%E8%A7%86.js",
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "📺┃︎剧王┃短剧",
+   "name": "[备] 📺┃剧王┃短剧",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/JWDJ.py",
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/feimao.json",
+   "_origin": "https://raw.githubusercontent.com/Inliang/tvbox/main/feimao.json",
+   "_origin_name": "feimao.json"
+  },
+  {
+   "key": "drpy_js_JRKAN直播_2",
+   "name": "[备] 体育 | JRKAN直播 ",
+   "type": 3,
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/lib/drpy.min.js",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/js/JRKAN直播.js",
+   "_base": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+   "_origin_name": "心魔在线 #15"
+  },
+  {
+   "key": "py_douban",
+   "name": "[备] 豆瓣",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/douban.py",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0,
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
+   "_origin_name": "aa.json"
+  },
+  {
+   "key": "py_ppnix",
+   "name": "[备] PPnix[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/ppnix.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_huavod",
+   "name": "[备] 华视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/huavod.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_guowaiju",
+   "name": "[备] 国外剧情[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/guowaiju.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_mifun",
+   "name": "[备] MiFun｜动漫",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/mifun.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_aigua_2",
+   "name": "[备] 爱瓜TV(T3)",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/ewctt/tvbox/main/py/py_aigua.py",
+   "searchable": 1,
+   "filterable": 0,
+   "changeable": 0,
+   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_guazi",
+   "name": "[备] 瓜子[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/guazi.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_hongguo",
+   "name": "[备] 红果[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/hongguo.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_4KAV",
+   "name": "[备] 4KAV[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/4KAV.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_yangshipin",
+   "name": "[备] 直播[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yangshipin.py",
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_Asyouwish",
+   "name": "[备] 如意[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/ruyishipin.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_shortfilm",
+   "name": "[备] 短剧[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shortfilm.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_yangguang",
+   "name": "[备] 阳光影视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yangguang.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_yinhuaone",
+   "name": "[备] 樱花｜动漫",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yinhuaone.py",
+   "ext": {},
+   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "py_oule",
+   "name": "[备] 欧乐影院[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/oule.py",
+   "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin_name": "box.json"
@@ -419,13 +534,57 @@
    "_origin_name": "feimao.json"
   },
   {
-   "key": "py_kkys",
-   "name": "[备] 可可追剧[py]",
+   "key": "lf_js_search",
+   "name": "[备] 搜索 | 路飞[js]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/kkys.py",
+   "searchable": 0,
+   "changeable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_search3_min.js",
+   "_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "_origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "_origin_name": "高天流云 JS"
+  },
+  {
+   "key": "py_libvio",
+   "name": "[备] LIBVIO[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/libvio.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "虎牙js",
+   "name": "[备] 🐯虎牙┃直播",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/虎牙.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "timeout": 10,
+   "playerType": "2",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "_base": "https://13413.kstore.space/tv/changqing.json",
+   "_origin": "https://13413.kstore.space/tv/changqing.json",
+   "_origin_name": "科技长青"
+  },
+  {
+   "key": "MiFunP",
+   "name": "[备] MiFunP｜动漫",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/ewctt/tvbox/main/py/MiFunP.py",
+   "quickSearch": 1,
+   "filterable": 1,
+   "playerType": 2,
+   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
    "_origin_name": "box.json"
   },
   {
@@ -439,50 +598,62 @@
    "_origin_name": "box.json"
   },
   {
-   "key": "py_yangshipin",
-   "name": "[备] 直播[py]",
+   "key": "OleLive",
+   "name": "[备] 欧乐影院 • 外",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yangshipin.py",
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
+   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/OleLive.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin_name": "神秘大佬"
   },
   {
-   "key": "drpy_js_Alist_2",
-   "name": "[备] 网盘 | Alist[js]",
+   "key": "斗鱼js",
+   "name": "[备] 🐟斗鱼┃直播",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/alist.min.js",
+   "api": "https://qist.wyfc.qzz.io/FTY/drpy2.min.js",
+   "ext": "https://qist.wyfc.qzz.io/FTY/斗鱼直播.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "timeout": 10,
+   "playerType": "2",
+   "searchable": 1,
+   "quickSearch": 0,
    "changeable": 0,
-   "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/alist.json",
-   "_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "_origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "_origin_name": "高天流云 JS"
+   "_base": "https://qist.wyfc.qzz.io/fty.json",
+   "_origin": "https://qist.wyfc.qzz.io/fty.json",
+   "_origin_name": "饭太硬"
   },
   {
-   "key": "py_YYMP3",
-   "name": "[备] YYMP3[py]",
+   "key": "py_juzong",
+   "name": "[备] 剧踪[py]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yymp3.py",
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/juzong.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin_name": "box.json"
   },
   {
-   "key": "py_8kvod",
-   "name": "[备] 酷客[py]",
+   "key": "py_kkys",
+   "name": "[备] 可可追剧[py]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/8kvod.py",
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/kkys.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin_name": "box.json"
   },
   {
-   "key": "py_hongguo",
-   "name": "[备] 红果[py]",
+   "key": "py_jieyingshi",
+   "name": "[备] 界影视[py]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/hongguo.py",
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/jieyingshi.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
@@ -506,166 +677,89 @@
    "_origin_name": "高天流云 0821"
   },
   {
-   "key": "py_fqdm",
-   "name": "[备] 番茄动漫[py]",
+   "key": "py_Egg",
+   "name": "[备] 蛋蛋[py]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/fqdm.py",
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/ddmf.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin_name": "box.json"
   },
   {
-   "key": "py_yinhuaone",
-   "name": "[备] 樱花｜动漫",
+   "key": "py_saohuo",
+   "name": "[备] 骚火影视[py]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yinhuaone.py",
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/saohuo.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin_name": "box.json"
   },
   {
-   "key": "MiFunP",
-   "name": "[备] MiFunP｜动漫",
+   "key": "italkbbtv",
+   "name": "[备] ITalkBB • 外",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/ewctt/tvbox/main/py/MiFunP.py",
+   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/ITalkBBTV.py",
+   "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2,
-   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin_name": "box.json"
+   "filterable": 0,
+   "changeable": 1,
+   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin_name": "神秘大佬"
   },
   {
-   "key": "py_mifun",
-   "name": "[备] MiFun｜动漫",
+   "key": "py_金牌影院",
+   "name": "[备] 金牌影院[py]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/mifun.py",
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/goldmedal.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin_name": "box.json"
   },
   {
-   "key": "📺┃︎剧王┃短剧",
-   "name": "[备] 📺┃剧王┃短剧",
+   "key": "Easy-EmbyJS",
+   "name": "[备] [4186ms|2] 简易 | 免扫",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/Inliang/tvbox/main/lib/JWDJ.py",
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js",
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "_base": "https://raw.githubusercontent.com/Inliang/tvbox/main/feimao.json",
-   "_origin": "https://raw.githubusercontent.com/Inliang/tvbox/main/feimao.json",
-   "_origin_name": "feimao.json"
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
   },
   {
-   "key": "py_guazi",
-   "name": "[备] 瓜子[py]",
+   "key": "py_wbbb",
+   "name": "[备] 歪比巴卜[py]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/guazi.py",
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/wbbb.py",
    "ext": {},
    "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "_origin_name": "box.json"
   },
   {
-   "key": "py_jieyingshi",
-   "name": "[备] 界影视(T3)",
+   "key": "斗鱼js_2",
+   "name": "[备] 🐟斗鱼┃直播",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/ewctt/tvbox/main/py/py_jieyingshi.py",
+   "api": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+   "ext": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/斗鱼直播.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "timeout": 10,
+   "playerType": "2",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0,
    "changeable": 0,
-   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_jieyingshi_2",
-   "name": "[备] 界影视[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/jieyingshi.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_oule",
-   "name": "[备] 欧乐影院[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/oule.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_pufferfish",
-   "name": "[备] 河豚[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/pufferfish.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_ppnix",
-   "name": "[备] PPnix[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/ppnix.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_juzong",
-   "name": "[备] 剧踪[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/juzong.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_Asyouwish",
-   "name": "[备] 如意[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/ruyishipin.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "js_KTV歌厅",
-   "name": "[备] KTV歌厅",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/lib/drpy2.min.js",
-   "ext": "https://raw.githubusercontent.com/cluntop/tvbox/main/js/drpy2.js",
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "hipy_js_KTV歌厅[听]1",
-   "name": "[备] KTV歌厅",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/ewctt/tvbox/main/lib/drpy2.min.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "order_num": 0,
-   "ext": "https://raw.githubusercontent.com/ewctt/tvbox/main/js/drpy2.js",
-   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin_name": "box.json"
+   "_base": "https://13413.kstore.space/tv/changqing.json",
+   "_origin": "https://13413.kstore.space/tv/changqing.json",
+   "_origin_name": "科技长青"
   },
   {
    "key": "py_jianpian",
@@ -681,130 +775,18 @@
    "_origin_name": "box.json"
   },
   {
-   "key": "py_saohuo",
-   "name": "[备] 骚火影视[py]",
+   "key": "hipy_js_KTV歌厅[听]1",
+   "name": "[备] KTV歌厅",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/saohuo.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_huavod",
-   "name": "[备] 华视[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/huavod.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_aigua_2",
-   "name": "[备] 爱瓜TV(T3)",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/ewctt/tvbox/main/py/py_aigua.py",
-   "searchable": 1,
-   "filterable": 0,
-   "changeable": 0,
-   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "dr_兔小贝",
-   "name": "[备] 📚儿童┃启蒙",
-   "type": 3,
-   "api": "https://qist.wyfc.qzz.io/FTY/drpy2.min.js",
-   "ext": "https://qist.wyfc.qzz.io/FTY/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.597
-   },
-   "searchable": 0,
-   "quickSearch": 0,
-   "changeable": 0,
-   "_base": "https://qist.wyfc.qzz.io/fty.json",
-   "_origin": "https://qist.wyfc.qzz.io/fty.json",
-   "_origin_name": "饭太硬"
-  },
-  {
-   "key": "py_libvio",
-   "name": "[备] LIBVIO[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/libvio.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "jsdb",
-   "name": "[备] 金陵 • 影视",
-   "type": 3,
-   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/jsdb.py",
+   "api": "https://raw.githubusercontent.com/ewctt/tvbox/main/lib/drpy2.min.js",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "changeable": 1,
-   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin_name": "神秘大佬"
-  },
-  {
-   "key": "py_duoduo",
-   "name": "[备] 多多影视[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/duoduo.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+   "order_num": 0,
+   "ext": "https://raw.githubusercontent.com/ewctt/tvbox/main/js/drpy2.js",
+   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
    "_origin_name": "box.json"
-  },
-  {
-   "key": "py_dsystv",
-   "name": "[备] 袋鼠影视[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/dsystv.py",
-   "ext": {
-    "host": "https://dsystv.com"
-   },
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_guowaiju",
-   "name": "[备] 国外剧情[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/guowaiju.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "apple",
-   "name": "[备] apple[js]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/js/apple.js",
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "lf_js_search",
-   "name": "[备] 搜索 | 路飞[js]",
-   "type": 3,
-   "searchable": 0,
-   "changeable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_search3_min.js",
-   "_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "_origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "_origin_name": "高天流云 JS"
   },
   {
    "key": "油管py",
@@ -827,17 +809,56 @@
    "_origin_name": "aa.json"
   },
   {
-   "key": "Easy-EmbyJS",
-   "name": "[备] [3904ms|2] 简易 | 免扫",
+   "key": "py_jieyingshi_2",
+   "name": "[备] 界影视(T3)",
    "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js",
+   "api": "https://raw.githubusercontent.com/ewctt/tvbox/main/py/py_jieyingshi.py",
    "searchable": 1,
-   "changeable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "changeable": 0,
+   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
+   "_origin_name": "box.json"
+  },
+  {
+   "key": "tuxiaobei_js",
+   "name": "[备] 🎬兔小贝儿童",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/libs/js/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/libs/js/兔小贝.js",
+   "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
+   "_base": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
+   "_origin": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
+   "_origin_name": "b.json"
+  },
+  {
+   "key": "Ncat",
+   "name": "[备] 网飞猫",
+   "type": 3,
+   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/Ncat.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1,
+   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin_name": "神秘大佬"
+  },
+  {
+   "key": "ikanpp",
+   "name": "[备] iKanPP • 外",
+   "type": 3,
+   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/ikanpp.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1,
+   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin_name": "神秘大佬"
   },
   {
    "key": "hipy_js_36直播[密]",
@@ -854,23 +875,29 @@
    "_origin_name": "wyykFL.json"
   },
   {
-   "key": "七猫",
-   "name": "[备] [534ms|直播] 七猫｜短剧",
+   "key": "ddys",
+   "name": "[备] 🎞 低端影视",
    "type": 3,
-   "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
+   "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1798549882337",
    "searchable": 1,
-   "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
+   "filterable": 0,
+   "categories": [
+    "电影",
+    "剧集",
+    "动漫",
+    "综艺",
+    "纪录片"
+   ],
+   "_base": "https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json",
+   "_origin": "https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json",
+   "_origin_name": "tvbox.json"
   },
   {
-   "key": "italkbbtv",
-   "name": "[备] ITalkBB • 外",
+   "key": "Didahd",
+   "name": "[备] 嘀嗒影视",
    "type": 3,
-   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/ITalkBBTV.py",
+   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/Didahd.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
@@ -899,66 +926,178 @@
    "_origin_name": "雷蒙"
   },
   {
-   "key": "虎牙js",
-   "name": "[备] 🐯虎牙┃直播",
+   "key": "果果短剧",
+   "name": "[备] [4186ms|2] 果果丨短剧合集",
    "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/虎牙.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.755
-   },
-   "timeout": 10,
-   "playerType": "2",
-   "searchable": 1,
-   "quickSearch": 0,
-   "changeable": 0,
-   "_base": "https://13413.kstore.space/tv/changqing.json",
-   "_origin": "https://13413.kstore.space/tv/changqing.json",
-   "_origin_name": "科技长青"
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/hgtv.py",
+   "genre": "shortdrama",
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
   },
   {
-   "key": "py_金牌影院",
-   "name": "[备] 金牌影院[py]",
+   "key": "lfjs_豆瓣推荐",
+   "name": "[备] 雷蒙影视 | 📡豆瓣推荐(LFJS)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/goldmedal.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/lf_search3_min.js",
+   "_base": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
+   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
+   "_origin_name": "雷蒙"
   },
   {
-   "key": "drpy_js_JRKAN直播_2",
-   "name": "[备] 体育 | JRKAN直播 ",
+   "key": "lfjs_电视直播",
+   "name": "[备] 雷蒙影视 | 📺电视直播",
    "type": 3,
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/lib/drpy.min.js",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/js/JRKAN直播.js",
-   "_base": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-   "_origin_name": "心魔在线 #15"
+   "searchable": 0,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/js/lf_live10_min-output.js",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/json/lf_live.json",
+   "_base": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
+   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
+   "_origin_name": "雷蒙"
   },
   {
-   "key": "py_shortfilm",
-   "name": "[备] 短剧[py]",
+   "key": "jsdb",
+   "name": "[备] 金陵 • 影视",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shortfilm.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "tuxiaobei_js",
-   "name": "[备] 🎬兔小贝儿童",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/libs/js/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/libs/js/兔小贝.js",
+   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/jsdb.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "_base": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
-   "_origin": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
-   "_origin_name": "b.json"
+   "changeable": 1,
+   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+   "_origin_name": "神秘大佬"
+  },
+  {
+   "key": "hipy_js_百忙无果[官]",
+   "name": "[备] [290ms|5] 百忙无果[官](drpy_t3)",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.github.com/tly824/hipy-server/master/app/t4/files/drpy_libs/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "order_num": 0,
+   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/hipy-server/master/app/t4/files//drpy_js/百忙无果[官].js",
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "界影PY",
+   "name": "[备] [497ms|直播] 👖裤佬丨界影丨PY",
+   "api": "https://mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py",
+   "filterable": 1,
+   "quickSearch": 1,
+   "searchable": 1,
+   "type": 3,
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "耐看",
+   "name": "[备] [497ms|直播] 👀耐看┃",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py",
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "lfjs_磁力搜索",
+   "name": "[备] 雷蒙影视 | 🧲磁力搜索(LFJS)",
+   "type": 3,
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/lf_p2p2_min.js",
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "18+",
+   "_base": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
+   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
+   "_origin_name": "雷蒙"
+  },
+  {
+   "key": "七星短剧",
+   "name": "[备] 🌟丨七星丨短剧",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_base": "https://zhouyu86-bh1.pages.dev/dl/api.json",
+   "_origin": "https://zhouyu86-bh1.pages.dev/dl/api.json",
+   "_origin_name": "📺dl接口"
+  },
+  {
+   "key": "📺┃︎剧王┃短剧_2",
+   "name": "[备] [847ms|https://www.ls660.com/TV/feimao.json] 📺┃剧王┃短剧",
+   "type": 3,
+   "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py",
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "裤佬永乐JS",
+   "name": "[备] [497ms|直播] 👖裤佬丨永乐丨JS",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/0338609bd59d7b27226f5a269ec97936.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "changeable": 1,
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "裤佬央视PY",
+   "name": "[备] [497ms|直播] 👖裤佬丨央视丨PY",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py",
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "playerType": 2,
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "裤佬EmbyJS",
+   "name": "[备] [497ms|直播] 👖裤佬丨Emby丨JS",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "七猫",
+   "name": "[备] [497ms|直播] 七猫｜短剧",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
   },
   {
    "key": "fwd_huangju",
@@ -981,312 +1120,16 @@
    "_origin_name": "wyykFL.json"
   },
   {
-   "key": "ikanpp",
-   "name": "[备] iKanPP • 外",
-   "type": 3,
-   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/ikanpp.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "changeable": 1,
-   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin_name": "神秘大佬"
-  },
-  {
-   "key": "果果短剧",
-   "name": "[备] [3904ms|2] 果果丨短剧合集",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/hgtv.py",
-   "genre": "shortdrama",
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "斗鱼js",
-   "name": "[备] 🐟斗鱼┃直播",
-   "type": 3,
-   "api": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "ext": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/斗鱼直播.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.755
-   },
-   "timeout": 10,
-   "playerType": "2",
-   "searchable": 1,
-   "quickSearch": 0,
-   "changeable": 0,
-   "_base": "https://13413.kstore.space/tv/changqing.json",
-   "_origin": "https://13413.kstore.space/tv/changqing.json",
-   "_origin_name": "科技长青"
-  },
-  {
-   "key": "py_maple",
-   "name": "[备] 枫叶[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/maple.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "lfjs_电视直播",
-   "name": "[备] 雷蒙影视 | 📺电视直播",
-   "type": 3,
-   "searchable": 0,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/js/lf_live10_min-output.js",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/json/lf_live.json",
-   "_base": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
-   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
-   "_origin_name": "雷蒙"
-  },
-  {
-   "key": "Ncat",
-   "name": "[备] 网飞猫",
-   "type": 3,
-   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/Ncat.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "changeable": 1,
-   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin_name": "神秘大佬"
-  },
-  {
-   "key": "OleLive",
-   "name": "[备] 欧乐影院 • 外",
-   "type": 3,
-   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/OleLive.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin_name": "神秘大佬"
-  },
-  {
-   "key": "lfjs_豆瓣推荐",
-   "name": "[备] 雷蒙影视 | 📡豆瓣推荐(LFJS)",
-   "type": 3,
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/lf_search3_min.js",
-   "_base": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
-   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
-   "_origin_name": "雷蒙"
-  },
-  {
-   "key": "hipy_js_百忙无果[官]",
-   "name": "[备] [237ms|5] 百忙无果[官](drpy_t3)",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.github.com/tly824/hipy-server/master/app/t4/files/drpy_libs/drpy2.min.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "order_num": 0,
-   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/hipy-server/master/app/t4/files//drpy_js/百忙无果[官].js",
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "Didahd",
-   "name": "[备] 嘀嗒影视",
-   "type": 3,
-   "api": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/Didahd.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "changeable": 1,
-   "_base": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-   "_origin_name": "神秘大佬"
-  },
-  {
-   "key": "lfjs_磁力搜索",
-   "name": "[备] 雷蒙影视 | 🧲磁力搜索(LFJS)",
-   "type": 3,
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/lf_p2p2_min.js",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "18+",
-   "_base": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
-   "_origin": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
-   "_origin_name": "雷蒙"
-  },
-  {
-   "key": "📺┃︎剧王┃短剧_2",
-   "name": "[备] [755ms|https://www.ls660.com/TV/feimao.json] 📺┃剧王┃短剧",
-   "type": 3,
-   "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "裤佬EmbyJS",
-   "name": "[备] [534ms|直播] 👖裤佬丨Emby丨JS",
-   "type": 3,
-   "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "ddys",
-   "name": "[备] 🎞 低端影视",
-   "type": 3,
-   "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1798465549826",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "categories": [
-    "电影",
-    "剧集",
-    "动漫",
-    "综艺",
-    "纪录片"
-   ],
-   "_base": "https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json",
-   "_origin": "https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json",
-   "_origin_name": "tvbox.json"
-  },
-  {
-   "key": "界影PY",
-   "name": "[备] [534ms|直播] 👖裤佬丨界影丨PY",
-   "api": "https://mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py",
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 3,
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "七星短剧",
-   "name": "[备] 🌟丨七星丨短剧",
-   "type": 3,
-   "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_base": "https://zhouyu86-bh1.pages.dev/dl/api.json",
-   "_origin": "https://zhouyu86-bh1.pages.dev/dl/api.json",
-   "_origin_name": "📺dl接口"
-  },
-  {
-   "key": "裤佬永乐JS",
-   "name": "[备] [534ms|直播] 👖裤佬丨永乐丨JS",
-   "type": 3,
-   "api": "https://mpimg.cn/down.php/0338609bd59d7b27226f5a269ec97936.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "py_yangguang",
-   "name": "[备] 阳光影视[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yangguang.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "耐看",
-   "name": "[备] [534ms|直播] 👀耐看┃",
-   "type": 3,
-   "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py",
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "dbokutv_key",
-   "name": "[备] 🐼｜独播库",
-   "type": 3,
-   "api": "https://files.catbox.moe/gd1tos.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-   "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
-   "_origin_name": "tvbox.json"
-  },
-  {
-   "key": "py_bubuzhuiju",
-   "name": "[备] 布布追剧[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/bubuzhuiju.py",
-   "ext": {},
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-   "_origin_name": "box.json"
-  },
-  {
-   "key": "py_douban",
-   "name": "[备] 豆瓣",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/douban.py",
-   "searchable": 0,
-   "filterable": 0,
-   "changeable": 0,
-   "_base": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
-   "_origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
-   "_origin_name": "aa.json"
-  },
-  {
-   "key": "裤佬央视PY",
-   "name": "[备] [534ms|直播] 👖裤佬丨央视丨PY",
-   "type": 3,
-   "api": "https://mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2,
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "斗鱼js_2",
-   "name": "[备] 🐟斗鱼┃直播",
+   "key": "dr_兔小贝",
+   "name": "[备] 📚儿童┃启蒙",
    "type": 3,
    "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/斗鱼直播.js",
+   "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
    "style": {
     "type": "rect",
-    "ratio": 1.755
+    "ratio": 1.597
    },
-   "timeout": 10,
-   "playerType": "2",
-   "searchable": 1,
+   "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
    "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
@@ -1304,14 +1147,48 @@
    "_origin_name": "tvbox.json"
   },
   {
+   "key": "dbokutv_key",
+   "name": "[备] 🐼｜独播库",
+   "type": 3,
+   "api": "https://files.catbox.moe/gd1tos.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "changeable": 1,
+   "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
+   "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
+   "_origin_name": "tvbox.json"
+  },
+  {
    "key": "MG",
-   "name": "[备] [237ms|5] 芒果TV[追剧]",
+   "name": "[备] [290ms|5] 芒果TV[追剧]",
    "type": 3,
    "api": "https://file.icve.com.cn/file_doc/249/899/3E7E0C8A023B624CEC6BDCC200F06F02.js",
    "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20251023002108-a4795930ec.js",
    "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
    "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
    "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "去看吧",
+   "name": "[备] [497ms|直播] 🌾去看动漫",
+   "type": 3,
+   "api": "https://www.yingm.cc/dm/js/drpy.min.js",
+   "ext": "https://www.yingm.cc/dm/js/%E5%8E%BB%E7%9C%8B%E5%90%A7.js",
+   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
+   "_origin_name": "tvbox_full.json"
+  },
+  {
+   "key": "妮可",
+   "name": "[备] 妮可动漫",
+   "type": 3,
+   "api": "https://www.yingm.cc/dm/js/drpy2.min.js",
+   "ext": "https://www.yingm.cc/dm/js/妮可动漫.js",
+   "_base": "https://www.yingm.cc/dm/dm.json",
+   "_origin": "https://www.yingm.cc/dm/dm.json",
+   "_origin_name": "动漫城"
   },
   {
    "key": "AQY",
@@ -1322,47 +1199,6 @@
    "_base": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
    "_origin": "https://raw.githubusercontent.com/zhuzhuyule/juhe-subhub/main/docs/tvbox.json",
    "_origin_name": "tvbox.json"
-  },
-  {
-   "key": "58动漫网",
-   "name": "[备] 58┃动漫",
-   "type": 3,
-   "api": "https://www.yingm.cc/dm/js/drpy2.min.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "https://www.yingm.cc/dm/js/58动漫.js",
-   "_base": "https://www.yingm.cc/dm/dm.json",
-   "_origin": "https://www.yingm.cc/dm/dm.json",
-   "_origin_name": "动漫城"
-  },
-  {
-   "key": "去看吧",
-   "name": "[备] [534ms|直播] 🌾去看动漫",
-   "type": 3,
-   "api": "https://www.yingm.cc/dm/js/drpy.min.js",
-   "ext": "https://www.yingm.cc/dm/js/%E5%8E%BB%E7%9C%8B%E5%90%A7.js",
-   "_base": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_full.json",
-   "_origin_name": "tvbox_full.json"
-  },
-  {
-   "key": "dr_兔小贝_2",
-   "name": "[备] 📚儿童┃启蒙",
-   "type": 3,
-   "api": "https://ztha.top/TVBox/lib/drpy2.min.js",
-   "ext": "https://ztha.top/TVBox/lib/兔小贝.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.597
-   },
-   "searchable": 0,
-   "quickSearch": 0,
-   "changeable": 0,
-   "_base": "https://ztha.top/TVBox/thdjk.json",
-   "_origin": "https://ztha.top/TVBox/thdjk.json",
-   "_origin_name": "挺好分享"
   },
   {
    "key": "lf_live10_min",
@@ -1379,14 +1215,23 @@
    "_origin_name": "真心"
   },
   {
-   "key": "2400部恐怖电影📲",
-   "name": "[备] 🎬恐怖｜电影",
+   "key": "斗鱼js_3",
+   "name": "[备] 🐟斗鱼┃直播",
    "type": 3,
-   "api": "http://550.3vcn.work/16.js",
-   "ext": "http://550.3vcn.work/2400.js",
-   "_base": "http://550.3vcn.work/wdjyys.json",
-   "_origin": "http://550.3vcn.work/wdjyys.json",
-   "_origin_name": "金鹰"
+   "api": "https://ztha.top/TVBox/lib/drpy2.min.js",
+   "ext": "https://ztha.top/TVBox/lib/斗鱼直播.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "timeout": 10,
+   "playerType": "2",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "_base": "https://ztha.top/TVBox/thdjk.json",
+   "_origin": "https://ztha.top/TVBox/thdjk.json",
+   "_origin_name": "挺好分享"
   },
   {
    "key": "畅梦",
@@ -1399,41 +1244,27 @@
    "_origin_name": "金鹰"
   },
   {
-   "key": "hipy_js_黑木耳资源[资]",
-   "name": "[备] 🥥木耳┃资源",
+   "key": "2400部恐怖电影📲",
+   "name": "[备] 🎬恐怖｜电影",
    "type": 3,
-   "api": "http://550.3vcn.work/liba/apiv999drpy2.min.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "order_num": 0,
-   "ext": "http://550.3vcn.work/lib/hei.js",
+   "api": "http://550.3vcn.work/16.js",
+   "ext": "http://550.3vcn.work/2400.js",
    "_base": "http://550.3vcn.work/wdjyys.json",
    "_origin": "http://550.3vcn.work/wdjyys.json",
    "_origin_name": "金鹰"
   },
   {
-   "key": "人人电影网",
-   "name": "[备] 人人｜4K",
+   "key": "js_短剧天堂",
+   "name": "[备] 🏖短剧┃天堂",
    "type": 3,
-   "api": "https://gitee.com/xiayede/drpy/raw/master/drpy2.min.js",
-   "ext": "https://zhouyu86-bh1.pages.dev/xiaxia/js/人人电影网.js",
-   "style": {
-    "type": "list"
-   },
-   "_base": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
-   "_origin": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
-   "_origin_name": "📺夏夏影视接口"
-  },
-  {
-   "key": "tt",
-   "name": "[备] 老三|4K",
-   "type": 3,
-   "api": "https://gitee.com/yuyu10588/tt/raw/t/t/drpy2.min.js",
-   "ext": "https://gh.clun.top/raw.githubusercontent.com/ljlfct01/ljlfct01.github.io/refs/heads/main/%E8%85%BE%E4%BA%914k.js",
-   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
-   "_origin_name": "box.json"
+   "api": "http://550.3vcn.work/liba/apiv999drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://550.3vcn.work/lib/djtt.js",
+   "_base": "http://550.3vcn.work/wdjyys.json",
+   "_origin": "http://550.3vcn.work/wdjyys.json",
+   "_origin_name": "金鹰"
   },
   {
    "key": "贱贱",
@@ -1448,6 +1279,26 @@
    "_base": "http://550.3vcn.work/wdjyys.json",
    "_origin": "http://550.3vcn.work/wdjyys.json",
    "_origin_name": "金鹰"
+  },
+  {
+   "key": "爱奇艺弹幕",
+   "name": "[备] 小艺｜星源",
+   "type": 3,
+   "api": "https://gitee.com/xiayede/drpy/raw/master/drpy2.min.js",
+   "ext": "https://zhouyu86-bh1.pages.dev/xiaxia/js/爱奇艺弹幕.js",
+   "_base": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
+   "_origin": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json",
+   "_origin_name": "📺夏夏影视接口"
+  },
+  {
+   "key": "tt",
+   "name": "[备] 老三|4K",
+   "type": 3,
+   "api": "https://gitee.com/yuyu10588/tt/raw/t/t/drpy2.min.js",
+   "ext": "https://gh.clun.top/raw.githubusercontent.com/ljlfct01/ljlfct01.github.io/refs/heads/main/%E8%85%BE%E4%BA%914k.js",
+   "_base": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
+   "_origin": "https://raw.githubusercontent.com/ewctt/tvbox/main/box.json",
+   "_origin_name": "box.json"
   }
  ]
 }
