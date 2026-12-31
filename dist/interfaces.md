@@ -1,32 +1,32 @@
-# 自用接口体检（2026-12-30 00:09:22）
+# 自用接口体检（2026-12-31 00:23:55）
 
 共 73 条，可用 **23** 条。
 
 | 名称 | 类型 | 站点/仓库 | 耗时 | 地址 |
 | --- | --- | --- | --- | --- |
-| v | single | 153 | 61ms | https://qist.wyfc.qzz.io/jsm.json |
-| 电视 | single | 153 | 84ms | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json |
-| 潇洒 | single | 111 | 93ms | https://qist.wyfc.qzz.io/xiaosa/api.json |
-| 凯速地址 | single | 100 | 582ms | https://6800.kstore.vip/fish.json |
-| 牛二 | single | 99 | 648ms | https://9280.kstore.space/newwex.json |
-| 王二小 | single | 99 | 600ms | https://9280.kstore.vip/newwex.json |
-| 王二小放牛娃 | single | 99 | 583ms | https://9280.kstore.vip/wex.json |
-| my interface | single | 65 | 756ms | http://124.223.214.31:8/api.json |
-| 软件 | single | 65 | 716ms | http://47.96.82.41:5188/api.json |
-| 18 | single | 64 | 76ms | https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e3 |
-| 小马 | single | 62 | 1042ms | https://szyyds.cn/tv/x.json |
-| 饭太硬 | single | 49 | 135ms | https://qist.wyfc.qzz.io/fty.json |
-| L佬 | single | 46 | 1918ms | https://android.lushunming.qzz.io/json/index.json |
-| 肥猫 | single | 43 | 688ms | http://肥猫.net/ |
-| 肥猫 | single | 43 | 761ms | http://肥猫.net/tv |
-| 肥猫 | single | 43 | 1395ms | http://hello.肥猫.net |
-| 1 | single | 37 | 2295ms | https://700sjro44343.vicp.fun/vip/vip/tv.json |
-| 荐片 | single | 36 | 110ms | https://tv.203511.xyz/0821.json |
-| 二月红接口 | single | 34 | 2125ms | https://700sjro44343.vicp.fun/eggp/0211/tv.json |
-| 茄子 | single | 33 | 1862ms | https://700sjro44343.vicp.fun/eggp/qzku/tv.json |
-| 动漫 | single | 27 | 1060ms | https://www.yingm.cc/dm/dm.json |
-| 俊哥接口 | single | 24 | 1033ms | http://home.jundie.top:81/top98.json |
-| 苍蓝 | single | 16 | 506ms | https://13537.kstore.vip/tvbox/test.json |
+| v | single | 153 | 199ms | https://qist.wyfc.qzz.io/jsm.json |
+| 电视 | single | 153 | 53ms | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json |
+| 潇洒 | single | 111 | 182ms | https://qist.wyfc.qzz.io/xiaosa/api.json |
+| 凯速地址 | single | 100 | 761ms | https://6800.kstore.vip/fish.json |
+| 牛二 | single | 99 | 766ms | https://9280.kstore.space/newwex.json |
+| 王二小 | single | 99 | 754ms | https://9280.kstore.vip/newwex.json |
+| 王二小放牛娃 | single | 99 | 527ms | https://9280.kstore.vip/wex.json |
+| my interface | single | 65 | 668ms | http://124.223.214.31:8/api.json |
+| 软件 | single | 65 | 670ms | http://47.96.82.41:5188/api.json |
+| 18 | single | 64 | 149ms | https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e3 |
+| 小马 | single | 62 | 971ms | https://szyyds.cn/tv/x.json |
+| 饭太硬 | single | 49 | 245ms | https://qist.wyfc.qzz.io/fty.json |
+| L佬 | single | 46 | 2156ms | https://android.lushunming.qzz.io/json/index.json |
+| 肥猫 | single | 43 | 479ms | http://肥猫.net/ |
+| 肥猫 | single | 43 | 461ms | http://肥猫.net/tv |
+| 肥猫 | single | 43 | 1001ms | http://hello.肥猫.net |
+| 1 | single | 37 | 2088ms | https://700sjro44343.vicp.fun/vip/vip/tv.json |
+| 荐片 | single | 36 | 230ms | https://tv.203511.xyz/0821.json |
+| 二月红接口 | single | 34 | 2293ms | https://700sjro44343.vicp.fun/eggp/0211/tv.json |
+| 茄子 | single | 33 | 1970ms | https://700sjro44343.vicp.fun/eggp/qzku/tv.json |
+| 动漫 | single | 27 | 827ms | https://www.yingm.cc/dm/dm.json |
+| 俊哥接口 | single | 24 | 1001ms | http://home.jundie.top:81/top98.json |
+| 苍蓝 | single | 16 | 470ms | https://13537.kstore.vip/tvbox/test.json |
 
 ## 打不开的接口
 
@@ -46,7 +46,7 @@
 | 宝盒接口 | 返回的不是 JSON（多为网页/空响应） | http://宝盒接口.top |
 | 小盒子4K | JSON 解析失败 Invalid control characte | http://xhztv.top/4k.json |
 | 小米 | 连接失败 UnicodeEncodeError | http://miqk.cc/小米/DEMO.json |
-| 少儿频道 | 返回的不是 JSON（多为网页/空响应） | https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer |
+| 少儿频道 | HTTP 429 | https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer |
 | 影视仓 | 返回的不是 JSON（多为网页/空响应） | http://影视仓.com/ |
 | 心魔 | HTTP 403 | https://fastgit.cc/https://raw.githubusercontent.com/yw88075/tvbox/mai |
 | 我的 | HTTP 403 | https://codeberg.org/wei88976862/tvbox001/raw/branch/main/fty.json |
@@ -77,8 +77,8 @@
 | 雷蒙 | HTTP 403 | https://fastgit.cc/https://raw.githubusercontent.com/n3rddd/N3RD/maste |
 | 饭太硬 | 连接失败 URLError | http://fty.xxooo.cf/tv |
 | 饭太硬 | 返回的不是 JSON（多为网页/空响应） | http://fty.888484.xyz/tv |
-| 饭太硬 | 返回的不是 JSON（多为网页/空响应） | http://www.饭太硬.cc/tv |
-| 饭太硬 | 返回的不是 JSON（多为网页/空响应） | http://www.饭太硬.net/tv |
-| 饭太硬 | 返回的不是 JSON（多为网页/空响应） | http://fty.333232.xyz/tv |
 | 饭太硬 | 返回的不是 JSON（多为网页/空响应） | http://www.饭太硬.art/tv |
+| 饭太硬 | 返回的不是 JSON（多为网页/空响应） | http://www.饭太硬.cc/tv |
+| 饭太硬 | 返回的不是 JSON（多为网页/空响应） | http://fty.333232.xyz/tv |
+| 饭太硬 | 返回的不是 JSON（多为网页/空响应） | http://www.饭太硬.net/tv |
 | 麒麟影仓 | HTTP 403 | https://gitee.com/qlysgzs/qlys/raw/master/qlycZHCK.json |

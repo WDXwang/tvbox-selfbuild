@@ -1,17 +1,30 @@
-# TVBox 线路校验报告 · 2026-12-30 00:08
+# TVBox 线路校验报告 · 2026-12-31 00:22
 
 - 自用源：未提供自用源（使用示例模板，内置配置仅含采集线路）
 - 采样配置：98/160 可用
-- 采集站点：3207（去重后），参与校验 3207
-- 实测可用：2 直连 + 544 资源可达
-- 合并进内置配置：108 个站点
+- 采集站点：3206（去重后），参与校验 3206
+- 实测可用：15 直连 + 544 资源可达
+- 合并进内置配置：119 个站点
 
 ## 直连线路实测明细
 
 | 站点 | 类型 | 结果 | 延迟 | 分类/条目 | 来源 |
 | --- | --- | --- | --- | --- | --- |
-| [241ms｜我的] 索尼-闪电 | 4 | ✅ 可用 | 338ms | 59/20 | tvbox_full.json |
-| 盘搜｜集合 | 4 | ✅ 可用 | 840ms | 4/48 | 📺虎斑接口 |
+| [115ms｜我的] 索尼-闪电 | 4 | ✅ 可用 | 175ms | 59/20 | tvbox_full.json |
+| [647ms｜直播] 影视播放 | 4 | ✅ 可用 | 532ms | 20/0 | tvbox_full.json |
+| 油管清单播放 | 4 | ✅ 可用 | 551ms | 19/0 | 采集 |
+| 清单播放 | 4 | ✅ 可用 | 572ms | 20/0 | 采集 |
+| 油管播放列表2 | 4 | ✅ 可用 | 698ms | 26/0 | 采集 |
+| 服务器油管 | 4 | ✅ 可用 | 708ms | 17/0 | 采集 |
+| 盘搜｜集合 | 4 | ✅ 可用 | 782ms | 4/48 | 📺虎斑接口 |
+| 油管播放列表1 | 4 | ✅ 可用 | 838ms | 20/0 | 采集 |
+| [647ms｜直播] 采集┃聚合 | 4 | ✅ 可用 | 869ms | 32/20 | tvbox_full.json |
+| 采集集合 | 4 | ✅ 可用 | 902ms | 32/20 | 采集 |
+| js集合 | 4 | ✅ 可用 | 907ms | 15/0 | 采集 |
+| [647ms｜直播] 老张影视 | 4 | ✅ 可用 | 1450ms | 11/0 | tvbox_full.json |
+| 爱瓜TV | 4 | ✅ 可用 | 1479ms | 5/0 | 采集 |
+| php集合 | 4 | ✅ 可用 | 1616ms | 5/0 | 采集 |
+| 影视文件播放 | 4 | ✅ 可用 | 1793ms | 11/0 | 采集 |
 | 播放清单 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
 | 服务器油管go | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
 | 油管播放列表1 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
@@ -19,57 +32,44 @@
 | 文件播放 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
 | 欧乐影院 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
 | 直播转点播 | 4 | ❌ 失效 | 0ms | 0/0 | aa.json |
-| [2689ms｜00000] 人人影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 央视影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影探影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 喜福短剧 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 甜圈短剧 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 枫叶音乐 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-七壹AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-优兔AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-小猪AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-数字AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-橘子AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-段友AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-火猫AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-灵虎AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-爱盈AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-王子AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-缘梦AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-老鹰AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-蓝鹰AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-金牌AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-驿站AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-黑猫AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 直播-飞流(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-金牌(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 直播-斗鱼(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-mybi | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-高中(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-小灯塔科 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-儿童拼音 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-儿童思维 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-儿童硬笔 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-哔哩套餐 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-软件教程 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-合集(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-美食(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-中医(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-球类合集 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
-| 短剧 | 4 | ❌ 失效 | 1ms | 0/0 | aa.json |
-| [2689ms｜00000] 影视-哇哇(T | 4 | ❌ 失效 | 2ms | 0/0 | tvbox_full.json |
-| 爱瓜TV | 4 | ❌ 失效 | 38ms | 0/0 | aa.json |
-| 黑木耳 | 4 | ❌ 失效 | 43ms | 0/0 | aa.json |
-| [2689ms｜00000] 其他-随身听( | 4 | ❌ 失效 | 210ms | 0/0 | tvbox_full.json |
-| 🇨🇳央视┃节目 | 4 | ❌ 失效 | 237ms | 0/0 | 金鹰 |
-| [2689ms｜00000] 影视-YY轮播 | 4 | ❌ 失效 | 242ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] B站-相声(T | 4 | ❌ 失效 | 268ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-鬼片之家 | 4 | ❌ 失效 | 300ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-HG(T | 4 | ❌ 失效 | 309ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-花小猪( | 4 | ❌ 失效 | 312ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 线路｜学习(T | 4 | ❌ 失效 | 320ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 音乐-MV(T | 4 | ❌ 失效 | 322ms | 0/0 | tvbox_full.json |
-| [2689ms｜00000] 影视-采集(T | 4 | ❌ 失效 | 323ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 人人影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 央视影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影探影视 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 喜福短剧 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 甜圈短剧 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 枫叶音乐 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-七壹AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-优兔AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-小猪AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-数字AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-橘子AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-段友AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-火猫AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-灵虎AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-爱盈AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-王子AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-缘梦AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-老鹰AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-蓝鹰AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-金牌AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-驿站AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-黑猫AP | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 直播-飞流(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-金牌(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 影视-哇哇(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] 直播-斗鱼(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-mybi | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-高中(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-小灯塔科 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-儿童拼音 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-儿童思维 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-儿童硬笔 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-哔哩套餐 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-软件教程 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-合集(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-美食(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-中医(T | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
+| [2604ms｜00000] B站-球类合集 | 4 | ❌ 失效 | 0ms | 0/0 | tvbox_full.json |
 
 ## 源仓库健康度
 
